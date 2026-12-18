@@ -1,0 +1,57 @@
+[
+  {
+    "name": "feature_schema.json",
+    "size_bytes": 2771,
+    "sha256": "c2c96e6d6a87941034df76802f509e59f9ed4d0b28690c2f813a10cf811e939c"
+  },
+  {
+    "name": "sample_index.csv",
+    "size_bytes": 29525,
+    "sha256": "8453c2ff392336e37fe8f693fee1305661d7bca05c4e8835bd451848bb546544"
+  },
+  {
+    "name": "sequence_static_features.csv",
+    "size_bytes": 50903,
+    "sha256": "66a62c41bf04fa3ab93208ddb2d27e4a51d7e5cb5aeb45d3f52c49c032f0e9e9"
+  },
+  {
+    "name": "sequence_test.csv",
+    "size_bytes": 701086,
+    "sha256": "50c9756ca6d86e2bbd47d9ede0cccbf982d4aa211fb3f80fd02f798412398b50"
+  },
+  {
+    "name": "sequence_train.csv",
+    "size_bytes": 2355477,
+    "sha256": "e6a4565dbe2990e59815f0400cfbf050e9a936d994d9dd84ea8e7d0ffa12a344"
+  },
+  {
+    "name": "sequence_validation.csv",
+    "size_bytes": 494461,
+    "sha256": "3def779cc67712b68912766177eda991793d820f663c357ba733d7043390b6d0"
+  },
+  {
+    "name": "tabular_samples.csv",
+    "size_bytes": 120275,
+    "sha256": "2c1e4860103135179b4be296b53d46ece2d2c22e255775cf62b6eb736e2a6b46"
+  },
+  {
+    "name": "tabular_test.csv",
+    "size_bytes": 24406,
+    "sha256": "4e159fa4a44568d9ff092d1bedc5c72d1c488ee728a4435b803794db5682f994"
+  },
+  {
+    "name": "tabular_train.csv",
+    "size_bytes": 80013,
+    "sha256": "dcf441eadbf2aaa15a4c169003889ba5898932417dea7326249e19a6afd911ef"
+  },
+  {
+    "name": "tabular_validation.csv",
+    "size_bytes": 16542,
+    "sha256": "b7345c40858650583e82ec1ce073b5c451af39163426fd29b7296d6d585e62d5"
+  },
+  {
+    "name": "weather_sequences_daily.csv",
+    "size_bytes": 3550694,
+    "sha256": "04464ab5948a5ec3e14c8cca1a70edb78766869e7f21d900c3152a068bf1a220"
+  }
+]

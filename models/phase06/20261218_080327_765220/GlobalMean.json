@@ -1,0 +1,11 @@
+{
+  "model": "GlobalMean",
+  "group_columns": [],
+  "global_mean": 5.9184090909090905,
+  "group_means": [],
+  "target_unit": "ton/ha",
+  "fit_years": [
+    2010,
+    2019
+  ]
+}

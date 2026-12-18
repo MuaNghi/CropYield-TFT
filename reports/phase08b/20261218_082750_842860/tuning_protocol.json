@@ -1,0 +1,36 @@
+{
+  "candidates": {
+    "TFT_Base": {
+      "hidden_size": 8,
+      "hidden_continuous_size": 4,
+      "dropout": 0.2,
+      "weight_decay": 0.001
+    },
+    "TFT_Regularized": {
+      "hidden_size": 8,
+      "hidden_continuous_size": 4,
+      "dropout": 0.3,
+      "weight_decay": 0.005
+    },
+    "TFT_Compact": {
+      "hidden_size": 4,
+      "hidden_continuous_size": 2,
+      "dropout": 0.2,
+      "weight_decay": 0.001
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "inner_train_years": "2010-2017",
+  "inner_supervised_target_years": "2013-2017",
+  "inner_validation_years": "2018-2019",
+  "main_validation_years": "2020-2021",
+  "selection_metric": "inner_ensemble_mae",
+  "minimum_relative_improvement_pct": 2.0,
+  "candidate_final_training_policy": "Retrain only selected non-base configuration",
+  "base_selection_policy": "Reuse verified Phase 08A checkpoints",
+  "test_evaluated": false
+}

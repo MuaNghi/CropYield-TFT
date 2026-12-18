@@ -1,0 +1,7 @@
+﻿model,seed,samples_explained,checkpoint_sha256_pass,prediction_reproduction_pass,weight_normalization_pass,mae
+TFT_Base,42,44,True,True,True,0.18677449399774718
+TFT_Base,43,44,True,True,True,0.17777715769681054
+TFT_Base,44,44,True,True,True,0.19574718171899955
+TFT_Regularized,42,44,True,True,True,0.25449170632795853
+TFT_Regularized,43,44,True,True,True,0.22621527455069793
+TFT_Regularized,44,44,True,True,True,0.18231375000693573

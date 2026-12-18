@@ -1,0 +1,62 @@
+[
+  {
+    "repository": "tmquan/nso-gov-vn",
+    "revision": "0fa139f597ac6c0d78419cb30ca70ee18926dd97",
+    "table": "V06.16",
+    "season": "spring",
+    "variable": "area_thousand_ha",
+    "original_unit": "thousand ha",
+    "filename": "tables/V06_16.parquet",
+    "local_path": "D:\\CropYield-TFT\\data\\raw\\nso\\0fa139f597ac6c0d78419cb30ca70ee18926dd97\\V06.16.parquet",
+    "sha256": "51b84b61ae79b996c8c20c2829568b8da13ac31897eeffd238445d1370fd6ff6",
+    "raw_rows": 2073,
+    "filtered_rows": 187,
+    "valid_rows": 187,
+    "invalid_rows": 0
+  },
+  {
+    "repository": "tmquan/nso-gov-vn",
+    "revision": "0fa139f597ac6c0d78419cb30ca70ee18926dd97",
+    "table": "V06.22",
+    "season": "mua",
+    "variable": "area_thousand_ha",
+    "original_unit": "thousand ha",
+    "filename": "tables/V06_22.parquet",
+    "local_path": "D:\\CropYield-TFT\\data\\raw\\nso\\0fa139f597ac6c0d78419cb30ca70ee18926dd97\\V06.22.parquet",
+    "sha256": "09236bc64f3e3c0781020df9eb5a65ddaf5b06d3f5f7fe25aa3d03bbd72ad6dc",
+    "raw_rows": 1968,
+    "filtered_rows": 187,
+    "valid_rows": 187,
+    "invalid_rows": 0
+  },
+  {
+    "repository": "tmquan/nso-gov-vn",
+    "revision": "0fa139f597ac6c0d78419cb30ca70ee18926dd97",
+    "table": "V06.18",
+    "season": "spring",
+    "variable": "production_thousand_ton",
+    "original_unit": "thousand ton",
+    "filename": "tables/V06_18.parquet",
+    "local_path": "D:\\CropYield-TFT\\data\\raw\\nso\\0fa139f597ac6c0d78419cb30ca70ee18926dd97\\V06.18.parquet",
+    "sha256": "6699798facb65b7aa52f96ba2d9714ad910a6570031ed83cf73b940a39797256",
+    "raw_rows": 2073,
+    "filtered_rows": 165,
+    "valid_rows": 165,
+    "invalid_rows": 0
+  },
+  {
+    "repository": "tmquan/nso-gov-vn",
+    "revision": "0fa139f597ac6c0d78419cb30ca70ee18926dd97",
+    "table": "V06.24",
+    "season": "mua",
+    "variable": "production_thousand_ton",
+    "original_unit": "thousand ton",
+    "filename": "tables/V06_24.parquet",
+    "local_path": "D:\\CropYield-TFT\\data\\raw\\nso\\0fa139f597ac6c0d78419cb30ca70ee18926dd97\\V06.24.parquet",
+    "sha256": "774bac82efc79a9a9827c487de6e953d26aa5d46462af474bb9240b6aa331945",
+    "raw_rows": 1968,
+    "filtered_rows": 165,
+    "valid_rows": 165,
+    "invalid_rows": 0
+  }
+]

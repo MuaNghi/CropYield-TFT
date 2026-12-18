@@ -1,0 +1,93 @@
+{
+  "reference_model": "TFT_Full",
+  "reference_phase": "08A",
+  "feature_groups": {
+    "weather_observations": [
+      "temp_mean",
+      "temp_std",
+      "temp_max",
+      "temp_min",
+      "humidity_mean",
+      "humidity_std",
+      "rainfall_total",
+      "rainfall_mean",
+      "rain_days",
+      "solar_mean",
+      "solar_total",
+      "wind_mean",
+      "wind_max",
+      "root_wetness_mean",
+      "root_wetness_min"
+    ],
+    "soil": [
+      "soil_ph",
+      "soil_soc_g_kg",
+      "soil_nitrogen_g_kg",
+      "soil_clay_pct",
+      "soil_sand_pct",
+      "soil_silt_pct"
+    ],
+    "cultivation": [
+      "area_lag2_ha"
+    ],
+    "calendar": [
+      "year",
+      "weather_days"
+    ],
+    "categorical_context": [
+      "province",
+      "season"
+    ]
+  },
+  "experiments": {
+    "TFT_No_Weather": [
+      "temp_mean",
+      "temp_std",
+      "temp_max",
+      "temp_min",
+      "humidity_mean",
+      "humidity_std",
+      "rainfall_total",
+      "rainfall_mean",
+      "rain_days",
+      "solar_mean",
+      "solar_total",
+      "wind_mean",
+      "wind_max",
+      "root_wetness_mean",
+      "root_wetness_min"
+    ],
+    "TFT_No_Soil": [
+      "soil_ph",
+      "soil_soc_g_kg",
+      "soil_nitrogen_g_kg",
+      "soil_clay_pct",
+      "soil_sand_pct",
+      "soil_silt_pct"
+    ],
+    "TFT_No_Cultivation": [
+      "area_lag2_ha"
+    ]
+  },
+  "model_config": {
+    "hidden_size": 8,
+    "hidden_continuous_size": 4,
+    "attention_head_size": 1,
+    "lstm_layers": 1,
+    "dropout": 0.2,
+    "learning_rate": 0.003,
+    "output_size": 3,
+    "optimizer": "adamw",
+    "log_interval": -1
+  },
+  "weight_decay": 0.001,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "training_targets": 154,
+  "validation_targets": 44,
+  "test_evaluated": false,
+  "model_selection_from_ablation": false
+}

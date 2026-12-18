@@ -1,0 +1,16 @@
+{
+  "method": "RiceAtlas fixed reference calendar",
+  "doy_convention": "Convert DOY through non-leap year 2001 then reuse month and day in target year.",
+  "season_mapping": {
+    "Winter-spring": "spring",
+    "Summer": "mua"
+  },
+  "forecast_horizon_days": 30,
+  "forecast_origin": "End of day, 30 days before reference peak harvest date.",
+  "weather_start": "Reference planting start date.",
+  "weather_end": "Forecast cutoff date, inclusive.",
+  "actual_future_weather_used": false,
+  "riceatlas_is_annual_observed_calendar": false,
+  "boundary_limitation": "Hanoi and Ha Tay reference calendars are identical, but historical boundaries are not fully harmonized.",
+  "retrospective_research": true
+}

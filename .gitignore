@@ -1,0 +1,55 @@
+﻿
+# Python virtual environments
+.venv/
+.venv-dl/
+.venv-*/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+
+# Raw and intermediate datasets
+/data/raw/
+/data/interim/
+
+# Large downloaded archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.log
+*.old
+*.swp
+/reports/phase11c/server_logs/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+

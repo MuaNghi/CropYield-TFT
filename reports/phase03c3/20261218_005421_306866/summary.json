@@ -1,0 +1,23 @@
+{
+  "source": "ISRIC SoilGrids",
+  "depth": "5-15cm",
+  "provinces": 11,
+  "soil_variables": 6,
+  "rasters_verified": 6,
+  "all_six_zero_previously_excluded": 42423,
+  "partial_invalid_pixels": 112,
+  "identified_ph_zero_pixels": 112,
+  "unexplained_pixels": 0,
+  "remaining_texture_bad_pixels": 0,
+  "missing_feature_cells": 0,
+  "quality_review_rows": 0,
+  "minimum_common_coverage": 0.789750566893424,
+  "maximum_partial_invalid_fraction": 0.004311838306063523,
+  "review_threshold_partial_invalid_fraction": 0.01,
+  "texture_renormalized": false,
+  "candidate_features_reproduced": true,
+  "complete": true,
+  "soil_dataset": "D:\\CropYield-TFT\\data\\interim\\20261218_005421_306866\\soil_static_features.csv",
+  "original_candidate": "D:\\CropYield-TFT\\data\\interim\\20261218_005256_065474\\soil_static_features_candidate.csv",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase03c3\\20261218_005421_306866"
+}

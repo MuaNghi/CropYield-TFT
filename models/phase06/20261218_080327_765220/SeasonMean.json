@@ -1,0 +1,22 @@
+{
+  "model": "SeasonMean",
+  "group_columns": [
+    "season"
+  ],
+  "global_mean": 5.9184090909090905,
+  "group_means": [
+    {
+      "season": "mua",
+      "group_mean": 5.3469999999999995
+    },
+    {
+      "season": "spring",
+      "group_mean": 6.4898181818181815
+    }
+  ],
+  "target_unit": "ton/ha",
+  "fit_years": [
+    2010,
+    2019
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "phase": "09A_TFT_XAI",
+  "models_explained": [
+    "TFT_Base",
+    "TFT_Regularized"
+  ],
+  "checkpoints_verified": 6,
+  "validation_samples_per_model": 44,
+  "test_samples_loaded": 0,
+  "scope": "validation_2020_2021",
+  "model_retraining": false,
+  "dataset_modified": false,
+  "weights_normalization_pass": true,
+  "prediction_reproduction_pass": true,
+  "base_ensemble_max_difference": 4.76837158203125e-07,
+  "regularized_ensemble_max_difference": 4.768371590913034e-07,
+  "raw_weight_records": 12408,
+  "ensemble_weight_records": 4136,
+  "explanation_components": [
+    "static",
+    "encoder",
+    "decoder",
+    "attention"
+  ],
+  "figures_created": 5,
+  "limitations": [
+    "Selection weights are model-specific.",
+    "Weights are not causal effect estimates.",
+    "Attention describes three historical annual seasons.",
+    "Attention is not definitive feature importance.",
+    "Correlated variables can share or exchange weights.",
+    "Aggregation can hide differences between samples.",
+    "Ablation experiments are required for complementary evidence."
+  ],
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136",
+  "figures_path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\figures"
+}

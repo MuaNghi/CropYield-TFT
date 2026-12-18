@@ -1,0 +1,12 @@
+﻿province,province_ascii,reference_latitude,reference_longitude,latitude,longitude,weather_point_id,sampling_method
+Hà Nội,Ha Noi,20.95,105.8,21.0,105.625,P_21.000_105.625,approximate_reference_grid
+Hải Phòng,Hai Phong,20.85,106.68,21.0,106.875,P_21.000_106.875,approximate_reference_grid
+Quảng Ninh,Quang Ninh,21.33,107.4,21.5,107.5,P_21.500_107.500,approximate_reference_grid
+Vĩnh Phúc,Vinh Phuc,21.3,105.57,21.5,105.625,P_21.500_105.625,approximate_reference_grid
+Bắc Ninh,Bac Ninh,21.08,106.1,21.0,106.25,P_21.000_106.250,approximate_reference_grid
+Hải Dương,Hai Duong,20.94,106.32,21.0,106.25,P_21.000_106.250,approximate_reference_grid
+Hưng Yên,Hung Yen,20.82,106.02,21.0,106.25,P_21.000_106.250,approximate_reference_grid
+Thái Bình,Thai Binh,20.45,106.34,20.5,106.25,P_20.500_106.250,approximate_reference_grid
+Hà Nam,Ha Nam,20.54,105.93,20.5,105.625,P_20.500_105.625,approximate_reference_grid
+Nam Định,Nam Dinh,20.27,106.25,20.5,106.25,P_20.500_106.250,approximate_reference_grid
+Ninh Bình,Ninh Binh,20.25,105.98,20.5,106.25,P_20.500_106.250,approximate_reference_grid

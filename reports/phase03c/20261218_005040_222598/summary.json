@@ -1,0 +1,22 @@
+{
+  "source": "ISRIC SoilGrids",
+  "access_method": "WCS",
+  "depth": "5-15cm",
+  "resolution_m": 250,
+  "provinces": 11,
+  "soil_variables": 6,
+  "downloaded_rasters": 6,
+  "expected_feature_cells": 66,
+  "missing_feature_cells": 0,
+  "duplicate_provinces": 0,
+  "quality_review_rows": 0,
+  "texture_review_rows": 11,
+  "minimum_coverage_fraction": 1.0,
+  "complete": false,
+  "aggregation": "Mean of valid raster pixels inside RiceAtlas reference-region polygons.",
+  "crop_area_weighted": false,
+  "annual_observed_soil_data": false,
+  "historical_publication_vintage_verified": false,
+  "soil_dataset": "D:\\CropYield-TFT\\data\\interim\\20261218_005040_222598\\soil_static_features.csv",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase03c\\20261218_005040_222598"
+}

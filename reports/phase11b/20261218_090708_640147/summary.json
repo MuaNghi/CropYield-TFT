@@ -1,0 +1,32 @@
+{
+  "phase": "11B_LIVE_INFERENCE",
+  "model": "TFT_Full",
+  "checkpoints_loaded": 3,
+  "ensemble_seeds": [
+    42,
+    43,
+    44
+  ],
+  "validation_predictions_reproduced": 44,
+  "test_predictions_reproduced": 66,
+  "total_reproduced_predictions": 110,
+  "single_requests_verified": 3,
+  "maximum_reproduction_difference": 3.178914393942023e-07,
+  "target_placeholder_difference": 0.0,
+  "prediction_tolerance": 1e-05,
+  "actual_yield_used_as_inference_input": false,
+  "training_labels_used_only_for_architecture_reconstruction": true,
+  "raw_quantiles_preserved": true,
+  "new_model_training": false,
+  "test_based_model_selection": false,
+  "evaluation_mode": "retrospective_replay",
+  "supported_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase11b\\20261218_090708_640147"
+}

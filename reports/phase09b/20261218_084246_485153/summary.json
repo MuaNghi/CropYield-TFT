@@ -1,0 +1,80 @@
+{
+  "phase": "09B_TFT_ABLATION",
+  "full_reference_model": "TFT_Base_Phase08A",
+  "ablation_configurations": 3,
+  "new_training_runs": 9,
+  "seeds_per_configuration": 3,
+  "training_targets": 154,
+  "validation_targets": 44,
+  "test_samples_loaded": 0,
+  "test_evaluated": false,
+  "full_model_mae": 0.16147504734270499,
+  "ablation_results": [
+    {
+      "model": "TFT_No_Weather",
+      "mae": 0.127792745359016,
+      "delta_mae": -0.03368230198368899,
+      "relative_mae_change_pct": -20.85913739489649,
+      "removed_variables": [
+        "temp_mean",
+        "temp_std",
+        "temp_max",
+        "temp_min",
+        "humidity_mean",
+        "humidity_std",
+        "rainfall_total",
+        "rainfall_mean",
+        "rain_days",
+        "solar_mean",
+        "solar_total",
+        "wind_mean",
+        "wind_max",
+        "root_wetness_mean",
+        "root_wetness_min"
+      ]
+    },
+    {
+      "model": "TFT_No_Soil",
+      "mae": 0.12789536909623564,
+      "delta_mae": -0.03357967824646935,
+      "relative_mae_change_pct": -20.79558346572387,
+      "removed_variables": [
+        "soil_ph",
+        "soil_soc_g_kg",
+        "soil_nitrogen_g_kg",
+        "soil_clay_pct",
+        "soil_sand_pct",
+        "soil_silt_pct"
+      ]
+    },
+    {
+      "model": "TFT_No_Cultivation",
+      "mae": 0.1787598979834354,
+      "delta_mae": 0.017284850640730404,
+      "relative_mae_change_pct": 10.704347777056892,
+      "removed_variables": [
+        "area_lag2_ha"
+      ]
+    }
+  ],
+  "same_supervised_cohort_verified": true,
+  "actual_feature_removal": true,
+  "models_retrained": true,
+  "paired_error_audit_pass": true,
+  "original_checkpoints_preserved": true,
+  "dataset_modified": false,
+  "ablation_used_to_reselect_final_model": false,
+  "figures_created": 3,
+  "limitations": [
+    "Removing inputs also changes parameter count.",
+    "Feature groups may contain correlated information.",
+    "Province can proxy some soil and cultivation information.",
+    "Cultivation is represented only by lagged planting area.",
+    "Ablation results are predictive associations, not causal effects.",
+    "Validation error changes are descriptive."
+  ],
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase09b\\20261218_084246_485153",
+  "models_path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153",
+  "figures_path": "D:\\CropYield-TFT\\reports\\phase09b\\20261218_084246_485153\\figures"
+}

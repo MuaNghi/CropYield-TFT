@@ -1,0 +1,78 @@
+{
+  "sample_id": "S0309",
+  "province": "Bắc Ninh",
+  "season": "mua",
+  "year": 2024,
+  "split": "test",
+  "model": "TFT_Full",
+  "ensemble_size": 3,
+  "prediction_mode": "retrospective_replay",
+  "forecast_horizon_reference_days": 30,
+  "history_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "unit": "ton/ha",
+  "p10": 5.189520835876465,
+  "p50": 5.57946793238322,
+  "p90": 5.819313844045003,
+  "quantile_crossing": false,
+  "inverted_interval": false,
+  "raw_quantiles_preserved": true,
+  "actual_yield_used_as_input": false,
+  "weather_features": {
+    "weather_days": 95.0,
+    "temp_mean": 28.250000000000004,
+    "temp_std": 1.75557107154169,
+    "temp_max": 35.42,
+    "temp_min": 17.27,
+    "humidity_mean": 86.98431578947368,
+    "humidity_std": 4.363346766600047,
+    "rainfall_total": 1371.72,
+    "rainfall_mean": 14.439157894736844,
+    "rain_days": 77.0,
+    "solar_mean": 15.928421052631576,
+    "solar_total": 1513.1999999999998,
+    "wind_mean": 2.038842105263158,
+    "wind_max": 8.93,
+    "root_wetness_mean": 0.868842105263158,
+    "root_wetness_min": 0.72
+  },
+  "soil_features": {
+    "soil_ph": 6.090115080728274,
+    "soil_soc_g_kg": 17.682248368258332,
+    "soil_nitrogen_g_kg": 1.7736473720371004,
+    "soil_clay_pct": 32.951975266231535,
+    "soil_sand_pct": 29.32518035039505,
+    "soil_silt_pct": 37.72274991411886
+  },
+  "area_lag2_ha": 29700.0,
+  "seed_predictions": [
+    {
+      "seed": 42,
+      "p10": 5.305844306945801,
+      "p50": 5.4763922691345215,
+      "p90": 5.540891170501709
+    },
+    {
+      "seed": 43,
+      "p10": 4.785324573516846,
+      "p50": 5.335907936096191,
+      "p90": 5.768694877624512
+    },
+    {
+      "seed": 44,
+      "p10": 5.477393627166748,
+      "p50": 5.926103591918945,
+      "p90": 6.148355484008789
+    }
+  ],
+  "historical_comparison": {
+    "actual_yield": 5.11,
+    "signed_error": 0.4694679323832194,
+    "absolute_error": 0.4694679323832194,
+    "inside_p10_p90": false,
+    "used_after_inference_only": true
+  }
+}

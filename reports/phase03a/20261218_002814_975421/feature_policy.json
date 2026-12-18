@@ -1,0 +1,23 @@
+{
+  "candidate_model_features": [
+    "area_lag2_ha"
+  ],
+  "join_keys": [
+    "province",
+    "year",
+    "season"
+  ],
+  "metadata_only": [
+    "area_source_year"
+  ],
+  "forbidden_model_features": [
+    "production_ton",
+    "production_thousand_ton",
+    "area_ha_current_season_final",
+    "calculated_yield_ton_ha",
+    "absolute_difference_ton_ha",
+    "review_required"
+  ],
+  "publication_time_verified": false,
+  "note": "Two-year lag is a conservative proxy. Historical publication vintages must still be verified."
+}

@@ -1,0 +1,4 @@
+﻿split,start_year,end_year,samples,weather_rows,provinces
+train,2010,2019,220,22022,11
+validation,2020,2021,44,4411,11
+test,2022,2024,66,6611,11

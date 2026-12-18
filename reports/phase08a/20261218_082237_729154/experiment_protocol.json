@@ -1,0 +1,85 @@
+{
+  "model": "TemporalFusionTransformer",
+  "implementation": "pytorch_forecasting",
+  "pytorch_forecasting_version": "1.4.0",
+  "torch_version": "2.7.0+cpu",
+  "training_loop": "manual_pytorch",
+  "model_config": {
+    "hidden_size": 8,
+    "hidden_continuous_size": 4,
+    "attention_head_size": 1,
+    "lstm_layers": 1,
+    "dropout": 0.2,
+    "learning_rate": 0.003,
+    "output_size": 3,
+    "optimizer": "adamw",
+    "log_interval": -1
+  },
+  "optimizer": "AdamW",
+  "weight_decay": 0.001,
+  "device": "cpu",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "batch_size": 16,
+  "max_epochs": 100,
+  "patience": 15,
+  "min_delta": 0.0001,
+  "encoder_length": 3,
+  "prediction_length": 1,
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "loss": "mean_pinball_divided_by_training_target_std",
+  "target_std": 0.7620945208401332,
+  "target": "yield_ton_ha",
+  "checkpoint_selection": "validation_p50_mae",
+  "drop_last": false,
+  "test_data_allowed": false,
+  "static_categoricals": [
+    "province",
+    "season"
+  ],
+  "static_reals": [
+    "soil_ph",
+    "soil_soc_g_kg",
+    "soil_nitrogen_g_kg",
+    "soil_clay_pct",
+    "soil_sand_pct",
+    "soil_silt_pct"
+  ],
+  "time_varying_known_reals": [
+    "year",
+    "weather_days",
+    "temp_mean",
+    "temp_std",
+    "temp_max",
+    "temp_min",
+    "humidity_mean",
+    "humidity_std",
+    "rainfall_total",
+    "rainfall_mean",
+    "rain_days",
+    "solar_mean",
+    "solar_total",
+    "wind_mean",
+    "wind_max",
+    "root_wetness_mean",
+    "root_wetness_min",
+    "area_lag2_ha"
+  ],
+  "time_varying_unknown_reals": [],
+  "source_hashes": {
+    "seasonal_panel_train.csv": "d80e0cd0112dbe6a867de00e599d160c54aa02f89a1fab35fe8a816b4b300c02",
+    "seasonal_panel_validation_context.csv": "6ae7a12ea1f0cf665e19403b69d63cfb39d836e70b5b6257bfc0d9bde71dc926",
+    "train_window_manifest.csv": "f7e049d6de1c000f38fb83b1ad41745dca547a8e781504dcf3ccfbc13980b63d",
+    "validation_window_manifest.csv": "19357b1dea59d19c5d1c11374dde29f6063b31d8282932313c57bf554bd1f587",
+    "tft_data_config.json": "4ff05909a9d9f15a4f319bd99099491a12cf8089b42c73513455c71531dab8be"
+  },
+  "dataset_parameters_file": "D:\\CropYield-TFT\\models\\phase08a\\20261218_082237_729154\\tft_dataset_parameters.joblib",
+  "dataset_parameters_sha256": "3ad041d21c105f953b74a3fed8add363f812383f293b17fdd3b627c83cc7dfc4"
+}

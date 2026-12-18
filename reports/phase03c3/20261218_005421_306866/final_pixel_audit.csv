@@ -1,0 +1,12 @@
+﻿province,total_pixels,valid_pixels,partial_invalid_pixels,identified_ph_zero,unexplained_pixels,closure_bad_pixels,partial_invalid_fraction,coverage_fraction,previous_valid_count_matches,review_required
+Bắc Ninh,13207,11644,0,0,0,0,0.0,0.881653668509124,True,False
+Hà Nam,13871,13174,0,0,0,0,0.0,0.9497512796481868,True,False
+Hà Nội,50758,42093,0,0,0,0,0.0,0.8292879940107963,True,False
+Hưng Yên,14946,13475,0,0,0,0,0.0,0.901579017797404,True,False
+Hải Dương,26868,24405,0,0,0,0,0.0,0.9083296114336757,True,False
+Hải Phòng,22050,17414,0,0,0,0,0.0,0.789750566893424,True,False
+Nam Định,25975,22768,112,112,0,0,0.004311838306063523,0.8765351299326275,True,False
+Ninh Bình,21957,20700,0,0,0,0,0.0,0.9427517420412624,True,False
+Quảng Ninh,94411,79720,0,0,0,0,0.0,0.8443931321562106,True,False
+Thái Bình,25685,23598,0,0,0,0,0.0,0.9187463500097333,True,False
+Vĩnh Phúc,22129,20331,0,0,0,0,0.0,0.9187491526955579,True,False

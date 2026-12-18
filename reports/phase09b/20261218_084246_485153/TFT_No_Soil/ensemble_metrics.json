@@ -1,0 +1,20 @@
+{
+  "mae": 0.12789536909623564,
+  "rmse": 0.18481391496230437,
+  "r2": 0.9016533340280125,
+  "mape_pct": 2.1759481768288698,
+  "bias": -0.0651116663036924,
+  "pinball_loss": 0.046934682455929785,
+  "coverage_p10_p90_pct": 79.54545454545455,
+  "mean_interval_width": 0.45110182689897943,
+  "quantile_crossings": 0,
+  "inverted_intervals": 0,
+  "model": "TFT_No_Soil",
+  "input_features": 20,
+  "removed_features": 6,
+  "parameters": 12159,
+  "training_targets": 154,
+  "validation_targets": 44,
+  "seed_mae_mean": 0.1510711482076933,
+  "seed_mae_std": 0.025015579141778255
+}

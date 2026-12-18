@@ -1,0 +1,22 @@
+{
+  "source": "ISRIC SoilGrids",
+  "depth": "5-15cm",
+  "rasters_verified": 6,
+  "rasters_grid_aligned": true,
+  "provinces": 11,
+  "soil_variables": 6,
+  "missing_feature_cells": 0,
+  "duplicate_provinces": 0,
+  "all_six_zero_excluded": 42423,
+  "remaining_texture_bad_pixels": 0,
+  "quality_review_rows": 1,
+  "minimum_common_coverage": 0.789750566893424,
+  "texture_tolerance_pct": 1.0,
+  "texture_renormalized": false,
+  "common_mask_used": true,
+  "complete": false,
+  "diagnosis": "All-six-zero non-soil cells were detected. Excluding them with a common mask resolved texture closure violations.",
+  "approved_soil_dataset": null,
+  "candidate_soil_dataset": "D:\\CropYield-TFT\\data\\interim\\20261218_005256_065474\\soil_static_features_candidate.csv",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase03c2\\20261218_005256_065474"
+}

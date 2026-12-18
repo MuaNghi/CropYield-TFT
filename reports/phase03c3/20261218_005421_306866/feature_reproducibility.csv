@@ -1,0 +1,7 @@
+﻿feature,max_absolute_difference,match
+soil_ph,0.0,True
+soil_soc_g_kg,0.0,True
+soil_nitrogen_g_kg,0.0,True
+soil_clay_pct,0.0,True
+soil_sand_pct,0.0,True
+soil_silt_pct,0.0,True

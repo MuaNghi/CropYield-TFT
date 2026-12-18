@@ -1,0 +1,215 @@
+[
+  {
+    "sample_id": "S0221",
+    "province": "Bắc Ninh",
+    "season": "mua",
+    "year": 2020,
+    "split": "validation",
+    "model": "TFT_Full",
+    "ensemble_size": 3,
+    "prediction_mode": "retrospective_replay",
+    "forecast_horizon_reference_days": 30,
+    "history_years": [
+      2017,
+      2018,
+      2019
+    ],
+    "unit": "ton/ha",
+    "p10": 5.464227040608724,
+    "p50": 5.86284875869751,
+    "p90": 6.026614824930827,
+    "quantile_crossing": false,
+    "inverted_interval": false,
+    "raw_quantiles_preserved": true,
+    "actual_yield_used_as_input": false,
+    "weather_features": {
+      "weather_days": 95.0,
+      "temp_mean": 28.30873684210526,
+      "temp_std": 1.4125548320031516,
+      "temp_max": 34.6,
+      "temp_min": 18.89,
+      "humidity_mean": 86.87073684210526,
+      "humidity_std": 4.092532962241412,
+      "rainfall_total": 793.84,
+      "rainfall_mean": 8.35621052631579,
+      "rain_days": 68.0,
+      "solar_mean": 16.775684210526315,
+      "solar_total": 1593.69,
+      "wind_mean": 1.9707368421052631,
+      "wind_max": 6.25,
+      "root_wetness_mean": 0.7181052631578947,
+      "root_wetness_min": 0.59
+    },
+    "soil_features": {
+      "soil_ph": 6.090115080728274,
+      "soil_soc_g_kg": 17.682248368258332,
+      "soil_nitrogen_g_kg": 1.7736473720371004,
+      "soil_clay_pct": 32.951975266231535,
+      "soil_sand_pct": 29.32518035039505,
+      "soil_silt_pct": 37.72274991411886
+    },
+    "area_lag2_ha": 32700.000000000004,
+    "seed_predictions": [
+      {
+        "seed": 42,
+        "p10": 5.710766315460205,
+        "p50": 5.865472793579102,
+        "p90": 5.932167053222656
+      },
+      {
+        "seed": 43,
+        "p10": 5.098489761352539,
+        "p50": 5.745876789093018,
+        "p90": 5.987321376800537
+      },
+      {
+        "seed": 44,
+        "p10": 5.583425045013428,
+        "p50": 5.97719669342041,
+        "p90": 6.160356044769287
+      }
+    ]
+  },
+  {
+    "sample_id": "S0265",
+    "province": "Bắc Ninh",
+    "season": "mua",
+    "year": 2022,
+    "split": "test",
+    "model": "TFT_Full",
+    "ensemble_size": 3,
+    "prediction_mode": "retrospective_replay",
+    "forecast_horizon_reference_days": 30,
+    "history_years": [
+      2019,
+      2020,
+      2021
+    ],
+    "unit": "ton/ha",
+    "p10": 5.347261905670166,
+    "p50": 5.770044008890788,
+    "p90": 5.9463450113932295,
+    "quantile_crossing": false,
+    "inverted_interval": false,
+    "raw_quantiles_preserved": true,
+    "actual_yield_used_as_input": false,
+    "weather_features": {
+      "weather_days": 95.0,
+      "temp_mean": 28.03052631578948,
+      "temp_std": 0.9460819185675932,
+      "temp_max": 34.26,
+      "temp_min": 22.44,
+      "humidity_mean": 87.24926315789475,
+      "humidity_std": 3.795578962958583,
+      "rainfall_total": 1137.8700000000003,
+      "rainfall_mean": 11.977578947368425,
+      "rain_days": 73.0,
+      "solar_mean": 17.214842105263156,
+      "solar_total": 1635.41,
+      "wind_mean": 1.678842105263158,
+      "wind_max": 4.06,
+      "root_wetness_mean": 0.8864210526315792,
+      "root_wetness_min": 0.78
+    },
+    "soil_features": {
+      "soil_ph": 6.090115080728274,
+      "soil_soc_g_kg": 17.682248368258332,
+      "soil_nitrogen_g_kg": 1.7736473720371004,
+      "soil_clay_pct": 32.951975266231535,
+      "soil_sand_pct": 29.32518035039505,
+      "soil_silt_pct": 37.72274991411886
+    },
+    "area_lag2_ha": 31500.0,
+    "seed_predictions": [
+      {
+        "seed": 42,
+        "p10": 5.64400577545166,
+        "p50": 5.707932472229004,
+        "p90": 5.797572135925293
+      },
+      {
+        "seed": 43,
+        "p10": 5.042982578277588,
+        "p50": 5.689116954803467,
+        "p90": 5.955254077911377
+      },
+      {
+        "seed": 44,
+        "p10": 5.35479736328125,
+        "p50": 5.913082599639893,
+        "p90": 6.086208820343018
+      }
+    ]
+  },
+  {
+    "sample_id": "S0309",
+    "province": "Bắc Ninh",
+    "season": "mua",
+    "year": 2024,
+    "split": "test",
+    "model": "TFT_Full",
+    "ensemble_size": 3,
+    "prediction_mode": "retrospective_replay",
+    "forecast_horizon_reference_days": 30,
+    "history_years": [
+      2021,
+      2022,
+      2023
+    ],
+    "unit": "ton/ha",
+    "p10": 5.189520835876465,
+    "p50": 5.57946793238322,
+    "p90": 5.819313844045003,
+    "quantile_crossing": false,
+    "inverted_interval": false,
+    "raw_quantiles_preserved": true,
+    "actual_yield_used_as_input": false,
+    "weather_features": {
+      "weather_days": 95.0,
+      "temp_mean": 28.250000000000004,
+      "temp_std": 1.75557107154169,
+      "temp_max": 35.42,
+      "temp_min": 17.27,
+      "humidity_mean": 86.98431578947368,
+      "humidity_std": 4.363346766600047,
+      "rainfall_total": 1371.72,
+      "rainfall_mean": 14.439157894736844,
+      "rain_days": 77.0,
+      "solar_mean": 15.928421052631576,
+      "solar_total": 1513.1999999999998,
+      "wind_mean": 2.038842105263158,
+      "wind_max": 8.93,
+      "root_wetness_mean": 0.868842105263158,
+      "root_wetness_min": 0.72
+    },
+    "soil_features": {
+      "soil_ph": 6.090115080728274,
+      "soil_soc_g_kg": 17.682248368258332,
+      "soil_nitrogen_g_kg": 1.7736473720371004,
+      "soil_clay_pct": 32.951975266231535,
+      "soil_sand_pct": 29.32518035039505,
+      "soil_silt_pct": 37.72274991411886
+    },
+    "area_lag2_ha": 29700.0,
+    "seed_predictions": [
+      {
+        "seed": 42,
+        "p10": 5.305844306945801,
+        "p50": 5.4763922691345215,
+        "p90": 5.540891170501709
+      },
+      {
+        "seed": 43,
+        "p10": 4.785324573516846,
+        "p50": 5.335907936096191,
+        "p90": 5.768694877624512
+      },
+      {
+        "seed": 44,
+        "p10": 5.477393627166748,
+        "p50": 5.926103591918945,
+        "p90": 6.148355484008789
+      }
+    ]
+  }
+]

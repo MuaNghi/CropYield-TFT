@@ -1,0 +1,7 @@
+{
+  "family": "dl",
+  "split": "test",
+  "models_evaluated": 10,
+  "samples_per_model": 66,
+  "complete": true
+}

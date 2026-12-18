@@ -1,0 +1,92 @@
+[
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\experiment_protocol.json",
+    "sha256": "11858b5e65074a73069348f297477d2e29515723364b8c836bf023fdbe3f28f4",
+    "bytes": 2422
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\figures\\01_validation_model_comparison.png",
+    "sha256": "64a741f7ccd0e51e3e1d1bed3168d600ef9a7f6b74df9a2c84af2fc6a2beee60",
+    "bytes": 63813
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\figures\\02_tft_actual_vs_predicted.png",
+    "sha256": "60c8fbb80ced23c842220454fd447a846d350df3184a341d4815574747f042d7",
+    "bytes": 78710
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\figures\\03_tft_training_curves.png",
+    "sha256": "9087da064680e8eaab58bacc6d16e257f43a47c99f9da92d8b826449b4adff60",
+    "bytes": 131951
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\figures\\04_tft_quantile_forecasts.png",
+    "sha256": "980c722ff46beb042f14f54dc220cb82c9922a55cf1c558035157f2dc70113d9",
+    "bytes": 194178
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\model_registry.json",
+    "sha256": "23fbb50241fde69da32590366903d2fe29274d00cdc174cc2c0974a035c28c25",
+    "bytes": 2988
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\seed_metrics.csv",
+    "sha256": "3ba4047deafc9dc1194b570f65fe0ba391ec37e7bde93f903aa4e5aca2db71d4",
+    "bytes": 1319
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\summary.json",
+    "sha256": "d19dca60265398e9833cdff00240da80b29178c6e40207c31bc7f25504482616",
+    "bytes": 1580
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\training_history.csv",
+    "sha256": "e47dff9fa7fa66857d8fcd9b2733e0bd8b22430e5239b934f0273cdf36db764d",
+    "bytes": 15688
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\validation_comparison.csv",
+    "sha256": "7ccaaeaad5dea1dddfd531e0e9c1ddbe63c7641fd1534df2edcf80700569439f",
+    "bytes": 1122
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\validation_predictions.csv",
+    "sha256": "67aaac36d46f0124ba97a13e8fffef9ad040a0b881f99d7e3921651dabfa38ee",
+    "bytes": 6393
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\validation_seed_42.csv",
+    "sha256": "722cc8279b70072ef7d809f99f2d2e6d5883b0237908c8f40fc3a40dfb41e234",
+    "bytes": 3472
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\validation_seed_43.csv",
+    "sha256": "b2c709e91015f90e44cb0af970a2457f046390806b6a78ac6124a79507fba71e",
+    "bytes": 3475
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\validation_seed_44.csv",
+    "sha256": "dee68dc1ec1929f7b503abd36eb0051d2d4a4207b902b6312d8b8e74701b17c1",
+    "bytes": 3489
+  },
+  {
+    "path": "D:\\CropYield-TFT\\models\\phase08a\\20261218_082237_729154\\tft_dataset_parameters.joblib",
+    "sha256": "3ad041d21c105f953b74a3fed8add363f812383f293b17fdd3b627c83cc7dfc4",
+    "bytes": 14206
+  },
+  {
+    "path": "D:\\CropYield-TFT\\models\\phase08a\\20261218_082237_729154\\tft_seed_42.pt",
+    "sha256": "a36b265c683f24e2d217cf26273146f50d35c91afb434fd26cb514e673633440",
+    "bytes": 345349
+  },
+  {
+    "path": "D:\\CropYield-TFT\\models\\phase08a\\20261218_082237_729154\\tft_seed_43.pt",
+    "sha256": "9e0c1f1b0faaeddebe5697c83a6306c3ffdc08070bad0e023c6e879d2b91cf5c",
+    "bytes": 345349
+  },
+  {
+    "path": "D:\\CropYield-TFT\\models\\phase08a\\20261218_082237_729154\\tft_seed_44.pt",
+    "sha256": "612753f1126e9babfe1fa779e62bb6337fcfa70f27e57a5b1382fbbc67863877",
+    "bytes": 345349
+  }
+]

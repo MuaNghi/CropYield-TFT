@@ -1,0 +1,524 @@
+[
+  {
+    "category": "phase06",
+    "path": "D:\\CropYield-TFT\\models\\phase06\\20261218_080327_765220\\GlobalMean.json",
+    "sha256": "61c5b1ecaea373645cb58f58d6f0935025d59c1b8cb5866494b35c2ee1ba10fa",
+    "bytes": 186
+  },
+  {
+    "category": "phase06",
+    "path": "D:\\CropYield-TFT\\models\\phase06\\20261218_080327_765220\\LinearRegression_calendar.joblib",
+    "sha256": "eb107269a6318b23f32c4c116fd43fc5edfd97587b98a7edde8f15aadc142d05",
+    "bytes": 3794
+  },
+  {
+    "category": "phase06",
+    "path": "D:\\CropYield-TFT\\models\\phase06\\20261218_080327_765220\\ProvinceSeasonMean.json",
+    "sha256": "1aa1c49a9825bc22484470572781d223a860cedfe9286cb5c2b0a81e51d3a866",
+    "bytes": 2487
+  },
+  {
+    "category": "phase06",
+    "path": "D:\\CropYield-TFT\\models\\phase06\\20261218_080327_765220\\RandomForest_full.joblib",
+    "sha256": "03b5da46266051fca2a596e59e9d8abafc2dbbec47589b826eb72bf14db65885",
+    "bytes": 2111363
+  },
+  {
+    "category": "phase06",
+    "path": "D:\\CropYield-TFT\\models\\phase06\\20261218_080327_765220\\RandomForest_reduced.joblib",
+    "sha256": "8c628c16c7c27dcd63a3cfdc3d4b60fa6e4ae3268aebaa92d8e0ece372af8341",
+    "bytes": 2101747
+  },
+  {
+    "category": "phase06",
+    "path": "D:\\CropYield-TFT\\models\\phase06\\20261218_080327_765220\\Ridge_calendar.joblib",
+    "sha256": "4fdc4e86933a9345a9e98038ac98179ea9b797aa2002801e1b508c97bf265336",
+    "bytes": 3250
+  },
+  {
+    "category": "phase06",
+    "path": "D:\\CropYield-TFT\\models\\phase06\\20261218_080327_765220\\Ridge_full.joblib",
+    "sha256": "e4816f6bb356d57bed8ee654adf9fc3f06c1a4e614436626f6d54f5c4e63d0d6",
+    "bytes": 5066
+  },
+  {
+    "category": "phase06",
+    "path": "D:\\CropYield-TFT\\models\\phase06\\20261218_080327_765220\\Ridge_reduced.joblib",
+    "sha256": "8ae44b1b834de264544e45c3fc8475a9f74a9c4ed72bc8faf694da8c39207fca",
+    "bytes": 4618
+  },
+  {
+    "category": "phase06",
+    "path": "D:\\CropYield-TFT\\models\\phase06\\20261218_080327_765220\\SeasonMean.json",
+    "sha256": "f8d7e8dc306c8f711f0835786da20ccedc86dc01acde42babc8308921879942e",
+    "bytes": 368
+  },
+  {
+    "category": "phase06",
+    "path": "D:\\CropYield-TFT\\models\\phase06\\20261218_080327_765220\\XGBoost_full.joblib",
+    "sha256": "65328c944baf1fc4722bb50287ad9a9d76d37c52248c720c7f9ca976393cb7d9",
+    "bytes": 210753
+  },
+  {
+    "category": "phase06",
+    "path": "D:\\CropYield-TFT\\models\\phase06\\20261218_080327_765220\\XGBoost_reduced.joblib",
+    "sha256": "b4d8f93bab7e3bc0fbfddce08b265bd9383cbe0d67bdd72b3ecc17ed7e40cd6a",
+    "bytes": 210553
+  },
+  {
+    "category": "phase07b",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\GRU_seed42.pt",
+    "sha256": "08dfc73ee83d1dee756c5ca96f650ff85636cbbef7fa18a3c747b73198e63e44",
+    "bytes": 17911
+  },
+  {
+    "category": "phase07b",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\GRU_seed43.pt",
+    "sha256": "1e15405590565cdc8b8515abd482b0908f6b7250b2babe45e7e8e5a71587949b",
+    "bytes": 17911
+  },
+  {
+    "category": "phase07b",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\GRU_seed44.pt",
+    "sha256": "650ba0563f5e73a8b7b8a4fc14012f2d61cf78dd849c5d456ebe1e957aac15c4",
+    "bytes": 17911
+  },
+  {
+    "category": "phase07b",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\LSTM_seed42.pt",
+    "sha256": "8429c65025b42dbefcd3b36fe29903064a23a1c83eb112c557c4f3a486420325",
+    "bytes": 21445
+  },
+  {
+    "category": "phase07b",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\LSTM_seed43.pt",
+    "sha256": "f9530d7366bd31565af7defa50e7eb46af2001c0a1f81401402b59cbbce9c860",
+    "bytes": 21445
+  },
+  {
+    "category": "phase07b",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\LSTM_seed44.pt",
+    "sha256": "1aa764a6f17476c292fc6744c38a4bad1b06f7b2fe5793f2b7fc7e4c0a1d9260",
+    "bytes": 21445
+  },
+  {
+    "category": "phase07b",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\province_season_mean_matched.csv",
+    "sha256": "52549c9f306c348754fdc39796a5682b77ed1e52cf2e23e5186b8b370f461336",
+    "bytes": 801
+  },
+  {
+    "category": "phase07b",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\recurrent_config.json",
+    "sha256": "900ae10875f60f5d74cb4a97d72825ce23fe8591c6fa7d1b26dba338c14abba8",
+    "bytes": 661
+  },
+  {
+    "category": "phase07b",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\recurrent_preprocessors.joblib",
+    "sha256": "3338641890d8b26bc61fdd88fa0b94504b0d5f4f1b58ee8cd144a45f485fd322",
+    "bytes": 3068
+  },
+  {
+    "category": "phase07b",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\Ridge_current_matched.joblib",
+    "sha256": "6db0d598a27e1814ff32a9e019f161bfb39bc0ead1c3fba86f613d52c8f213b9",
+    "bytes": 5201
+  },
+  {
+    "category": "phase07b",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\Ridge_history_matched.joblib",
+    "sha256": "759252526ba6b9736678f141bf9a556ff282add07a913e38b52990bdf4218207",
+    "bytes": 10081
+  },
+  {
+    "category": "phase08a",
+    "path": "D:\\CropYield-TFT\\models\\phase08a\\20261218_082237_729154\\tft_dataset_parameters.joblib",
+    "sha256": "3ad041d21c105f953b74a3fed8add363f812383f293b17fdd3b627c83cc7dfc4",
+    "bytes": 14206
+  },
+  {
+    "category": "phase08a",
+    "path": "D:\\CropYield-TFT\\models\\phase08a\\20261218_082237_729154\\tft_seed_42.pt",
+    "sha256": "a36b265c683f24e2d217cf26273146f50d35c91afb434fd26cb514e673633440",
+    "bytes": 345349
+  },
+  {
+    "category": "phase08a",
+    "path": "D:\\CropYield-TFT\\models\\phase08a\\20261218_082237_729154\\tft_seed_43.pt",
+    "sha256": "9e0c1f1b0faaeddebe5697c83a6306c3ffdc08070bad0e023c6e879d2b91cf5c",
+    "bytes": 345349
+  },
+  {
+    "category": "phase08a",
+    "path": "D:\\CropYield-TFT\\models\\phase08a\\20261218_082237_729154\\tft_seed_44.pt",
+    "sha256": "612753f1126e9babfe1fa779e62bb6337fcfa70f27e57a5b1382fbbc67863877",
+    "bytes": 345349
+  },
+  {
+    "category": "phase08b_selected",
+    "path": "D:\\CropYield-TFT\\models\\phase08b\\20261218_082750_842860\\selected\\tft_dataset_parameters.joblib",
+    "sha256": "2a0abb08ff401bb34dc0f63fb74e897b477cd2b6414e83b83951de27edca5aca",
+    "bytes": 14174
+  },
+  {
+    "category": "phase08b_selected",
+    "path": "D:\\CropYield-TFT\\models\\phase08b\\20261218_082750_842860\\selected\\tft_seed_42.pt",
+    "sha256": "21b783adf5faf5b7b206aab1a67cc6f0f1e00a6e42a59e88bd7319f73deabd23",
+    "bytes": 345349
+  },
+  {
+    "category": "phase08b_selected",
+    "path": "D:\\CropYield-TFT\\models\\phase08b\\20261218_082750_842860\\selected\\tft_seed_43.pt",
+    "sha256": "460a77ac93b6541811edc61161264b6552c88d2773cd7ccd45953c09dde51d89",
+    "bytes": 345349
+  },
+  {
+    "category": "phase08b_selected",
+    "path": "D:\\CropYield-TFT\\models\\phase08b\\20261218_082750_842860\\selected\\tft_seed_44.pt",
+    "sha256": "8681b5eeb6b4dedc98ce03c03013b08b9eff52b4f80e3685bdfc820562ac5cce",
+    "bytes": 345349
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Cultivation\\tft_dataset_parameters.joblib",
+    "sha256": "74dd5f77201febcd97ffdad44b0fef0a135bc4bb31459f33cbe43a477f9c59d7",
+    "bytes": 13710
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Cultivation\\tft_seed_42.pt",
+    "sha256": "fde8a8491d41af9b454e77c7342afc819b52300f5961a0551a02de25dedd81d7",
+    "bytes": 332117
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Cultivation\\tft_seed_43.pt",
+    "sha256": "6505ba7d42c643bd65121b50424740aee7957c4e5de83f594dffb9b33f134d60",
+    "bytes": 332117
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Cultivation\\tft_seed_44.pt",
+    "sha256": "76dd5ebdcec478c894c7c5c4d051d451e9ff8f01973f412d8c6f433824f5889d",
+    "bytes": 332117
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Soil\\tft_dataset_parameters.joblib",
+    "sha256": "e150c640647aa3818980d8fc9793f0709fc2293554f2d905dc7f843c872ff438",
+    "bytes": 11390
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Soil\\tft_seed_42.pt",
+    "sha256": "a9d73816bb1a7bc55fdb087f4cba8a52f0116b0f03c679626bcd176899e41145",
+    "bytes": 303081
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Soil\\tft_seed_43.pt",
+    "sha256": "b857be598c83e5c5409664e58ec2457d64a2a1deedd70ec8b4dcae5c60c8ffc7",
+    "bytes": 303081
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Soil\\tft_seed_44.pt",
+    "sha256": "a4e1b133b252f38a50d5e1529ecaa9c5482f9b8c8557ded0c26b6f67fe4779fd",
+    "bytes": 303081
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Weather\\tft_dataset_parameters.joblib",
+    "sha256": "5a687efd2efc5a35e2a4b519eb588a6c806fe5dc9a321e1fd3c28a97d79c4ea8",
+    "bytes": 7246
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Weather\\tft_seed_42.pt",
+    "sha256": "845047d5840d8aa9b66dceeb4615a52f85d200bbc6a3daa26ea5d0934f0ea28e",
+    "bytes": 145717
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Weather\\tft_seed_43.pt",
+    "sha256": "9e89438bc24cc64dfe0bd470573af264bcf9f5b7a28db934fe50e99f637520f8",
+    "bytes": 145717
+  },
+  {
+    "category": "phase09b",
+    "path": "D:\\CropYield-TFT\\models\\phase09b\\20261218_084246_485153\\TFT_No_Weather\\tft_seed_44.pt",
+    "sha256": "0becf6783e37edbce9728a9008f2032a9edb6b3d52f550004b8b93ca3dbd4c50",
+    "bytes": 145717
+  },
+  {
+    "category": "dataset",
+    "path": "D:\\CropYield-TFT\\data\\processed\\20261218_075710_601516\\tabular_train.csv",
+    "sha256": "dcf441eadbf2aaa15a4c169003889ba5898932417dea7326249e19a6afd911ef",
+    "bytes": 80013
+  },
+  {
+    "category": "dataset",
+    "path": "D:\\CropYield-TFT\\data\\processed\\20261218_075710_601516\\tabular_validation.csv",
+    "sha256": "b7345c40858650583e82ec1ce073b5c451af39163426fd29b7296d6d585e62d5",
+    "bytes": 16542
+  },
+  {
+    "category": "dataset",
+    "path": "D:\\CropYield-TFT\\data\\processed\\20261218_075710_601516\\feature_schema.json",
+    "sha256": "c2c96e6d6a87941034df76802f509e59f9ed4d0b28690c2f813a10cf811e939c",
+    "bytes": 2771
+  },
+  {
+    "category": "tft_dataset",
+    "path": "D:\\CropYield-TFT\\data\\deep_learning\\20261218_081452_149796\\seasonal_panel_train.csv",
+    "sha256": "d80e0cd0112dbe6a867de00e599d160c54aa02f89a1fab35fe8a816b4b300c02",
+    "bytes": 79261
+  },
+  {
+    "category": "tft_dataset",
+    "path": "D:\\CropYield-TFT\\data\\deep_learning\\20261218_081452_149796\\seasonal_panel_validation_context.csv",
+    "sha256": "6ae7a12ea1f0cf665e19403b69d63cfb39d836e70b5b6257bfc0d9bde71dc926",
+    "bytes": 95252
+  },
+  {
+    "category": "tft_dataset",
+    "path": "D:\\CropYield-TFT\\data\\deep_learning\\20261218_081452_149796\\train_window_manifest.csv",
+    "sha256": "f7e049d6de1c000f38fb83b1ad41745dca547a8e781504dcf3ccfbc13980b63d",
+    "bytes": 7021
+  },
+  {
+    "category": "tft_dataset",
+    "path": "D:\\CropYield-TFT\\data\\deep_learning\\20261218_081452_149796\\validation_window_manifest.csv",
+    "sha256": "19357b1dea59d19c5d1c11374dde29f6063b31d8282932313c57bf554bd1f587",
+    "bytes": 2286
+  },
+  {
+    "category": "tft_dataset",
+    "path": "D:\\CropYield-TFT\\data\\deep_learning\\20261218_081452_149796\\tft_data_config.json",
+    "sha256": "4ff05909a9d9f15a4f319bd99099491a12cf8089b42c73513455c71531dab8be",
+    "bytes": 1794
+  },
+  {
+    "category": "report_phase04a",
+    "path": "D:\\CropYield-TFT\\reports\\phase04a\\20261218_075710_601516\\summary.json",
+    "sha256": "0b6ee9b7c4b9d6d2801cbb25d9862040413a6969b4a9869ee14c1cbe195280be",
+    "bytes": 1454
+  },
+  {
+    "category": "report_phase04a",
+    "path": "D:\\CropYield-TFT\\reports\\phase04a\\20261218_075710_601516\\output_manifest.json",
+    "sha256": "19ae52404308adcb48e22ce6d8693d1e79a40d5ad0a931000a857bcb63c37e73",
+    "bytes": 1727
+  },
+  {
+    "category": "report_phase06",
+    "path": "D:\\CropYield-TFT\\reports\\phase06\\20261218_080327_765220\\summary.json",
+    "sha256": "a4fa4ca72ae12ced4ee9fb410da783c99b7646c5954ac772b13be7dfa983c25e",
+    "bytes": 1023
+  },
+  {
+    "category": "report_phase06",
+    "path": "D:\\CropYield-TFT\\reports\\phase06\\20261218_080327_765220\\model_registry.json",
+    "sha256": "ec077cd28dd017ad59ddeb79b4568ff222e8afea2182711599d6d99d7a25832c",
+    "bytes": 7103
+  },
+  {
+    "category": "report_phase06",
+    "path": "D:\\CropYield-TFT\\reports\\phase06\\20261218_080327_765220\\experiment_protocol.json",
+    "sha256": "22e84e1c3759aeee7170d5a391cc55c39727d8acb40373f00412f3875f28c22f",
+    "bytes": 2114
+  },
+  {
+    "category": "report_phase06",
+    "path": "D:\\CropYield-TFT\\reports\\phase06\\20261218_080327_765220\\feature_sets.json",
+    "sha256": "dcda6043bcd17600b45c676b56533cb830ff040e4aae1d64c26e0591696c436c",
+    "bytes": 928
+  },
+  {
+    "category": "report_phase06",
+    "path": "D:\\CropYield-TFT\\reports\\phase06\\20261218_080327_765220\\validation_metrics.csv",
+    "sha256": "b340f91ee22840e19df9290c6460022193c3d8c3c02659518991c39ae24c7de7",
+    "bytes": 2789
+  },
+  {
+    "category": "report_phase06b",
+    "path": "D:\\CropYield-TFT\\reports\\phase06b\\20261218_080748_990565\\summary.json",
+    "sha256": "2d4d5a887c2b1e786598111ab9e9bed4475469b107502d550dd30a115af162dd",
+    "bytes": 752
+  },
+  {
+    "category": "report_phase07a",
+    "path": "D:\\CropYield-TFT\\reports\\phase07a\\20261218_081452_149796\\summary.json",
+    "sha256": "5c45652d880508ee4f7658965e349d1199dbe72760506975dd9f526c7418d267",
+    "bytes": 1030
+  },
+  {
+    "category": "report_phase07a",
+    "path": "D:\\CropYield-TFT\\reports\\phase07a\\20261218_081452_149796\\output_manifest.json",
+    "sha256": "9805ae472f7f1aee048d173c69b2913c489d3cb840ddf466437c848691e5f863",
+    "bytes": 816
+  },
+  {
+    "category": "report_phase07b",
+    "path": "D:\\CropYield-TFT\\reports\\phase07b\\20261218_081937_380145\\summary.json",
+    "sha256": "7ee6d24f70cbc64a475400d89ca9cb9e7fa0bf7e02c1c7bcd899784f3660009b",
+    "bytes": 1149
+  },
+  {
+    "category": "report_phase07b",
+    "path": "D:\\CropYield-TFT\\reports\\phase07b\\20261218_081937_380145\\model_registry.json",
+    "sha256": "3cbab7dd2bcd632001ea5143d043efcb2bc34048c2c2da3abb116d100170f860",
+    "bytes": 2121
+  },
+  {
+    "category": "report_phase07b",
+    "path": "D:\\CropYield-TFT\\reports\\phase07b\\20261218_081937_380145\\validation_comparison.csv",
+    "sha256": "dce9be6334753a2ece6dd0a1723f3e2548b9fbeaffd236a9907c215746f93622",
+    "bytes": 909
+  },
+  {
+    "category": "report_phase08a",
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\summary.json",
+    "sha256": "d19dca60265398e9833cdff00240da80b29178c6e40207c31bc7f25504482616",
+    "bytes": 1580
+  },
+  {
+    "category": "report_phase08a",
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\model_registry.json",
+    "sha256": "23fbb50241fde69da32590366903d2fe29274d00cdc174cc2c0974a035c28c25",
+    "bytes": 2988
+  },
+  {
+    "category": "report_phase08a",
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\experiment_protocol.json",
+    "sha256": "11858b5e65074a73069348f297477d2e29515723364b8c836bf023fdbe3f28f4",
+    "bytes": 2422
+  },
+  {
+    "category": "report_phase08a",
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\validation_comparison.csv",
+    "sha256": "7ccaaeaad5dea1dddfd531e0e9c1ddbe63c7641fd1534df2edcf80700569439f",
+    "bytes": 1122
+  },
+  {
+    "category": "report_phase08a",
+    "path": "D:\\CropYield-TFT\\reports\\phase08a\\20261218_082237_729154\\output_manifest.json",
+    "sha256": "41252697df3b33315f51333cadace0978feb0cbdf96168a1e09fa72ea0d32570",
+    "bytes": 3903
+  },
+  {
+    "category": "report_phase08b",
+    "path": "D:\\CropYield-TFT\\reports\\phase08b\\20261218_082750_842860\\summary.json",
+    "sha256": "699d2bf9f7af9e7b6d0eb4135f4bb7e4cee159c785c0d27397582048b008af4d",
+    "bytes": 1723
+  },
+  {
+    "category": "report_phase08b",
+    "path": "D:\\CropYield-TFT\\reports\\phase08b\\20261218_082750_842860\\final_model_registry.json",
+    "sha256": "dc1518f32e489a125d8429db02f5f54b16eed6512ec4f69452b72ae975979bba",
+    "bytes": 3785
+  },
+  {
+    "category": "report_phase08b",
+    "path": "D:\\CropYield-TFT\\reports\\phase08b\\20261218_082750_842860\\final_validation_comparison.csv",
+    "sha256": "0fa4aa0105c855b99446c09ca3aee61ef387c27d201dfb042176723beac00ff4",
+    "bytes": 1300
+  },
+  {
+    "category": "report_phase08b",
+    "path": "D:\\CropYield-TFT\\reports\\phase08b\\20261218_082750_842860\\output_manifest.json",
+    "sha256": "30c99ecd981e1f5d07fce58ac99057846c997b42c274bf8189bd32fc3ac409be",
+    "bytes": 13689
+  },
+  {
+    "category": "report_phase08b",
+    "path": "D:\\CropYield-TFT\\reports\\phase08b\\20261218_082750_842860\\configuration_decision.json",
+    "sha256": "96ee046ecb0caebff44dc3fbdf372244ee4c293c2c63664101cca59eafbe42b9",
+    "bytes": 448
+  },
+  {
+    "category": "report_phase09a",
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\summary.json",
+    "sha256": "2030aa12ec1ef0de3045ae5f8bf2629fa8bf6f31d5fc172edda6a2c7a49f6482",
+    "bytes": 1311
+  },
+  {
+    "category": "report_phase09a",
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\output_manifest.json",
+    "sha256": "a1f3762df62ac50b36d30662897515217556c5430737d7b96f747e02ab2efcda",
+    "bytes": 3110
+  },
+  {
+    "category": "report_phase09b",
+    "path": "D:\\CropYield-TFT\\reports\\phase09b\\20261218_084246_485153\\summary.json",
+    "sha256": "f7b8f385f458aa83efb836cf5f28fa2e0f191eac742e71634afd256514b2b40b",
+    "bytes": 2516
+  },
+  {
+    "category": "report_phase09b",
+    "path": "D:\\CropYield-TFT\\reports\\phase09b\\20261218_084246_485153\\output_manifest.json",
+    "sha256": "f2ba7722c0d0aaf50da5b1efc0ffba04a5d82c4c5b84536270eb5e196563e89d",
+    "bytes": 10860
+  },
+  {
+    "category": "report_phase09b",
+    "path": "D:\\CropYield-TFT\\reports\\phase09b\\20261218_084246_485153\\ablation_protocol.json",
+    "sha256": "6593270f1821d1ead8ed3437a1ab503b0ac7ff76c61e4e8314bfff7d01118331",
+    "bytes": 1896
+  },
+  {
+    "category": "report_phase09b",
+    "path": "D:\\CropYield-TFT\\reports\\phase09b\\20261218_084246_485153\\ablation_comparison.csv",
+    "sha256": "c990d0b450fd2d467fc9c1ab8548189aa24a0ec4625cec9e4db0fe22f1e9e611",
+    "bytes": 1437
+  },
+  {
+    "category": "source_code",
+    "path": "D:\\CropYield-TFT\\scripts\\phase06_train_ml_baselines.py",
+    "sha256": "2194be3082af786b550291dea265ff2f37c7cb52e9c97ae5ac664429a1d7d420",
+    "bytes": 25601
+  },
+  {
+    "category": "source_code",
+    "path": "D:\\CropYield-TFT\\scripts\\phase06b_audit_models.py",
+    "sha256": "72e985514ae462ab9fa62b8d0ccf4822e543632eefed40254fb19e5a655f1882",
+    "bytes": 16479
+  },
+  {
+    "category": "source_code",
+    "path": "D:\\CropYield-TFT\\scripts\\phase07a_prepare_tft.py",
+    "sha256": "070b1901992b994707b51045108ceb5430bf3bee44b6f9ea24436147878fd9df",
+    "bytes": 19838
+  },
+  {
+    "category": "source_code",
+    "path": "D:\\CropYield-TFT\\scripts\\phase07b_train_recurrent.py",
+    "sha256": "52a68f80881a68e1ce283d96bff62b1aeaf0ef62e6ce285f67eb5314d01b789e",
+    "bytes": 41216
+  },
+  {
+    "category": "source_code",
+    "path": "D:\\CropYield-TFT\\scripts\\phase08a_train_tft.py",
+    "sha256": "8ded7a491184e4d1812722aa2a361628b4f758dd8b06219ec96ef2875aeb52d8",
+    "bytes": 35231
+  },
+  {
+    "category": "source_code",
+    "path": "D:\\CropYield-TFT\\scripts\\phase08b_tune_tft.py",
+    "sha256": "36daab0453bb8c27bca771e6db6895ff5d9ae0a993de97c4fcafe476b5705265",
+    "bytes": 24762
+  },
+  {
+    "category": "source_code",
+    "path": "D:\\CropYield-TFT\\scripts\\phase09a_explain_tft.py",
+    "sha256": "9299a80803dad6f30fcf91ef644c78b7680ca59eb9cc51f93a1b843524b1d12b",
+    "bytes": 25006
+  },
+  {
+    "category": "source_code",
+    "path": "D:\\CropYield-TFT\\scripts\\phase09b_ablation_tft.py",
+    "sha256": "68edf2157399207f55863c2e1459c8281dbf647aef28a6135a10efc30eb77b44",
+    "bytes": 24853
+  }
+]

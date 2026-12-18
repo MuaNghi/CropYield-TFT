@@ -1,0 +1,72 @@
+[
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\checkpoint_audit.csv",
+    "sha256": "53ca03575b21ac004e497bc1e99687f17ef0ad559a70a4e2aab73d193ba06dbd",
+    "bytes": 442
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\explanation_seed_stability.csv",
+    "sha256": "adf78834927e6f8f3a835c0fe178fb66d913456ef4da610c8d18cd19e19e7398",
+    "bytes": 6999
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\figures\\01_static_variable_selection.png",
+    "sha256": "bae205d915a82a7b57e523355192011006857b72d19653954ff0d6df4f5030db",
+    "bytes": 56266
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\figures\\02_encoder_variable_selection.png",
+    "sha256": "77847f40331aa78d6674bfc6057a2bf28fba9cf64abb1c508e12313f1b3651ad",
+    "bytes": 89741
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\figures\\03_decoder_variable_selection.png",
+    "sha256": "01bfd230333b401163211e27f4fe7d1097c3e655c493f58889adf1cf49bd244d",
+    "bytes": 86761
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\figures\\04_temporal_attention.png",
+    "sha256": "1b270eaad5771e429a2071b4ac75227517effe633eded30a03f3758785da733d",
+    "bytes": 48855
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\figures\\05_decoder_weights_by_season.png",
+    "sha256": "587e00c7dac80026276d111badd5bf5a33a3548d8c609eaef084475aa5e261ba",
+    "bytes": 103231
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\global_variable_weights.csv",
+    "sha256": "e7a2a42f82a0f75c412a360aed4d625af649749019afe36daabb2b9e0522f12c",
+    "bytes": 9032
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\local_weights_all_seeds.csv",
+    "sha256": "cf0c72a9c01c0e2df05016b85cf220825055710b8a46470b6830bc92c8d8c174",
+    "bytes": 1052418
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\local_weights_ensemble.csv",
+    "sha256": "ce3f8fcbfbb8502b290df115a197e2a7362c0e3ca285b475f4806abcd22ef127",
+    "bytes": 430376
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\summary.json",
+    "sha256": "2030aa12ec1ef0de3045ae5f8bf2629fa8bf6f31d5fc172edda6a2c7a49f6482",
+    "bytes": 1311
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\temporal_attention.csv",
+    "sha256": "f07f94eb9f96030c58074a1d32aa9cb79b41ec8a1a06c8f677d241c6c8128760",
+    "bytes": 679
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\top_variable_weights.csv",
+    "sha256": "5f876bf669b4ae4c1aaa684bbc4f4ac94005ce909f5e7e9cee7ff0d9739f93c8",
+    "bytes": 3505
+  },
+  {
+    "path": "D:\\CropYield-TFT\\reports\\phase09a\\20261218_083954_098136\\weights_by_season.csv",
+    "sha256": "2753e43360c6735030a870b0df3cdc3d1e528931863b29599952150df68db1c1",
+    "bytes": 15205
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "revision": "0fa139f597ac6c0d78419cb30ca70ee18926dd97",
+  "yield_labels": 330,
+  "expected_area_rows": 374,
+  "actual_area_rows": 374,
+  "missing_area_rows": 0,
+  "expected_production_rows": 330,
+  "actual_production_rows": 330,
+  "missing_production_rows": 0,
+  "cultivation_feature_rows": 330,
+  "missing_cultivation_features": 0,
+  "invalid_source_rows": 0,
+  "audit_review_rows": 0,
+  "audit_threshold_ton_ha": 0.15,
+  "riceatlas_status": "INVENTORY_COMPLETE",
+  "riceatlas_file_count": 9,
+  "cultivation_numeric_checks_complete": true,
+  "publication_time_verified": false,
+  "soil_data_collected": false,
+  "riceatlas_calendar_extracted": false,
+  "cultivation_dataset": "D:\\CropYield-TFT\\data\\interim\\20261218_002814_975421\\cultivation_features.csv",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase03a\\20261218_002814_975421"
+}

@@ -1,0 +1,27 @@
+{
+  "dynamic_dim": 18,
+  "static_encoded_dim": 19,
+  "hidden_size": 16,
+  "dropout": 0.2,
+  "layers": 1,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "learning_rate": 0.003,
+  "weight_decay": 0.001,
+  "batch_size": 16,
+  "max_epochs": 100,
+  "patience": 15,
+  "min_delta": 0.0001,
+  "checkpoint_selection": "Validation P50 MAE",
+  "ensemble_rule": "Arithmetic mean of all three seeds",
+  "preprocessor_path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\recurrent_preprocessors.joblib",
+  "source_phase07a": "D:\\CropYield-TFT\\reports\\phase07a\\20261218_081452_149796"
+}

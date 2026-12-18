@@ -1,0 +1,104 @@
+[
+  {
+    "property": "phh2o",
+    "coverage_id": "phh2o_5-15cm_mean",
+    "depth": "5-15cm",
+    "file": "D:\\CropYield-TFT\\data\\raw\\soilgrids\\phh2o_5-15cm_mean_4057a45c01f2.tif",
+    "sha256": "c765f2597b587a6d1a11555bb016f9364eef290ae7ec91ffe809e51db1a33756",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fphh2o.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=phh2o_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811140250%2C11465250%29&SUBSET=Y%282215750%2C2412250%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "width": 1300,
+    "height": 786,
+    "resolution": [
+      250.0,
+      250.0
+    ],
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "conversion_factor": 10,
+    "output_unit": "pH"
+  },
+  {
+    "property": "soc",
+    "coverage_id": "soc_5-15cm_mean",
+    "depth": "5-15cm",
+    "file": "D:\\CropYield-TFT\\data\\raw\\soilgrids\\soc_5-15cm_mean_1393544238bb.tif",
+    "sha256": "b1fc458674c11f75bc47b635ae1f2175de03e2359f75572c15571d51c708893f",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsoc.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=soc_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811140250%2C11465250%29&SUBSET=Y%282215750%2C2412250%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "width": 1300,
+    "height": 786,
+    "resolution": [
+      250.0,
+      250.0
+    ],
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "conversion_factor": 10,
+    "output_unit": "g/kg"
+  },
+  {
+    "property": "nitrogen",
+    "coverage_id": "nitrogen_5-15cm_mean",
+    "depth": "5-15cm",
+    "file": "D:\\CropYield-TFT\\data\\raw\\soilgrids\\nitrogen_5-15cm_mean_7b635acf37c3.tif",
+    "sha256": "248037fe8e7ef54237cf0c268b048ac86f66e7ec06e11b8bed9e75583265b523",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fnitrogen.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=nitrogen_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811140250%2C11465250%29&SUBSET=Y%282215750%2C2412250%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "width": 1300,
+    "height": 786,
+    "resolution": [
+      250.0,
+      250.0
+    ],
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "conversion_factor": 100,
+    "output_unit": "g/kg"
+  },
+  {
+    "property": "clay",
+    "coverage_id": "clay_5-15cm_mean",
+    "depth": "5-15cm",
+    "file": "D:\\CropYield-TFT\\data\\raw\\soilgrids\\clay_5-15cm_mean_d07101ccf227.tif",
+    "sha256": "69ba4445d48ed83ceb98c8004302f48d2ed6aab0d1a50139432d912d98096ae6",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fclay.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=clay_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811140250%2C11465250%29&SUBSET=Y%282215750%2C2412250%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "width": 1300,
+    "height": 786,
+    "resolution": [
+      250.0,
+      250.0
+    ],
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "conversion_factor": 10,
+    "output_unit": "%"
+  },
+  {
+    "property": "sand",
+    "coverage_id": "sand_5-15cm_mean",
+    "depth": "5-15cm",
+    "file": "D:\\CropYield-TFT\\data\\raw\\soilgrids\\sand_5-15cm_mean_112635936185.tif",
+    "sha256": "86d024e8ab3467c0d8a079b54e7e7bf8b1e4aa27c230a6baaa5196b1bb88f14c",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsand.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=sand_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811140250%2C11465250%29&SUBSET=Y%282215750%2C2412250%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "width": 1300,
+    "height": 786,
+    "resolution": [
+      250.0,
+      250.0
+    ],
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "conversion_factor": 10,
+    "output_unit": "%"
+  },
+  {
+    "property": "silt",
+    "coverage_id": "silt_5-15cm_mean",
+    "depth": "5-15cm",
+    "file": "D:\\CropYield-TFT\\data\\raw\\soilgrids\\silt_5-15cm_mean_667013742743.tif",
+    "sha256": "fb0c56a587df319b42a1c9cdc6125feb577eb972acf0c3904512bf0cf9d7ba6c",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsilt.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=silt_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811140250%2C11465250%29&SUBSET=Y%282215750%2C2412250%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "width": 1300,
+    "height": 786,
+    "resolution": [
+      250.0,
+      250.0
+    ],
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "conversion_factor": 10,
+    "output_unit": "%"
+  }
+]

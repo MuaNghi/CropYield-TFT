@@ -1,0 +1,20 @@
+{
+  "phase": "06B_MODEL_AUDIT",
+  "source_phase06": "D:\\CropYield-TFT\\reports\\phase06\\20261218_080327_765220",
+  "models_verified": 11,
+  "model_checksum_failures": 0,
+  "prediction_reproduction_failures": 0,
+  "maximum_prediction_difference": 1.7763568394002505e-15,
+  "training_samples": 220,
+  "validation_samples": 44,
+  "validation_predictions_verified": 484,
+  "test_samples_loaded": 0,
+  "dynamic_features_examined": 17,
+  "largest_shift_feature": "area_lag2_ha",
+  "largest_shift_outside_range_pct": 95.45454545454545,
+  "models_retrained": 0,
+  "dataset_modified": false,
+  "feature_shift_flags_are_descriptive": true,
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase06b\\20261218_080748_990565"
+}

@@ -1,0 +1,10 @@
+﻿file_id,filename,size_bytes,size_mb,content_type,restricted,download_url
+7344244,country_groupings.csv,2964,0.003,text/csv,False,https://dataverse.harvard.edu/api/access/datafile/7344244
+7344245,RiceApy.tab,2067218,1.971,text/tab-separated-values,False,https://dataverse.harvard.edu/api/access/datafile/7344245
+3008065,ricearea_by_month.R,3912,0.004,type/x-r-syntax,False,https://dataverse.harvard.edu/api/access/datafile/3008065
+2962596,RiceCalendar_v1.cpg,5,0.0,text/plain; charset=US-ASCII,False,https://dataverse.harvard.edu/api/access/datafile/2962596
+3775289,RiceCalendar_v1_variables.tab,2738,0.003,text/tab-separated-values,False,https://dataverse.harvard.edu/api/access/datafile/3775289
+2962597,RiceCalendar_v1.zip,106939492,101.985,application/zipped-shapefile,False,https://dataverse.harvard.edu/api/access/datafile/2962597
+2962598,RiceProduction_v1.qpj,257,0.0,text/plain; charset=US-ASCII,False,https://dataverse.harvard.edu/api/access/datafile/2962598
+3775290,RiceProduction_v1_variables.tab,5155,0.005,text/tab-separated-values,False,https://dataverse.harvard.edu/api/access/datafile/3775290
+2962599,RiceProduction_v1.zip,98385669,93.828,application/zipped-shapefile,False,https://dataverse.harvard.edu/api/access/datafile/2962599

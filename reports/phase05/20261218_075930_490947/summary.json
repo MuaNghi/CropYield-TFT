@@ -1,0 +1,67 @@
+{
+  "phase": "05_EDA",
+  "source_phase04_report": "D:\\CropYield-TFT\\reports\\phase04a\\20261218_075710_601516",
+  "analysis_scope": "train_only",
+  "training_period": "2010-2019",
+  "training_samples": 220,
+  "training_weather_rows": 22022,
+  "validation_labels_loaded": 0,
+  "test_labels_loaded": 0,
+  "provinces": 11,
+  "seasons": 2,
+  "numeric_features": 24,
+  "categorical_features": 2,
+  "target_unit": "ton/ha",
+  "target_mean": 5.9184090909090905,
+  "target_std": 0.7527336578992131,
+  "target_min": 4.07,
+  "target_max": 7.26,
+  "target_median": 5.875,
+  "missing_training_cells": 0,
+  "constant_numeric_features": [],
+  "high_correlation_threshold": 0.95,
+  "high_correlation_pairs": 8,
+  "iqr_target_outliers": 0,
+  "iqr_total_feature_flags": 55,
+  "soil_texture_sum_min": 99.99931482782853,
+  "soil_texture_sum_max": 100.00042614218398,
+  "common_weather_plot_days": 95,
+  "samples_removed": 0,
+  "features_removed": 0,
+  "normalization_applied": false,
+  "top_5_pooled_correlations": [
+    {
+      "feature": "weather_days",
+      "pearson": 0.7601070009771752
+    },
+    {
+      "feature": "rainfall_mean",
+      "pearson": -0.7423294322638853
+    },
+    {
+      "feature": "rainfall_total",
+      "pearson": -0.7399976215332206
+    },
+    {
+      "feature": "rain_days",
+      "pearson": -0.7364412896787644
+    },
+    {
+      "feature": "temp_std",
+      "pearson": 0.703240176748673
+    }
+  ],
+  "plots_created": 8,
+  "limitations": [
+    "EDA is descriptive, not causal.",
+    "IQR flags are not proof of data errors.",
+    "Soil features are constant by province.",
+    "Within-group correlation is undefined for static features.",
+    "Some provinces share weather reference grids.",
+    "Weather profiles are descriptive and not independent daily labels.",
+    "Publication vintages remain unverified."
+  ],
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase05\\20261218_075930_490947",
+  "figures_path": "D:\\CropYield-TFT\\reports\\phase05\\20261218_075930_490947\\figures"
+}

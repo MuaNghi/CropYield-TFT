@@ -1,0 +1,13 @@
+{
+  "source_crs": "EPSG:4326",
+  "native_crs": "+proj=igh +lat_0=0 +lon_0=0 +datum=WGS84 +units=m +no_defs +type=crs",
+  "bbox": [
+    11140250,
+    2215750,
+    11465250,
+    2412250
+  ],
+  "estimated_pixels": 1021800,
+  "resolution_m": 250,
+  "depth": "5-15cm"
+}

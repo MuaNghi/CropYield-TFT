@@ -1,0 +1,15 @@
+{
+  "phase": "11C_BACKEND_API",
+  "server": "http://127.0.0.1:8765",
+  "models_loaded": 3,
+  "health_endpoint_pass": true,
+  "options_endpoint_pass": true,
+  "live_prediction_endpoint_pass": true,
+  "history_endpoint_pass": true,
+  "research_endpoint_pass": true,
+  "invalid_requests_rejected": 3,
+  "actual_target_as_model_input": false,
+  "model_retraining": false,
+  "local_access_only": true,
+  "complete": true
+}

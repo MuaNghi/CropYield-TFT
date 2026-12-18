@@ -1,0 +1,74 @@
+{
+  "target": "yield_ton_ha",
+  "target_unit": "ton/ha",
+  "time_index": "year minus 2010",
+  "group_ids": [
+    "province",
+    "season"
+  ],
+  "encoder_length": 3,
+  "prediction_length": 1,
+  "static_categoricals": [
+    "province",
+    "season"
+  ],
+  "static_reals": [
+    "soil_ph",
+    "soil_soc_g_kg",
+    "soil_nitrogen_g_kg",
+    "soil_clay_pct",
+    "soil_sand_pct",
+    "soil_silt_pct"
+  ],
+  "time_varying_known_reals": [
+    "year",
+    "weather_days",
+    "temp_mean",
+    "temp_std",
+    "temp_max",
+    "temp_min",
+    "humidity_mean",
+    "humidity_std",
+    "rainfall_total",
+    "rainfall_mean",
+    "rain_days",
+    "solar_mean",
+    "solar_total",
+    "wind_mean",
+    "wind_max",
+    "root_wetness_mean",
+    "root_wetness_min",
+    "area_lag2_ha"
+  ],
+  "time_varying_unknown_reals": [],
+  "historical_target_used_as_input": false,
+  "target_normalizer": "standard fitted on 154 training targets",
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "seed": 42,
+  "batch_size": 16,
+  "tft_config": {
+    "hidden_size": 8,
+    "hidden_continuous_size": 4,
+    "attention_head_size": 1,
+    "lstm_layers": 1,
+    "dropout": 0.2,
+    "learning_rate": 0.003,
+    "output_size": 3,
+    "optimizer": "adam",
+    "log_interval": -1
+  },
+  "forecast_horizon_reference_days": 30,
+  "test_accessed": false,
+  "forecast_information_policy": "Current seasonal weather aggregates are known at forecast cutoff.",
+  "limitations": [
+    "Single-season prediction rather than multi-horizon prediction.",
+    "Three historical seasonal time steps.",
+    "Weather is represented by seasonal summary features.",
+    "Only 154 supervised training windows.",
+    "Historical publication vintages remain unverified."
+  ]
+}

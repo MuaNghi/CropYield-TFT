@@ -1,0 +1,61 @@
+﻿_record_index,REGION,SUB_REGION,NAME1,NAME2,NAME3,PLANT_ST1,PLANT_ST2,PLANT_ST3,PLANT_PK1,PLANT_PK2,PLANT_PK3,PLANT_END1,PLANT_END2,PLANT_END3,HARV_ST1,HARV_ST2,HARV_ST3,HARV_PK1,HARV_PK2,HARV_PK3,HARV_END1,HARV_END2,HARV_END3,NUM_CROP
+0,North East,Bac Giang,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+1,North East,Phu Tho,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+2,North East,Quang Ninh,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+3,Red River Delta,Ha Noi City|Hanoi,Winter-spring,Summer,,36,186,0,60.0,200.0,0.0,64,206,0,156,306,0,170,310,0,184,326,0,2
+4,Red River Delta,Ha Tay,Winter-spring,Summer,,36,186,0,60.0,200.0,0.0,64,206,0,156,306,0,170,310,0,184,326,0,2
+5,Red River Delta,Vinh Phuc,Winter-spring,Summer,,36,186,0,60.0,200.0,0.0,64,206,0,156,306,0,170,310,0,184,326,0,2
+6,North West,Dien Bien,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+7,North West,Son La,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+23,Mekong River Delta,An Giang,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+24,Mekong River Delta,Bac Lieu,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+25,Mekong River Delta,Ben Tre,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+26,Mekong River Delta,Ca Mau,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+27,Mekong River Delta,Can Tho,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+29,Mekong River Delta,Dong Thap,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+30,Mekong River Delta,Hau Giang,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+31,Mekong River Delta,Kien Giang,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+32,Mekong River Delta,Long An,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+33,Mekong River Delta,Soc Trang,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+35,Mekong River Delta,Tien Giang,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+36,Mekong River Delta,Tra Vinh,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+37,Mekong River Delta,Vinh Long,Winter-spring,Spring-summer,Summer-autumn,298,79,140,322.0,91.0,161.0,329,100,181,53,199,260,53,212,273,84,220,281,3
+38,South East,Ba Ria - VTau,Winter-spring,,,335,0,0,362.0,0.0,0.0,365,0,0,90,0,0,92,0,0,120,0,0,1
+39,South East,Binh Duong,Winter-spring,,,335,0,0,362.0,0.0,0.0,365,0,0,90,0,0,92,0,0,120,0,0,1
+40,South East,Binh Phuoc,Winter-spring,,,335,0,0,362.0,0.0,0.0,365,0,0,90,0,0,92,0,0,120,0,0,1
+41,South East,Binh Thuan,Winter-spring,,,344,0,0,359.0,0.0,0.0,365,0,0,77,0,0,92,0,0,114,0,0,1
+42,South East,Dong Nai,Winter-spring,,,335,0,0,362.0,0.0,0.0,365,0,0,90,0,0,92,0,0,120,0,0,1
+47,South East,Ho Chi Minh City,Winter-spring,,,335,0,0,362.0,0.0,0.0,365,0,0,90,0,0,92,0,0,120,0,0,1
+48,South East,Ninh Thuan,Winter-spring,,,344,0,0,359.0,0.0,0.0,365,0,0,77,0,0,92,0,0,114,0,0,1
+49,South East,Tay Ninh,Winter-spring,,,335,0,0,362.0,0.0,0.0,365,0,0,90,0,0,92,0,0,120,0,0,1
+50,South Central Coast,Khanh Hoa,Winter-spring,,,344,0,0,359.0,0.0,0.0,365,0,0,77,0,0,92,0,0,114,0,0,1
+51,North Central Coast,Ha Tinh,Winter-spring,Summer-autumn,Summer,31,161,196,50.0,171.0,211.0,59,181,227,151,281,316,160,291,320,179,301,331,3
+52,North Central Coast,Nghe An,Winter-spring,Summer-autumn,Summer,31,161,196,50.0,171.0,211.0,59,181,227,151,281,316,160,291,320,179,301,331,3
+53,North Central Coast,Quang Binh,Winter-spring,Summer-autumn,Summer,8,145,196,30.0,155.0,211.0,44,156,227,128,253,316,140,265,320,164,276,331,3
+65,North Central Coast,Quang Tri,Winter-spring,Summer-autumn,Summer,8,145,196,30.0,155.0,211.0,44,156,227,128,253,316,140,265,320,164,276,331,3
+66,North Central Coast,Thanh Hoa,Winter-spring,Summer-autumn,Summer,31,161,196,50.0,171.0,211.0,59,181,227,151,281,316,160,291,321,179,301,331,3
+67,North Central Coast,Thua Thien - Hue,Winter-spring,Summer-autumn,Summer,8,145,196,30.0,155.0,211.0,44,156,227,128,253,316,140,265,320,164,276,331,3
+68,Red River Delta,Bac Ninh,Winter-spring,Summer,,36,186,0,60.0,200.0,0.0,64,206,0,156,306,0,170,310,0,184,326,0,2
+69,Red River Delta,Ha Nam,Winter-spring,Summer,,36,186,0,60.0,200.0,0.0,64,206,0,156,306,0,170,310,0,184,326,0,2
+70,Red River Delta,Hai Duong,Winter-spring,Summer,,36,186,0,60.0,200.0,0.0,64,206,0,156,306,0,170,310,0,184,326,0,2
+71,Red River Delta,Hai Phong City|Haiphong,Winter-spring,Summer,,36,186,0,60.0,200.0,0.0,64,206,0,156,306,0,170,310,0,184,326,0,2
+72,Red River Delta,Hung Yen,Winter-spring,Summer,,36,186,0,60.0,200.0,0.0,64,206,0,156,306,0,170,310,0,184,326,0,2
+76,Red River Delta,Nam Dinh,Winter-spring,Summer,,36,186,0,60.0,200.0,0.0,64,206,0,156,306,0,170,310,0,184,326,0,2
+77,Red River Delta,Ninh Binh,Winter-spring,Summer,,36,186,0,60.0,200.0,0.0,64,206,0,156,306,0,170,310,0,184,326,0,2
+78,Red River Delta,Thai Binh,Winter-spring,Summer,,36,186,0,60.0,200.0,0.0,64,206,0,156,306,0,170,310,0,184,326,0,2
+79,South Central Coast,Binh Dinh,Winter-spring,,,344,0,0,359.0,0.0,0.0,365,0,0,75,0,0,90,0,0,114,0,0,1
+80,South Central Coast,Da Nang City|Da Nang,Winter-spring,,,329,0,0,349.0,0.0,0.0,365,0,0,69,0,0,84,0,0,104,0,0,1
+81,South Central Coast,Quang Nam,Winter-spring,,,329,0,0,349.0,0.0,0.0,365,0,0,69,0,0,84,0,0,104,0,0,1
+82,South Central Coast,Quang Ngai,Winter-spring,,,329,0,0,349.0,0.0,0.0,365,0,0,69,0,0,84,0,0,104,0,0,1
+87,North West,Hoa Binh,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+88,North East,Bac Kan|Bac Can,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+89,North East,Cao Bang,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+109,North East,Ha Giang,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+110,North East,Lang Son,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+111,North East,Lao Cai,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+123,North East,Thai Nguyen,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+124,North East,Tuyen Quang,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+125,North East,Yen Bai,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+126,North West,Lai Chau,Winter-spring,Summer,,41,186,0,65.0,200.0,0.0,69,206,0,161,306,0,175,310,0,189,326,0,2
+128,South Central Coast,Phu Yen,Winter-spring,,,344,0,0,359.0,0.0,0.0,365,0,0,75,0,0,90,0,0,114,0,0,1
+129,Central Highlands,,Summer,,,182,0,0,200.0,0.0,0.0,212,0,0,305,0,0,310,0,0,334,0,0,1

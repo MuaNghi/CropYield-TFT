@@ -1,0 +1,27 @@
+[
+  {
+    "name": "seasonal_panel_train.csv",
+    "sha256": "d80e0cd0112dbe6a867de00e599d160c54aa02f89a1fab35fe8a816b4b300c02",
+    "size_bytes": 79261
+  },
+  {
+    "name": "seasonal_panel_validation_context.csv",
+    "sha256": "6ae7a12ea1f0cf665e19403b69d63cfb39d836e70b5b6257bfc0d9bde71dc926",
+    "size_bytes": 95252
+  },
+  {
+    "name": "tft_data_config.json",
+    "sha256": "4ff05909a9d9f15a4f319bd99099491a12cf8089b42c73513455c71531dab8be",
+    "size_bytes": 1794
+  },
+  {
+    "name": "train_window_manifest.csv",
+    "sha256": "f7e049d6de1c000f38fb83b1ad41745dca547a8e781504dcf3ccfbc13980b63d",
+    "size_bytes": 7021
+  },
+  {
+    "name": "validation_window_manifest.csv",
+    "sha256": "19357b1dea59d19c5d1c11374dde29f6063b31d8282932313c57bf554bd1f587",
+    "size_bytes": 2286
+  }
+]

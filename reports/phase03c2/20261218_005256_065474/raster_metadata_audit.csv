@@ -1,0 +1,7 @@
+﻿property,file,width,height,nodata,mask_flags,raw_zero_pixels,masked_pixels,sha256_verified,grid_aligned
+phh2o,D:\CropYield-TFT\data\raw\soilgrids\phh2o_5-15cm_mean_4057a45c01f2.tif,1300,786,None,"([<MaskFlags.all_valid: 1>],)",384493,0,True,True
+soc,D:\CropYield-TFT\data\raw\soilgrids\soc_5-15cm_mean_1393544238bb.tif,1300,786,None,"([<MaskFlags.all_valid: 1>],)",384566,0,True,True
+nitrogen,D:\CropYield-TFT\data\raw\soilgrids\nitrogen_5-15cm_mean_7b635acf37c3.tif,1300,786,None,"([<MaskFlags.all_valid: 1>],)",384381,0,True,True
+clay,D:\CropYield-TFT\data\raw\soilgrids\clay_5-15cm_mean_d07101ccf227.tif,1300,786,None,"([<MaskFlags.all_valid: 1>],)",384493,0,True,True
+sand,D:\CropYield-TFT\data\raw\soilgrids\sand_5-15cm_mean_112635936185.tif,1300,786,None,"([<MaskFlags.all_valid: 1>],)",384493,0,True,True
+silt,D:\CropYield-TFT\data\raw\soilgrids\silt_5-15cm_mean_667013742743.tif,1300,786,None,"([<MaskFlags.all_valid: 1>],)",384493,0,True,True

@@ -1,0 +1,18 @@
+[
+  {
+    "path": "D:\\CropYield-TFT\\data\\processed\\20261218_075710_601516\\tabular_train.csv",
+    "expected_sha256": "dcf441eadbf2aaa15a4c169003889ba5898932417dea7326249e19a6afd911ef"
+  },
+  {
+    "path": "D:\\CropYield-TFT\\data\\processed\\20261218_075710_601516\\tabular_validation.csv",
+    "expected_sha256": "b7345c40858650583e82ec1ce073b5c451af39163426fd29b7296d6d585e62d5"
+  },
+  {
+    "path": "D:\\CropYield-TFT\\data\\processed\\20261218_075710_601516\\feature_schema.json",
+    "expected_sha256": "c2c96e6d6a87941034df76802f509e59f9ed4d0b28690c2f813a10cf811e939c"
+  },
+  {
+    "path": "D:\\CropYield-TFT\\data\\processed\\20261218_075710_601516\\tabular_test.csv",
+    "expected_sha256": "4e159fa4a44568d9ff092d1bedc5c72d1c488ee728a4435b803794db5682f994"
+  }
+]

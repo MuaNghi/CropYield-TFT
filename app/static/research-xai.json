@@ -1,0 +1,88 @@
+{
+  "available": true,
+  "scope": "validation_2020_2021",
+  "model": "TFT_Full",
+  "source": "global_variable_weights.csv",
+  "groups": {
+    "attention": [
+      {
+        "feature": "year_t_minus_3",
+        "weight": 37.15060901771666
+      },
+      {
+        "feature": "year_t_minus_1",
+        "weight": 32.13275801531519
+      },
+      {
+        "feature": "year_t_minus_2",
+        "weight": 30.716633407229725
+      }
+    ],
+    "decoder": [
+      {
+        "feature": "solar_mean",
+        "weight": 10.345964711759184
+      },
+      {
+        "feature": "temp_min",
+        "weight": 9.698966010755887
+      },
+      {
+        "feature": "solar_total",
+        "weight": 9.590028002717052
+      },
+      {
+        "feature": "area_lag2_ha",
+        "weight": 7.598258064932782
+      },
+      {
+        "feature": "rainfall_mean",
+        "weight": 7.1515765429163975
+      }
+    ],
+    "encoder": [
+      {
+        "feature": "area_lag2_ha",
+        "weight": 13.616876125293361
+      },
+      {
+        "feature": "solar_mean",
+        "weight": 11.270907224917954
+      },
+      {
+        "feature": "solar_total",
+        "weight": 10.693026033836897
+      },
+      {
+        "feature": "humidity_mean",
+        "weight": 10.104874100282112
+      },
+      {
+        "feature": "wind_mean",
+        "weight": 9.69784443732351
+      }
+    ],
+    "static": [
+      {
+        "feature": "province",
+        "weight": 23.124331628169976
+      },
+      {
+        "feature": "soil_silt_pct",
+        "weight": 14.797638730625765
+      },
+      {
+        "feature": "soil_sand_pct",
+        "weight": 14.281687854478756
+      },
+      {
+        "feature": "soil_ph",
+        "weight": 12.306541469738338
+      },
+      {
+        "feature": "season",
+        "weight": 9.967809324293878
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+﻿model,feature_set,transformed_feature,importance
+XGBoost,reduced,numeric__rainfall_mean,0.5285675525665283
+RandomForest,reduced,numeric__rainfall_mean,0.4418116631692879
+XGBoost,full,numeric__rainfall_total,0.33705732226371765
+RandomForest,full,numeric__rainfall_mean,0.26493030663237777
+RandomForest,full,numeric__rainfall_total,0.2436179365536118
+XGBoost,full,numeric__rainfall_mean,0.1847553253173828
+XGBoost,reduced,numeric__rain_days,0.12584288418293
+XGBoost,full,numeric__rain_days,0.10412199050188065
+RandomForest,reduced,numeric__soil_clay_pct,0.10352865033065584
+RandomForest,full,numeric__soil_clay_pct,0.10175493122713788
+XGBoost,full,numeric__weather_days,0.0931042954325676
+RandomForest,reduced,numeric__rain_days,0.08846297965721343
+RandomForest,reduced,numeric__soil_ph,0.07413945433513759
+RandomForest,full,numeric__soil_ph,0.07359935768410682
+XGBoost,reduced,numeric__soil_clay_pct,0.06814200431108475
+RandomForest,reduced,numeric__area_lag2_ha,0.06639206846177707
+RandomForest,full,numeric__area_lag2_ha,0.06160725250746296
+RandomForest,full,numeric__rain_days,0.06049074911330591
+XGBoost,full,numeric__soil_clay_pct,0.04845887050032616
+XGBoost,reduced,numeric__soil_ph,0.04624679684638977
+XGBoost,full,numeric__soil_ph,0.03420606255531311
+XGBoost,reduced,numeric__solar_mean,0.032484814524650574
+RandomForest,reduced,categorical__season_mua,0.03132858079382858
+RandomForest,reduced,categorical__season_spring,0.030058097757379755
+XGBoost,reduced,numeric__temp_min,0.027799172326922417
+XGBoost,reduced,numeric__area_lag2_ha,0.02638176828622818
+RandomForest,reduced,numeric__temp_min,0.024993296752776225
+RandomForest,reduced,numeric__soil_nitrogen_g_kg,0.022194639218424687
+XGBoost,full,numeric__temp_mean,0.021231483668088913
+RandomForest,full,numeric__soil_nitrogen_g_kg,0.020381745048033084
+XGBoost,full,numeric__solar_mean,0.020084422081708908
+RandomForest,full,numeric__temp_mean,0.01994769367854125
+XGBoost,reduced,numeric__root_wetness_mean,0.019907746464014053
+RandomForest,reduced,numeric__humidity_mean,0.019692519236568114
+RandomForest,full,numeric__humidity_mean,0.019194550903825526
+XGBoost,reduced,numeric__humidity_mean,0.01895519345998764
+XGBoost,full,numeric__area_lag2_ha,0.015959562733769417
+RandomForest,full,numeric__root_wetness_mean,0.015768346341501142
+RandomForest,full,categorical__season_spring,0.015224571000585916
+RandomForest,reduced,numeric__solar_mean,0.014745472736315525
+XGBoost,full,numeric__soil_nitrogen_g_kg,0.014271123334765434
+XGBoost,full,numeric__solar_total,0.014202021062374115
+XGBoost,full,numeric__root_wetness_mean,0.013793169520795345
+RandomForest,reduced,numeric__root_wetness_mean,0.013682861862097877
+XGBoost,reduced,numeric__soil_nitrogen_g_kg,0.013652227818965912
+XGBoost,full,numeric__humidity_mean,0.013316402211785316
+RandomForest,full,numeric__temp_std,0.012866836074240814
+RandomForest,reduced,numeric__humidity_std,0.011844633578604633
+RandomForest,reduced,numeric__soil_soc_g_kg,0.011330257320147618
+RandomForest,full,numeric__humidity_std,0.010942410146160843
+XGBoost,reduced,numeric__soil_soc_g_kg,0.010683669708669186
+XGBoost,full,numeric__temp_min,0.009969334118068218
+XGBoost,reduced,numeric__soil_sand_pct,0.009789912030100822
+RandomForest,reduced,numeric__temp_max,0.009608504757354988
+XGBoost,reduced,categorical__province_Ninh Bình,0.009518429636955261
+RandomForest,full,numeric__soil_soc_g_kg,0.009243523452511
+XGBoost,reduced,numeric__humidity_std,0.008771412074565887
+XGBoost,full,numeric__root_wetness_min,0.008695658296346664
+XGBoost,reduced,categorical__province_Thái Bình,0.008488686755299568
+XGBoost,full,numeric__soil_silt_pct,0.008481951430439949
+RandomForest,reduced,numeric__soil_sand_pct,0.008078068506004359
+RandomForest,full,numeric__temp_max,0.008052557483809493
+RandomForest,full,numeric__soil_sand_pct,0.007819950766014659
+RandomForest,full,numeric__weather_days,0.007801454061336004
+XGBoost,reduced,categorical__province_Hưng Yên,0.0077203731052577496
+XGBoost,full,numeric__soil_sand_pct,0.007669040467590094
+XGBoost,full,numeric__temp_std,0.007337822113186121
+XGBoost,full,categorical__province_Hưng Yên,0.007329773623496294
+XGBoost,full,numeric__soil_soc_g_kg,0.006609192583709955
+XGBoost,reduced,numeric__wind_mean,0.0064463368616998196
+XGBoost,reduced,numeric__root_wetness_min,0.00643872981891036
+RandomForest,reduced,numeric__wind_mean,0.006052338417574302
+XGBoost,full,categorical__province_Thái Bình,0.005995041690766811
+XGBoost,reduced,numeric__temp_max,0.005816217511892319
+RandomForest,reduced,numeric__wind_max,0.005591110197173547
+RandomForest,full,numeric__solar_mean,0.00551608244690509
+RandomForest,full,numeric__temp_min,0.005327241371817423
+RandomForest,full,numeric__wind_mean,0.005300297507128754
+XGBoost,full,numeric__humidity_std,0.005130852106958628
+XGBoost,full,numeric__wind_mean,0.004858246073126793
+XGBoost,reduced,numeric__wind_max,0.004781949799507856
+RandomForest,full,numeric__wind_max,0.00456602138327923
+RandomForest,reduced,numeric__root_wetness_min,0.004526976757782838
+XGBoost,reduced,numeric__year,0.004365971777588129
+RandomForest,full,numeric__solar_total,0.004350860616622602
+RandomForest,full,numeric__soil_silt_pct,0.004202801200146974
+RandomForest,reduced,numeric__year,0.003992386817500015
+XGBoost,reduced,categorical__province_Hải Dương,0.0039717163890600204
+RandomForest,full,categorical__season_mua,0.003930270790791329
+XGBoost,full,numeric__wind_max,0.003753731492906809
+XGBoost,full,numeric__temp_max,0.003595921443775296
+RandomForest,full,numeric__year,0.0034777829333884716
+XGBoost,full,numeric__year,0.0030311376322060823
+XGBoost,full,categorical__province_Hải Dương,0.0029802522622048855
+XGBoost,reduced,categorical__province_Vĩnh Phúc,0.002659836085513234
+RandomForest,full,numeric__root_wetness_min,0.0025764502067472475
+XGBoost,reduced,categorical__province_Hải Phòng,0.002566536422818899
+RandomForest,reduced,categorical__province_Thái Bình,0.002556246264236874
+RandomForest,full,categorical__province_Thái Bình,0.002039100200157683
+RandomForest,full,categorical__province_Quảng Ninh,0.0018103605126824599
+RandomForest,reduced,categorical__province_Nam Định,0.00145422418661875
+RandomForest,full,categorical__province_Nam Định,0.0011914230417792496
+RandomForest,reduced,categorical__province_Hưng Yên,0.001066773425129387
+RandomForest,full,categorical__province_Hưng Yên,0.001043266426311349
+RandomForest,reduced,categorical__province_Hải Phòng,0.0006121966377647486
+RandomForest,reduced,categorical__province_Quảng Ninh,0.0005184023107731678
+RandomForest,reduced,categorical__province_Ninh Bình,0.0004553707434758153
+RandomForest,full,categorical__province_Hà Nội,0.0004345444424292779
+RandomForest,reduced,categorical__province_Hà Nội,0.000397703584650637
+RandomForest,reduced,categorical__province_Hải Dương,0.0003383638208240443
+RandomForest,reduced,categorical__province_Vĩnh Phúc,0.00027449820811244684
+RandomForest,full,categorical__province_Hải Dương,0.00024212637468665394
+RandomForest,full,categorical__province_Vĩnh Phúc,0.0002342927546713991
+RandomForest,full,categorical__province_Hải Phòng,0.00020860831328645645
+RandomForest,full,categorical__province_Ninh Bình,0.00019542795323925557
+RandomForest,reduced,categorical__province_Hà Nam,0.00016232560149051977
+RandomForest,reduced,categorical__province_Bắc Ninh,0.00010933455331875111
+RandomForest,full,categorical__province_Bắc Ninh,6.195800248296283e-05
+RandomForest,full,categorical__province_Hà Nam,4.691084688348797e-05
+XGBoost,full,categorical__province_Hà Nội,0.0
+XGBoost,full,categorical__province_Vĩnh Phúc,0.0
+XGBoost,full,categorical__province_Quảng Ninh,0.0
+XGBoost,full,categorical__province_Ninh Bình,0.0
+XGBoost,full,categorical__province_Nam Định,0.0
+XGBoost,full,categorical__province_Hải Phòng,0.0
+XGBoost,full,categorical__province_Bắc Ninh,0.0
+XGBoost,full,categorical__province_Hà Nam,0.0
+XGBoost,full,categorical__season_mua,0.0
+XGBoost,full,categorical__season_spring,0.0
+XGBoost,reduced,categorical__province_Hà Nam,0.0
+XGBoost,reduced,categorical__province_Bắc Ninh,0.0
+XGBoost,reduced,categorical__province_Hà Nội,0.0
+XGBoost,reduced,categorical__province_Quảng Ninh,0.0
+XGBoost,reduced,categorical__province_Nam Định,0.0
+XGBoost,reduced,categorical__season_mua,0.0
+XGBoost,reduced,categorical__season_spring,0.0

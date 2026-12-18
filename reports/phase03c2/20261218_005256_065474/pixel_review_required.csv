@@ -1,0 +1,2 @@
+﻿province,total_polygon_pixels,metadata_masked_pixels,all_six_zero_excluded,valid_common_pixels,common_coverage_fraction,texture_zero_other_nonzero,unexplained_invalid_pixels,texture_closure_bad_pixels,mean_texture_sum_pct,review_required
+Nam Định,25975,0,3095,22768,0.8765351299326275,112,112,0,99.99931482782854,True

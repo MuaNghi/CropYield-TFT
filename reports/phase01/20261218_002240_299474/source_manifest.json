@@ -1,0 +1,28 @@
+[
+  {
+    "table": "V06.17",
+    "season": "spring",
+    "repository": "tmquan/nso-gov-vn",
+    "revision": "0fa139f597ac6c0d78419cb30ca70ee18926dd97",
+    "filename": "tables/V06_17.parquet",
+    "local_path": "D:\\CropYield-TFT\\data\\raw\\nso\\0fa139f597ac6c0d78419cb30ca70ee18926dd97\\V06.17.parquet",
+    "sha256": "b405b5c7bb0c8e767b0efc3c28c6ccc11968f037d0fcac8c088b758aa513ba34",
+    "source_rows": 2073,
+    "filtered_rows": 165,
+    "original_unit_assumed": "quintal/ha",
+    "converted_unit": "ton/ha"
+  },
+  {
+    "table": "V06.23",
+    "season": "mua",
+    "repository": "tmquan/nso-gov-vn",
+    "revision": "0fa139f597ac6c0d78419cb30ca70ee18926dd97",
+    "filename": "tables/V06_23.parquet",
+    "local_path": "D:\\CropYield-TFT\\data\\raw\\nso\\0fa139f597ac6c0d78419cb30ca70ee18926dd97\\V06.23.parquet",
+    "sha256": "70b5b501ad4f1f75d08f4b2a1ec83770f077558172b81afc53a49da6af133e91",
+    "source_rows": 1968,
+    "filtered_rows": 165,
+    "original_unit_assumed": "quintal/ha",
+    "converted_unit": "ton/ha"
+  }
+]

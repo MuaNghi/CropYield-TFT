@@ -1,0 +1,28 @@
+[
+  {
+    "dataset_doi": "10.7910/DVN/JE6R2R",
+    "file_id": 2962597,
+    "filename": "RiceCalendar_v1.zip",
+    "path": "D:\\CropYield-TFT\\data\\raw\\riceatlas\\RiceCalendar_v1.zip",
+    "size_bytes": 106939492,
+    "sha256": "607f58db4461c329944d5297fa54e5c08fc5e0664eaaf8740f16c45ea17f5d15",
+    "source_url": "https://dataverse.harvard.edu/api/access/datafile/2962597",
+    "source_checksum": {
+      "type": "MD5",
+      "value": "86ca2cd39d6e6eafb1e7d1ccc7d619b1"
+    }
+  },
+  {
+    "dataset_doi": "10.7910/DVN/JE6R2R",
+    "file_id": 2962596,
+    "filename": "RiceCalendar_v1.cpg",
+    "path": "D:\\CropYield-TFT\\data\\raw\\riceatlas\\RiceCalendar_v1.cpg",
+    "size_bytes": 5,
+    "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "source_url": "https://dataverse.harvard.edu/api/access/datafile/2962596",
+    "source_checksum": {
+      "type": "MD5",
+      "value": "ae3b3df9970b49b6523e608759bc957d"
+    }
+  }
+]

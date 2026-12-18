@@ -1,0 +1,60 @@
+[
+  {
+    "model": "Ridge_current_matched",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\Ridge_current_matched.joblib",
+    "sha256": "6db0d598a27e1814ff32a9e019f161bfb39bc0ead1c3fba86f613d52c8f213b9",
+    "best_params": {
+      "regressor__alpha": 10.0
+    }
+  },
+  {
+    "model": "Ridge_history_matched",
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\Ridge_history_matched.joblib",
+    "sha256": "759252526ba6b9736678f141bf9a556ff282add07a913e38b52990bdf4218207",
+    "best_params": {
+      "regressor__alpha": 10.0
+    }
+  },
+  {
+    "model": "LSTM",
+    "seed": 42,
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\LSTM_seed42.pt",
+    "sha256": "8429c65025b42dbefcd3b36fe29903064a23a1c83eb112c557c4f3a486420325",
+    "reload_verified": true
+  },
+  {
+    "model": "LSTM",
+    "seed": 43,
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\LSTM_seed43.pt",
+    "sha256": "f9530d7366bd31565af7defa50e7eb46af2001c0a1f81401402b59cbbce9c860",
+    "reload_verified": true
+  },
+  {
+    "model": "LSTM",
+    "seed": 44,
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\LSTM_seed44.pt",
+    "sha256": "1aa764a6f17476c292fc6744c38a4bad1b06f7b2fe5793f2b7fc7e4c0a1d9260",
+    "reload_verified": true
+  },
+  {
+    "model": "GRU",
+    "seed": 42,
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\GRU_seed42.pt",
+    "sha256": "08dfc73ee83d1dee756c5ca96f650ff85636cbbef7fa18a3c747b73198e63e44",
+    "reload_verified": true
+  },
+  {
+    "model": "GRU",
+    "seed": 43,
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\GRU_seed43.pt",
+    "sha256": "1e15405590565cdc8b8515abd482b0908f6b7250b2babe45e7e8e5a71587949b",
+    "reload_verified": true
+  },
+  {
+    "model": "GRU",
+    "seed": 44,
+    "path": "D:\\CropYield-TFT\\models\\phase07b\\20261218_081937_380145\\GRU_seed44.pt",
+    "sha256": "650ba0563f5e73a8b7b8a4fc14012f2d61cf78dd849c5d456ebe1e957aac15c4",
+    "reload_verified": true
+  }
+]

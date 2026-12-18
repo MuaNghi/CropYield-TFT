@@ -1,0 +1,98 @@
+{
+  "python_model_frameworks": {
+    "scikit_learn": "1.10.0",
+    "xgboost": "3.4.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  },
+  "random_seed": 42,
+  "train_years": [
+    2010,
+    2019
+  ],
+  "validation_years": [
+    2020,
+    2021
+  ],
+  "held_out_test_years": [
+    2022,
+    2024
+  ],
+  "cv_years": [
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "hyperparameter_selection": "Mean expanding-window CV MAE",
+  "provisional_model_comparison": "Validation MAE",
+  "test_accessed": false,
+  "feature_sets": {
+    "calendar": [
+      "year"
+    ],
+    "full": [
+      "year",
+      "weather_days",
+      "temp_mean",
+      "temp_std",
+      "temp_max",
+      "temp_min",
+      "humidity_mean",
+      "humidity_std",
+      "rainfall_total",
+      "rainfall_mean",
+      "rain_days",
+      "solar_mean",
+      "solar_total",
+      "wind_mean",
+      "wind_max",
+      "root_wetness_mean",
+      "root_wetness_min",
+      "area_lag2_ha",
+      "soil_ph",
+      "soil_soc_g_kg",
+      "soil_nitrogen_g_kg",
+      "soil_clay_pct",
+      "soil_sand_pct",
+      "soil_silt_pct"
+    ],
+    "reduced": [
+      "year",
+      "temp_max",
+      "temp_min",
+      "humidity_mean",
+      "humidity_std",
+      "rainfall_mean",
+      "rain_days",
+      "solar_mean",
+      "wind_mean",
+      "wind_max",
+      "root_wetness_mean",
+      "root_wetness_min",
+      "area_lag2_ha",
+      "soil_ph",
+      "soil_soc_g_kg",
+      "soil_nitrogen_g_kg",
+      "soil_clay_pct",
+      "soil_sand_pct"
+    ]
+  },
+  "categorical_features": [
+    "province",
+    "season"
+  ],
+  "reduced_columns_excluded": [
+    "rainfall_total",
+    "solar_total",
+    "weather_days",
+    "temp_std",
+    "temp_mean",
+    "soil_silt_pct"
+  ],
+  "source_phase04_report": "D:\\CropYield-TFT\\reports\\phase04a\\20261218_075710_601516",
+  "source_phase05_report": "D:\\CropYield-TFT\\reports\\phase05\\20261218_075930_490947",
+  "publication_vintage_verified": false,
+  "final_test_evaluation_complete": false,
+  "models_refitted_on_validation": false
+}

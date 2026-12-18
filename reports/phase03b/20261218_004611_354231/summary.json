@@ -1,0 +1,53 @@
+{
+  "dataset": "RiceAtlas",
+  "doi": "10.7910/DVN/JE6R2R",
+  "dataset_version": 4,
+  "dataset_version_minor": 1,
+  "downloaded_files": 2,
+  "optional_download_failures": 0,
+  "zip_integrity_pass": true,
+  "dbf_tables": 1,
+  "global_records": 2722,
+  "vietnam_records": 60,
+  "country_fields": [
+    "ISO",
+    "COUNTRY"
+  ],
+  "region_fields": [
+    "REGION",
+    "SUB_REGION"
+  ],
+  "calendar_fields": [
+    "NAME1",
+    "NAME2",
+    "NAME3",
+    "PLANT_ST1",
+    "PLANT_ST2",
+    "PLANT_ST3",
+    "PLANT_PK1",
+    "PLANT_PK2",
+    "PLANT_PK3",
+    "PLANT_END1",
+    "PLANT_END2",
+    "PLANT_END3",
+    "HARV_ST1",
+    "HARV_ST2",
+    "HARV_ST3",
+    "HARV_PK1",
+    "HARV_PK2",
+    "HARV_PK3",
+    "HARV_END1",
+    "HARV_END2",
+    "HARV_END3",
+    "NUM_CROP"
+  ],
+  "target_provinces": 11,
+  "exact_name_candidate_provinces": 9,
+  "unmatched_provinces": 2,
+  "province_candidate_rows": 9,
+  "calendar_season_mapping_verified": false,
+  "is_annual_observed_calendar": false,
+  "soil_data_collected": false,
+  "output_path": "D:\\CropYield-TFT\\data\\interim\\20261218_004611_354231",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase03b\\20261218_004611_354231"
+}

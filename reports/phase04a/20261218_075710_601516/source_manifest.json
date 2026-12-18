@@ -1,0 +1,56 @@
+[
+  {
+    "name": "phase02_summary",
+    "path": "D:\\CropYield-TFT\\reports\\phase02\\20261218_002542_346761\\summary.json",
+    "size_bytes": 1098,
+    "sha256": "0ae16232ad5d5b04e9cea2c432b01f69c000610790bc4c36f9e5d7b879c0ff5f"
+  },
+  {
+    "name": "phase03a_summary",
+    "path": "D:\\CropYield-TFT\\reports\\phase03a\\20261218_002814_975421\\summary.json",
+    "size_bytes": 870,
+    "sha256": "3d2e22d01cb021a1c8bd096548df67ed7271ab481d9771fa59fdb3b6afe36adf"
+  },
+  {
+    "name": "phase03b2_summary",
+    "path": "D:\\CropYield-TFT\\reports\\phase03b2\\20261218_004809_413423\\summary.json",
+    "size_bytes": 1035,
+    "sha256": "08565024507280ac08c0f11feb4e572ccbd2c605699c10a682699b5012ee534c"
+  },
+  {
+    "name": "phase03c3_summary",
+    "path": "D:\\CropYield-TFT\\reports\\phase03c3\\20261218_005421_306866\\summary.json",
+    "size_bytes": 940,
+    "sha256": "3a02e903c4bfa6be5e1905ee1f20b0e55374f1cae860677c7ed6cc72fad2706c"
+  },
+  {
+    "name": "rice_yield",
+    "path": "D:\\CropYield-TFT\\data\\interim\\20261218_002240_299474\\rice_yield.csv",
+    "size_bytes": 21912,
+    "sha256": "8ba2a3be12153b5f4947c0ad06e636128be7a915c3de99123e90b7ea6ac95e23"
+  },
+  {
+    "name": "cultivation",
+    "path": "D:\\CropYield-TFT\\data\\interim\\20261218_002814_975421\\cultivation_features.csv",
+    "size_bytes": 11997,
+    "sha256": "9324030582188b406c35176fd40669c0bb7b70496984d105d98a2471a683e3d3"
+  },
+  {
+    "name": "forecast_windows",
+    "path": "D:\\CropYield-TFT\\data\\interim\\20261218_004809_413423\\season_forecast_windows.csv",
+    "size_bytes": 51429,
+    "sha256": "e6b71d605e484f4bcfd57328ef9657a127e6da079cea73ebd481b220860b0b6f"
+  },
+  {
+    "name": "season_weather_daily",
+    "path": "D:\\CropYield-TFT\\data\\interim\\20261218_004809_413423\\season_weather_daily.csv",
+    "size_bytes": 3700470,
+    "sha256": "4a78214602495a64b04247019139aeaea7aec48ff4e79cfac1aa3d42c3f197b9"
+  },
+  {
+    "name": "soil",
+    "path": "D:\\CropYield-TFT\\data\\interim\\20261218_005421_306866\\soil_static_features.csv",
+    "size_bytes": 1446,
+    "sha256": "820e0ec365b17643caef606251df45e8fa3156d228c20112d25792667c6f069a"
+  }
+]

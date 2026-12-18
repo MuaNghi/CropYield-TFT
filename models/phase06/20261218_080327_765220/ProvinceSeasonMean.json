@@ -1,0 +1,125 @@
+{
+  "model": "ProvinceSeasonMean",
+  "group_columns": [
+    "province",
+    "season"
+  ],
+  "global_mean": 5.9184090909090905,
+  "group_means": [
+    {
+      "province": "Bắc Ninh",
+      "season": "mua",
+      "group_mean": 5.635
+    },
+    {
+      "province": "Bắc Ninh",
+      "season": "spring",
+      "group_mean": 6.586
+    },
+    {
+      "province": "Hà Nam",
+      "season": "mua",
+      "group_mean": 5.394
+    },
+    {
+      "province": "Hà Nam",
+      "season": "spring",
+      "group_mean": 6.62
+    },
+    {
+      "province": "Hà Nội",
+      "season": "mua",
+      "group_mean": 5.317
+    },
+    {
+      "province": "Hà Nội",
+      "season": "spring",
+      "group_mean": 6.096
+    },
+    {
+      "province": "Hưng Yên",
+      "season": "mua",
+      "group_mean": 5.837
+    },
+    {
+      "province": "Hưng Yên",
+      "season": "spring",
+      "group_mean": 6.685
+    },
+    {
+      "province": "Hải Dương",
+      "season": "mua",
+      "group_mean": 5.493
+    },
+    {
+      "province": "Hải Dương",
+      "season": "spring",
+      "group_mean": 6.449
+    },
+    {
+      "province": "Hải Phòng",
+      "season": "mua",
+      "group_mean": 5.6
+    },
+    {
+      "province": "Hải Phòng",
+      "season": "spring",
+      "group_mean": 6.873
+    },
+    {
+      "province": "Nam Định",
+      "season": "mua",
+      "group_mean": 5.001
+    },
+    {
+      "province": "Nam Định",
+      "season": "spring",
+      "group_mean": 6.909999999999999
+    },
+    {
+      "province": "Ninh Bình",
+      "season": "mua",
+      "group_mean": 5.255
+    },
+    {
+      "province": "Ninh Bình",
+      "season": "spring",
+      "group_mean": 6.575
+    },
+    {
+      "province": "Quảng Ninh",
+      "season": "mua",
+      "group_mean": 4.565
+    },
+    {
+      "province": "Quảng Ninh",
+      "season": "spring",
+      "group_mean": 5.4350000000000005
+    },
+    {
+      "province": "Thái Bình",
+      "season": "mua",
+      "group_mean": 5.856
+    },
+    {
+      "province": "Thái Bình",
+      "season": "spring",
+      "group_mean": 7.159000000000001
+    },
+    {
+      "province": "Vĩnh Phúc",
+      "season": "mua",
+      "group_mean": 4.864
+    },
+    {
+      "province": "Vĩnh Phúc",
+      "season": "spring",
+      "group_mean": 6.0
+    }
+  ],
+  "target_unit": "ton/ha",
+  "fit_years": [
+    2010,
+    2019
+  ]
+}

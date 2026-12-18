@@ -1,0 +1,11 @@
+{
+  "best_inner_configuration": "TFT_Regularized",
+  "base_inner_mae": 0.1307999774181482,
+  "best_inner_mae": 0.11423753377163051,
+  "best_inner_improvement_pct": 12.662420876090827,
+  "selected_configuration": "TFT_Regularized",
+  "selection_reason": "Alternative exceeded predeclared inner-validation improvement threshold.",
+  "minimum_improvement_pct": 2.0,
+  "selection_used_main_validation": false,
+  "selection_used_test": false
+}

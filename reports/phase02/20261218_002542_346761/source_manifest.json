@@ -1,0 +1,471 @@
+[
+  {
+    "weather_point_id": "P_21.000_105.625",
+    "requested_latitude": 21.0,
+    "requested_longitude": 105.625,
+    "api_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS2M%2CGWETROOT&community=AG&longitude=105.625&latitude=21.0&start=20100101&end=20241231&format=JSON&time-standard=LST",
+    "raw_file": "D:\\CropYield-TFT\\data\\raw\\nasa_power\\P_21.000_105.625_64e4f9ba4829ea01.json",
+    "sha256": "4ca5815ebeba14ed0c29e8b8d3a9ef3c24141c71b531a1b741b95b6704b97e07",
+    "cached": false,
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "LST",
+      "start": "20100101",
+      "end": "20241231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        105.625,
+        21.0,
+        87.73
+      ]
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "T2M_MIN": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Minimum"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "ALLSKY_SFC_SW_DWN": {
+        "units": "MJ/m^2/day",
+        "longname": "All Sky Surface Shortwave Downward Irradiance"
+      },
+      "WS2M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 2 Meters"
+      },
+      "GWETROOT": {
+        "units": "1",
+        "longname": "Root Zone Soil Wetness"
+      }
+    }
+  },
+  {
+    "weather_point_id": "P_21.000_106.875",
+    "requested_latitude": 21.0,
+    "requested_longitude": 106.875,
+    "api_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS2M%2CGWETROOT&community=AG&longitude=106.875&latitude=21.0&start=20100101&end=20241231&format=JSON&time-standard=LST",
+    "raw_file": "D:\\CropYield-TFT\\data\\raw\\nasa_power\\P_21.000_106.875_a53ad30985b770ef.json",
+    "sha256": "563dc1d57981275a37da06bb5bc86326ae2b1fc26c6eff77457ecf5e81ace882",
+    "cached": false,
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "LST",
+      "start": "20100101",
+      "end": "20241231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.875,
+        21.0,
+        100.24
+      ]
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "T2M_MIN": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Minimum"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "ALLSKY_SFC_SW_DWN": {
+        "units": "MJ/m^2/day",
+        "longname": "All Sky Surface Shortwave Downward Irradiance"
+      },
+      "WS2M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 2 Meters"
+      },
+      "GWETROOT": {
+        "units": "1",
+        "longname": "Root Zone Soil Wetness"
+      }
+    }
+  },
+  {
+    "weather_point_id": "P_21.500_107.500",
+    "requested_latitude": 21.5,
+    "requested_longitude": 107.5,
+    "api_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS2M%2CGWETROOT&community=AG&longitude=107.5&latitude=21.5&start=20100101&end=20241231&format=JSON&time-standard=LST",
+    "raw_file": "D:\\CropYield-TFT\\data\\raw\\nasa_power\\P_21.500_107.500_f0bf7777ce3acc94.json",
+    "sha256": "fe2622edd1da78f445337735915f4e66a47461d2b0ec52cac975a42582151d24",
+    "cached": false,
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "LST",
+      "start": "20100101",
+      "end": "20241231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        107.5,
+        21.5,
+        325.06
+      ]
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "T2M_MIN": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Minimum"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "ALLSKY_SFC_SW_DWN": {
+        "units": "MJ/m^2/day",
+        "longname": "All Sky Surface Shortwave Downward Irradiance"
+      },
+      "WS2M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 2 Meters"
+      },
+      "GWETROOT": {
+        "units": "1",
+        "longname": "Root Zone Soil Wetness"
+      }
+    }
+  },
+  {
+    "weather_point_id": "P_21.500_105.625",
+    "requested_latitude": 21.5,
+    "requested_longitude": 105.625,
+    "api_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS2M%2CGWETROOT&community=AG&longitude=105.625&latitude=21.5&start=20100101&end=20241231&format=JSON&time-standard=LST",
+    "raw_file": "D:\\CropYield-TFT\\data\\raw\\nasa_power\\P_21.500_105.625_b98182fe8a385759.json",
+    "sha256": "7942deb953ac23956a711c939e014d41ab7bb797bb1a692b3f3ca8267117b164",
+    "cached": false,
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "LST",
+      "start": "20100101",
+      "end": "20241231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        105.625,
+        21.5,
+        114.92
+      ]
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "T2M_MIN": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Minimum"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "ALLSKY_SFC_SW_DWN": {
+        "units": "MJ/m^2/day",
+        "longname": "All Sky Surface Shortwave Downward Irradiance"
+      },
+      "WS2M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 2 Meters"
+      },
+      "GWETROOT": {
+        "units": "1",
+        "longname": "Root Zone Soil Wetness"
+      }
+    }
+  },
+  {
+    "weather_point_id": "P_21.000_106.250",
+    "requested_latitude": 21.0,
+    "requested_longitude": 106.25,
+    "api_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS2M%2CGWETROOT&community=AG&longitude=106.25&latitude=21.0&start=20100101&end=20241231&format=JSON&time-standard=LST",
+    "raw_file": "D:\\CropYield-TFT\\data\\raw\\nasa_power\\P_21.000_106.250_b07f2c034a9864eb.json",
+    "sha256": "f57979dcd2a61a06718a422b6e6f312494279931fb61ceb0596a9fa17db1d257",
+    "cached": false,
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "LST",
+      "start": "20100101",
+      "end": "20241231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.25,
+        21.0,
+        23.52
+      ]
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "T2M_MIN": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Minimum"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "ALLSKY_SFC_SW_DWN": {
+        "units": "MJ/m^2/day",
+        "longname": "All Sky Surface Shortwave Downward Irradiance"
+      },
+      "WS2M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 2 Meters"
+      },
+      "GWETROOT": {
+        "units": "1",
+        "longname": "Root Zone Soil Wetness"
+      }
+    }
+  },
+  {
+    "weather_point_id": "P_20.500_106.250",
+    "requested_latitude": 20.5,
+    "requested_longitude": 106.25,
+    "api_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS2M%2CGWETROOT&community=AG&longitude=106.25&latitude=20.5&start=20100101&end=20241231&format=JSON&time-standard=LST",
+    "raw_file": "D:\\CropYield-TFT\\data\\raw\\nasa_power\\P_20.500_106.250_fd06f5e3e13fc446.json",
+    "sha256": "f047d4030308b524d74229dd839763e2ce7a8000fcb65a8da8c0f7d0a5b2c432",
+    "cached": false,
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "LST",
+      "start": "20100101",
+      "end": "20241231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        106.25,
+        20.5,
+        7.77
+      ]
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "T2M_MIN": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Minimum"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "ALLSKY_SFC_SW_DWN": {
+        "units": "MJ/m^2/day",
+        "longname": "All Sky Surface Shortwave Downward Irradiance"
+      },
+      "WS2M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 2 Meters"
+      },
+      "GWETROOT": {
+        "units": "1",
+        "longname": "Root Zone Soil Wetness"
+      }
+    }
+  },
+  {
+    "weather_point_id": "P_20.500_105.625",
+    "requested_latitude": 20.5,
+    "requested_longitude": 105.625,
+    "api_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS2M%2CGWETROOT&community=AG&longitude=105.625&latitude=20.5&start=20100101&end=20241231&format=JSON&time-standard=LST",
+    "raw_file": "D:\\CropYield-TFT\\data\\raw\\nasa_power\\P_20.500_105.625_1e309e1f8ebac20c.json",
+    "sha256": "662e5cb143687f94138e69e20e6b52a1aa3937c34dd24bb6f15214c4b4352093",
+    "cached": false,
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "LST",
+      "start": "20100101",
+      "end": "20241231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        105.625,
+        20.5,
+        143.18
+      ]
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "T2M_MIN": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Minimum"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "ALLSKY_SFC_SW_DWN": {
+        "units": "MJ/m^2/day",
+        "longname": "All Sky Surface Shortwave Downward Irradiance"
+      },
+      "WS2M": {
+        "units": "m/s",
+        "longname": "Wind Speed at 2 Meters"
+      },
+      "GWETROOT": {
+        "units": "1",
+        "longname": "Root Zone Soil Wetness"
+      }
+    }
+  }
+]

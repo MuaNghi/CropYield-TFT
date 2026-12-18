@@ -1,0 +1,69 @@
+﻿field,region_value
+REGION,North East
+REGION,Red River Delta
+REGION,North West
+REGION,Mekong River Delta
+REGION,South East
+REGION,South Central Coast
+REGION,North Central Coast
+REGION,Central Highlands
+SUB_REGION,Bac Giang
+SUB_REGION,Phu Tho
+SUB_REGION,Quang Ninh
+SUB_REGION,Ha Noi City|Hanoi
+SUB_REGION,Ha Tay
+SUB_REGION,Vinh Phuc
+SUB_REGION,Dien Bien
+SUB_REGION,Son La
+SUB_REGION,An Giang
+SUB_REGION,Bac Lieu
+SUB_REGION,Ben Tre
+SUB_REGION,Ca Mau
+SUB_REGION,Can Tho
+SUB_REGION,Dong Thap
+SUB_REGION,Hau Giang
+SUB_REGION,Kien Giang
+SUB_REGION,Long An
+SUB_REGION,Soc Trang
+SUB_REGION,Tien Giang
+SUB_REGION,Tra Vinh
+SUB_REGION,Vinh Long
+SUB_REGION,Ba Ria - VTau
+SUB_REGION,Binh Duong
+SUB_REGION,Binh Phuoc
+SUB_REGION,Binh Thuan
+SUB_REGION,Dong Nai
+SUB_REGION,Ho Chi Minh City
+SUB_REGION,Ninh Thuan
+SUB_REGION,Tay Ninh
+SUB_REGION,Khanh Hoa
+SUB_REGION,Ha Tinh
+SUB_REGION,Nghe An
+SUB_REGION,Quang Binh
+SUB_REGION,Quang Tri
+SUB_REGION,Thanh Hoa
+SUB_REGION,Thua Thien - Hue
+SUB_REGION,Bac Ninh
+SUB_REGION,Ha Nam
+SUB_REGION,Hai Duong
+SUB_REGION,Hai Phong City|Haiphong
+SUB_REGION,Hung Yen
+SUB_REGION,Nam Dinh
+SUB_REGION,Ninh Binh
+SUB_REGION,Thai Binh
+SUB_REGION,Binh Dinh
+SUB_REGION,Da Nang City|Da Nang
+SUB_REGION,Quang Nam
+SUB_REGION,Quang Ngai
+SUB_REGION,Hoa Binh
+SUB_REGION,Bac Kan|Bac Can
+SUB_REGION,Cao Bang
+SUB_REGION,Ha Giang
+SUB_REGION,Lang Son
+SUB_REGION,Lao Cai
+SUB_REGION,Thai Nguyen
+SUB_REGION,Tuyen Quang
+SUB_REGION,Yen Bai
+SUB_REGION,Lai Chau
+SUB_REGION,Phu Yen
+SUB_REGION,

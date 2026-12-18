@@ -1,0 +1,57 @@
+﻿weather_point_id,parameter,units,longname
+P_21.000_105.625,T2M,C,Temperature at 2 Meters
+P_21.000_105.625,T2M_MAX,C,Temperature at 2 Meters Maximum
+P_21.000_105.625,T2M_MIN,C,Temperature at 2 Meters Minimum
+P_21.000_105.625,RH2M,%,Relative Humidity at 2 Meters
+P_21.000_105.625,PRECTOTCORR,mm/day,Precipitation Corrected
+P_21.000_105.625,ALLSKY_SFC_SW_DWN,MJ/m^2/day,All Sky Surface Shortwave Downward Irradiance
+P_21.000_105.625,WS2M,m/s,Wind Speed at 2 Meters
+P_21.000_105.625,GWETROOT,1,Root Zone Soil Wetness
+P_21.000_106.875,T2M,C,Temperature at 2 Meters
+P_21.000_106.875,T2M_MAX,C,Temperature at 2 Meters Maximum
+P_21.000_106.875,T2M_MIN,C,Temperature at 2 Meters Minimum
+P_21.000_106.875,RH2M,%,Relative Humidity at 2 Meters
+P_21.000_106.875,PRECTOTCORR,mm/day,Precipitation Corrected
+P_21.000_106.875,ALLSKY_SFC_SW_DWN,MJ/m^2/day,All Sky Surface Shortwave Downward Irradiance
+P_21.000_106.875,WS2M,m/s,Wind Speed at 2 Meters
+P_21.000_106.875,GWETROOT,1,Root Zone Soil Wetness
+P_21.500_107.500,T2M,C,Temperature at 2 Meters
+P_21.500_107.500,T2M_MAX,C,Temperature at 2 Meters Maximum
+P_21.500_107.500,T2M_MIN,C,Temperature at 2 Meters Minimum
+P_21.500_107.500,RH2M,%,Relative Humidity at 2 Meters
+P_21.500_107.500,PRECTOTCORR,mm/day,Precipitation Corrected
+P_21.500_107.500,ALLSKY_SFC_SW_DWN,MJ/m^2/day,All Sky Surface Shortwave Downward Irradiance
+P_21.500_107.500,WS2M,m/s,Wind Speed at 2 Meters
+P_21.500_107.500,GWETROOT,1,Root Zone Soil Wetness
+P_21.500_105.625,T2M,C,Temperature at 2 Meters
+P_21.500_105.625,T2M_MAX,C,Temperature at 2 Meters Maximum
+P_21.500_105.625,T2M_MIN,C,Temperature at 2 Meters Minimum
+P_21.500_105.625,RH2M,%,Relative Humidity at 2 Meters
+P_21.500_105.625,PRECTOTCORR,mm/day,Precipitation Corrected
+P_21.500_105.625,ALLSKY_SFC_SW_DWN,MJ/m^2/day,All Sky Surface Shortwave Downward Irradiance
+P_21.500_105.625,WS2M,m/s,Wind Speed at 2 Meters
+P_21.500_105.625,GWETROOT,1,Root Zone Soil Wetness
+P_21.000_106.250,T2M,C,Temperature at 2 Meters
+P_21.000_106.250,T2M_MAX,C,Temperature at 2 Meters Maximum
+P_21.000_106.250,T2M_MIN,C,Temperature at 2 Meters Minimum
+P_21.000_106.250,RH2M,%,Relative Humidity at 2 Meters
+P_21.000_106.250,PRECTOTCORR,mm/day,Precipitation Corrected
+P_21.000_106.250,ALLSKY_SFC_SW_DWN,MJ/m^2/day,All Sky Surface Shortwave Downward Irradiance
+P_21.000_106.250,WS2M,m/s,Wind Speed at 2 Meters
+P_21.000_106.250,GWETROOT,1,Root Zone Soil Wetness
+P_20.500_106.250,T2M,C,Temperature at 2 Meters
+P_20.500_106.250,T2M_MAX,C,Temperature at 2 Meters Maximum
+P_20.500_106.250,T2M_MIN,C,Temperature at 2 Meters Minimum
+P_20.500_106.250,RH2M,%,Relative Humidity at 2 Meters
+P_20.500_106.250,PRECTOTCORR,mm/day,Precipitation Corrected
+P_20.500_106.250,ALLSKY_SFC_SW_DWN,MJ/m^2/day,All Sky Surface Shortwave Downward Irradiance
+P_20.500_106.250,WS2M,m/s,Wind Speed at 2 Meters
+P_20.500_106.250,GWETROOT,1,Root Zone Soil Wetness
+P_20.500_105.625,T2M,C,Temperature at 2 Meters
+P_20.500_105.625,T2M_MAX,C,Temperature at 2 Meters Maximum
+P_20.500_105.625,T2M_MIN,C,Temperature at 2 Meters Minimum
+P_20.500_105.625,RH2M,%,Relative Humidity at 2 Meters
+P_20.500_105.625,PRECTOTCORR,mm/day,Precipitation Corrected
+P_20.500_105.625,ALLSKY_SFC_SW_DWN,MJ/m^2/day,All Sky Surface Shortwave Downward Irradiance
+P_20.500_105.625,WS2M,m/s,Wind Speed at 2 Meters
+P_20.500_105.625,GWETROOT,1,Root Zone Soil Wetness

@@ -1,0 +1,7 @@
+{
+  "family": "dl",
+  "split": "validation",
+  "models_evaluated": 10,
+  "samples_per_model": 44,
+  "complete": true
+}

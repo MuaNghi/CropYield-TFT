@@ -1,0 +1,20 @@
+{
+  "repository": "tmquan/nso-gov-vn",
+  "revision": "0fa139f597ac6c0d78419cb30ca70ee18926dd97",
+  "start_year": 2010,
+  "end_year": 2024,
+  "provinces": 11,
+  "seasons": [
+    "spring",
+    "mua"
+  ],
+  "expected_samples": 330,
+  "filtered_rows": 330,
+  "valid_samples": 330,
+  "missing_samples": 0,
+  "invalid_rows": 0,
+  "duplicate_rows": 0,
+  "complete": true,
+  "dataset_path": "D:\\CropYield-TFT\\data\\interim\\20261218_002240_299474\\rice_yield.csv",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase01\\20261218_002240_299474"
+}

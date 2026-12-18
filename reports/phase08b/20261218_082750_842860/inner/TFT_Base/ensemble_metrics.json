@@ -1,0 +1,30 @@
+{
+  "mae": 0.1307999774181482,
+  "rmse": 0.16744851129190988,
+  "r2": 0.9388289181938326,
+  "mape_pct": 2.235515441892362,
+  "bias": -0.056597576285853594,
+  "pinball_loss": 0.043234456404291015,
+  "coverage_p10_p90_pct": 77.27272727272727,
+  "mean_interval_width": 0.4736209565942939,
+  "quantile_crossings": 0,
+  "inverted_intervals": 0,
+  "configuration": "TFT_Base",
+  "training_targets": 110,
+  "validation_targets": 44,
+  "seed_mae_mean": 0.1572279625227956,
+  "seed_mae_std": 0.01704017893906627,
+  "parameters": 13635,
+  "model_config": {
+    "hidden_size": 8,
+    "hidden_continuous_size": 4,
+    "attention_head_size": 1,
+    "lstm_layers": 1,
+    "dropout": 0.2,
+    "learning_rate": 0.003,
+    "output_size": 3,
+    "optimizer": "adamw",
+    "log_interval": -1
+  },
+  "weight_decay": 0.001
+}
