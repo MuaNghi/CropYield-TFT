@@ -1,0 +1,842 @@
+[
+  {
+    "phase": "phase14a",
+    "run": "20261223_091310_097299",
+    "configurations": 13,
+    "registry_file": "D:\\CropYield-TFT\\reports\\phase14a\\20261223_091310_097299\\model_registry_v2.json",
+    "registry_sha256": "2bc08a0e945b4a13778b1a351e51706660eb444e8fb7bd42d3c2fdeb92b2abf2",
+    "registry": [
+      {
+        "model": "GlobalMean",
+        "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\GlobalMean.joblib",
+        "sha256": "378c0fc92549a95d2a29ef618392eaabc21b0d06f96a4f58e61c2159c5e314a8",
+        "type": "baseline"
+      },
+      {
+        "model": "SeasonMean",
+        "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\SeasonMean.joblib",
+        "sha256": "4c82eb50dff3442368323f86a85bc01a9b617bdde695f58fc896bca95224dc04",
+        "type": "baseline"
+      },
+      {
+        "model": "ProvinceSeasonMean",
+        "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\ProvinceSeasonMean.joblib",
+        "sha256": "7c20ba4f77310e647bdf779ea3bd199c3dff653986da1d4513196ef0f572c5cd",
+        "type": "baseline"
+      },
+      {
+        "model": "LinearRegression_calendar",
+        "type": "linear",
+        "features": [
+          "year",
+          "province",
+          "season",
+          "region"
+        ],
+        "training_samples": 786,
+        "best_cv_MAE": 0.4435824540764469,
+        "best_parameters": {},
+        "seeds": [
+          42
+        ],
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\LinearRegression_calendar_seed42.joblib",
+            "sha256": "5b485dd36a1450b610ae89d0c7c97bda147b4ad8c251e82893b4f3c522c07b99"
+          }
+        ]
+      },
+      {
+        "model": "Ridge_calendar",
+        "type": "ridge",
+        "features": [
+          "year",
+          "province",
+          "season",
+          "region"
+        ],
+        "training_samples": 786,
+        "best_cv_MAE": 0.44102940090783094,
+        "best_parameters": {
+          "alpha": 10.0
+        },
+        "seeds": [
+          42
+        ],
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\Ridge_calendar_seed42.joblib",
+            "sha256": "3d7b9caacfb570ac5662a6f75a5f58ffda930117a9de7a66b9ed1622884c6726"
+          }
+        ]
+      },
+      {
+        "model": "Ridge_full",
+        "type": "ridge",
+        "features": [
+          "year",
+          "weather_days",
+          "temp_mean",
+          "temp_std",
+          "temp_max",
+          "temp_min",
+          "humidity_mean",
+          "humidity_std",
+          "rainfall_total",
+          "rainfall_mean",
+          "rain_days",
+          "solar_mean",
+          "solar_total",
+          "wind_mean",
+          "wind_max",
+          "root_wetness_mean",
+          "root_wetness_min",
+          "area_lag2_ha",
+          "soil_ph",
+          "soil_soc_g_kg",
+          "soil_nitrogen_g_kg",
+          "soil_clay_pct",
+          "soil_sand_pct",
+          "soil_silt_pct",
+          "province",
+          "season",
+          "region"
+        ],
+        "training_samples": 786,
+        "best_cv_MAE": 0.37021753999829055,
+        "best_parameters": {
+          "alpha": 1.0
+        },
+        "seeds": [
+          42
+        ],
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\Ridge_full_seed42.joblib",
+            "sha256": "96bff9b9d503fbe8241d3cfba5acbb20a84d10d37dbb6a60ea0ee4b848b93912"
+          }
+        ]
+      },
+      {
+        "model": "Ridge_reduced",
+        "type": "ridge",
+        "features": [
+          "year",
+          "temp_max",
+          "temp_min",
+          "humidity_mean",
+          "humidity_std",
+          "rainfall_mean",
+          "rain_days",
+          "solar_mean",
+          "wind_mean",
+          "wind_max",
+          "root_wetness_mean",
+          "root_wetness_min",
+          "area_lag2_ha",
+          "soil_ph",
+          "soil_soc_g_kg",
+          "soil_nitrogen_g_kg",
+          "soil_clay_pct",
+          "soil_sand_pct",
+          "province",
+          "season",
+          "region"
+        ],
+        "training_samples": 786,
+        "best_cv_MAE": 0.38164886818526617,
+        "best_parameters": {
+          "alpha": 10.0
+        },
+        "seeds": [
+          42
+        ],
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\Ridge_reduced_seed42.joblib",
+            "sha256": "f0fcd0a1e7eeaba382b17fdcc6f34408c7ab79ac8619fa1a22d699b9740971cc"
+          }
+        ]
+      },
+      {
+        "model": "RandomForest_full",
+        "type": "rf",
+        "features": [
+          "year",
+          "weather_days",
+          "temp_mean",
+          "temp_std",
+          "temp_max",
+          "temp_min",
+          "humidity_mean",
+          "humidity_std",
+          "rainfall_total",
+          "rainfall_mean",
+          "rain_days",
+          "solar_mean",
+          "solar_total",
+          "wind_mean",
+          "wind_max",
+          "root_wetness_mean",
+          "root_wetness_min",
+          "area_lag2_ha",
+          "soil_ph",
+          "soil_soc_g_kg",
+          "soil_nitrogen_g_kg",
+          "soil_clay_pct",
+          "soil_sand_pct",
+          "soil_silt_pct",
+          "province",
+          "season",
+          "region"
+        ],
+        "training_samples": 786,
+        "best_cv_MAE": 0.38525945736421513,
+        "best_parameters": {
+          "n_estimators": 300,
+          "max_depth": null,
+          "min_samples_leaf": 2
+        },
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\RandomForest_full_seed42.joblib",
+            "sha256": "3631b36924df698c845f3d514474d03ada7facf221c8d4d933a27287ea4d5ef6"
+          },
+          {
+            "seed": 43,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\RandomForest_full_seed43.joblib",
+            "sha256": "1a3d3648ed8197bec34249ff05308a811138d2df423178d5fc3a4937ddc43405"
+          },
+          {
+            "seed": 44,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\RandomForest_full_seed44.joblib",
+            "sha256": "39995ee92f5309f375dfcf40a2aa192ecfb774b4831d05b04f116eac16f8b8eb"
+          }
+        ]
+      },
+      {
+        "model": "RandomForest_reduced",
+        "type": "rf",
+        "features": [
+          "year",
+          "temp_max",
+          "temp_min",
+          "humidity_mean",
+          "humidity_std",
+          "rainfall_mean",
+          "rain_days",
+          "solar_mean",
+          "wind_mean",
+          "wind_max",
+          "root_wetness_mean",
+          "root_wetness_min",
+          "area_lag2_ha",
+          "soil_ph",
+          "soil_soc_g_kg",
+          "soil_nitrogen_g_kg",
+          "soil_clay_pct",
+          "soil_sand_pct",
+          "province",
+          "season",
+          "region"
+        ],
+        "training_samples": 786,
+        "best_cv_MAE": 0.3501673336779897,
+        "best_parameters": {
+          "n_estimators": 300,
+          "max_depth": null,
+          "min_samples_leaf": 2
+        },
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\RandomForest_reduced_seed42.joblib",
+            "sha256": "c1e8190e53b3c4ec277c9d585dcc31c9050d75a7f28ae0255f374e583df47cbf"
+          },
+          {
+            "seed": 43,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\RandomForest_reduced_seed43.joblib",
+            "sha256": "60171f3ba41d00d83469b0696e1ca669ba1e34f4c55cc28eedb8b9d79f47f12f"
+          },
+          {
+            "seed": 44,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\RandomForest_reduced_seed44.joblib",
+            "sha256": "6cbd684ef0ff74d823e5bcc1341de83dea64e89f09dbc208b33e20bd7df11bb3"
+          }
+        ]
+      },
+      {
+        "model": "XGBoost_full",
+        "type": "xgb",
+        "features": [
+          "year",
+          "weather_days",
+          "temp_mean",
+          "temp_std",
+          "temp_max",
+          "temp_min",
+          "humidity_mean",
+          "humidity_std",
+          "rainfall_total",
+          "rainfall_mean",
+          "rain_days",
+          "solar_mean",
+          "solar_total",
+          "wind_mean",
+          "wind_max",
+          "root_wetness_mean",
+          "root_wetness_min",
+          "area_lag2_ha",
+          "soil_ph",
+          "soil_soc_g_kg",
+          "soil_nitrogen_g_kg",
+          "soil_clay_pct",
+          "soil_sand_pct",
+          "soil_silt_pct",
+          "province",
+          "season",
+          "region"
+        ],
+        "training_samples": 786,
+        "best_cv_MAE": 0.3667209669947624,
+        "best_parameters": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\XGBoost_full_seed42.joblib",
+            "sha256": "8b6bef72d6426367991585fe95dfcfd0f911bc0f01116083008a890ff5b69f4d"
+          },
+          {
+            "seed": 43,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\XGBoost_full_seed43.joblib",
+            "sha256": "a3524b9cd65197b9436107a75949da545358699f775a8ee51cb0ad73bb629295"
+          },
+          {
+            "seed": 44,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\XGBoost_full_seed44.joblib",
+            "sha256": "5caff82f5c6fd186bd707f6c145630f6e745b58ec1b3cde7736f1a3385736a53"
+          }
+        ]
+      },
+      {
+        "model": "XGBoost_reduced",
+        "type": "xgb",
+        "features": [
+          "year",
+          "temp_max",
+          "temp_min",
+          "humidity_mean",
+          "humidity_std",
+          "rainfall_mean",
+          "rain_days",
+          "solar_mean",
+          "wind_mean",
+          "wind_max",
+          "root_wetness_mean",
+          "root_wetness_min",
+          "area_lag2_ha",
+          "soil_ph",
+          "soil_soc_g_kg",
+          "soil_nitrogen_g_kg",
+          "soil_clay_pct",
+          "soil_sand_pct",
+          "province",
+          "season",
+          "region"
+        ],
+        "training_samples": 786,
+        "best_cv_MAE": 0.33637579530477524,
+        "best_parameters": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1.0
+        },
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\XGBoost_reduced_seed42.joblib",
+            "sha256": "811606530a25f55c9c4c8cf17c6d48ff3626e2d95edbe82cbfd47d030fc23eea"
+          },
+          {
+            "seed": 43,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\XGBoost_reduced_seed43.joblib",
+            "sha256": "6279afbd64045a4d0400c0124f06c12a5417cd61fada3c9bd5e6f29626b3b146"
+          },
+          {
+            "seed": 44,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\XGBoost_reduced_seed44.joblib",
+            "sha256": "54845aa3338670424e3b3f412e0776097ce68d9564f34294f54fca3c59091328"
+          }
+        ]
+      },
+      {
+        "model": "Ridge_current_matched",
+        "type": "ridge",
+        "features": [
+          "year",
+          "weather_days",
+          "temp_mean",
+          "temp_std",
+          "temp_max",
+          "temp_min",
+          "humidity_mean",
+          "humidity_std",
+          "rainfall_total",
+          "rainfall_mean",
+          "rain_days",
+          "solar_mean",
+          "solar_total",
+          "wind_mean",
+          "wind_max",
+          "root_wetness_mean",
+          "root_wetness_min",
+          "area_lag2_ha",
+          "soil_ph",
+          "soil_soc_g_kg",
+          "soil_nitrogen_g_kg",
+          "soil_clay_pct",
+          "soil_sand_pct",
+          "soil_silt_pct",
+          "province",
+          "season",
+          "region"
+        ],
+        "training_samples": 641,
+        "best_cv_MAE": 0.33822837043139237,
+        "best_parameters": {
+          "alpha": 1.0
+        },
+        "seeds": [
+          42
+        ],
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\Ridge_current_matched_seed42.joblib",
+            "sha256": "ba0a755d3b7e5a5d9354a91d6315d898b4c8a870955b48edc6bb1ab19673b057"
+          }
+        ]
+      },
+      {
+        "model": "Ridge_history_matched",
+        "type": "ridge",
+        "features": [
+          "year",
+          "weather_days",
+          "temp_mean",
+          "temp_std",
+          "temp_max",
+          "temp_min",
+          "humidity_mean",
+          "humidity_std",
+          "rainfall_total",
+          "rainfall_mean",
+          "rain_days",
+          "solar_mean",
+          "solar_total",
+          "wind_mean",
+          "wind_max",
+          "root_wetness_mean",
+          "root_wetness_min",
+          "area_lag2_ha",
+          "soil_ph",
+          "soil_soc_g_kg",
+          "soil_nitrogen_g_kg",
+          "soil_clay_pct",
+          "soil_sand_pct",
+          "soil_silt_pct",
+          "province",
+          "season",
+          "region",
+          "year_t3",
+          "weather_days_t3",
+          "temp_mean_t3",
+          "temp_std_t3",
+          "temp_max_t3",
+          "temp_min_t3",
+          "humidity_mean_t3",
+          "humidity_std_t3",
+          "rainfall_total_t3",
+          "rainfall_mean_t3",
+          "rain_days_t3",
+          "solar_mean_t3",
+          "solar_total_t3",
+          "wind_mean_t3",
+          "wind_max_t3",
+          "root_wetness_mean_t3",
+          "root_wetness_min_t3",
+          "area_lag2_ha_t3",
+          "year_t2",
+          "weather_days_t2",
+          "temp_mean_t2",
+          "temp_std_t2",
+          "temp_max_t2",
+          "temp_min_t2",
+          "humidity_mean_t2",
+          "humidity_std_t2",
+          "rainfall_total_t2",
+          "rainfall_mean_t2",
+          "rain_days_t2",
+          "solar_mean_t2",
+          "solar_total_t2",
+          "wind_mean_t2",
+          "wind_max_t2",
+          "root_wetness_mean_t2",
+          "root_wetness_min_t2",
+          "area_lag2_ha_t2",
+          "year_t1",
+          "weather_days_t1",
+          "temp_mean_t1",
+          "temp_std_t1",
+          "temp_max_t1",
+          "temp_min_t1",
+          "humidity_mean_t1",
+          "humidity_std_t1",
+          "rainfall_total_t1",
+          "rainfall_mean_t1",
+          "rain_days_t1",
+          "solar_mean_t1",
+          "solar_total_t1",
+          "wind_mean_t1",
+          "wind_max_t1",
+          "root_wetness_mean_t1",
+          "root_wetness_min_t1",
+          "area_lag2_ha_t1"
+        ],
+        "training_samples": 641,
+        "best_cv_MAE": 0.4233263153970429,
+        "best_parameters": {
+          "alpha": 10.0
+        },
+        "seeds": [
+          42
+        ],
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299\\Ridge_history_matched_seed42.joblib",
+            "sha256": "1f607559428ac6203f58f6ac614fe25386306a92b9406d8aa3d748009fc07e0a"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "phase": "phase14b",
+    "run": "20261223_091624_225158",
+    "configurations": 2,
+    "registry_file": "D:\\CropYield-TFT\\reports\\phase14b\\20261223_091624_225158\\model_registry_v2.json",
+    "registry_sha256": "3b0086e9348fc6541b74021340c216809128e9da6147780da3a560d844227ce2",
+    "registry": [
+      {
+        "model": "LSTM",
+        "hidden_size": 32,
+        "static_input_size": 36,
+        "dynamic_input_size": 18,
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\LSTM_seed42.pt",
+            "sha256": "8c6301fbbe7b639fe50d412b56bf3ba9cd462e340acdc40cfa7cc6b6657edb2b"
+          },
+          {
+            "seed": 43,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\LSTM_seed43.pt",
+            "sha256": "2e6bc1506f43fbb5e58c991990db2a7034e65a2ea92ce469daf8e6e4394d94f3"
+          },
+          {
+            "seed": 44,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\LSTM_seed44.pt",
+            "sha256": "f9cc5b41ec15d85f52bf3be716c4e30a48e35eb1d015bfaa833f6a32c7cc6cd0"
+          }
+        ]
+      },
+      {
+        "model": "GRU",
+        "hidden_size": 32,
+        "static_input_size": 36,
+        "dynamic_input_size": 18,
+        "artifacts": [
+          {
+            "seed": 42,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\GRU_seed42.pt",
+            "sha256": "3805145e6acd3480dac5f542c79b53b87806d9d26108763747da986e2ab6127b"
+          },
+          {
+            "seed": 43,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\GRU_seed43.pt",
+            "sha256": "b844ec2dc1d14b044d0dc792733546500384f7cf130095ca4393ab1a9ae6ab9e"
+          },
+          {
+            "seed": 44,
+            "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\GRU_seed44.pt",
+            "sha256": "48965702183bf8e56eeb628296fe9fcd8b3ba4103606b66c07088f643e19167a"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "phase": "phase14c",
+    "run": "20261223_091917_308139",
+    "configurations": 1,
+    "registry_file": "D:\\CropYield-TFT\\reports\\phase14c\\20261223_091917_308139\\model_registry.json",
+    "registry_sha256": "bacdfcb78bf59412e7a4bd13707536f3ce893a5f92d99618a692b282df35c91d",
+    "registry": [
+      {
+        "seed": 42,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase14c\\20261223_091917_308139\\seed42\\best.ckpt",
+        "parameters": 44018,
+        "MAE": 0.2799901774873743,
+        "RMSE": 0.6776736783689624,
+        "R2": 0.6078665840539572,
+        "coverage": 0.6808510638297872,
+        "interval_width": 0.47994038462638855,
+        "crossings": 0,
+        "pinball": 0.10909793975124463
+      },
+      {
+        "seed": 43,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase14c\\20261223_091917_308139\\seed43\\best.ckpt",
+        "parameters": 44018,
+        "MAE": 0.3426911633189093,
+        "RMSE": 0.7695086118521944,
+        "R2": 0.49438542243505834,
+        "coverage": 0.5851063829787234,
+        "interval_width": 0.5537765026092529,
+        "crossings": 0,
+        "pinball": 0.13141164477756487
+      },
+      {
+        "seed": 44,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase14c\\20261223_091917_308139\\seed44\\best.ckpt",
+        "parameters": 44018,
+        "MAE": 0.3456416400257632,
+        "RMSE": 0.7724181433327505,
+        "R2": 0.49055471113759497,
+        "coverage": 0.7553191489361702,
+        "interval_width": 0.7461192607879639,
+        "crossings": 2,
+        "pinball": 0.12822890542227053
+      }
+    ]
+  },
+  {
+    "phase": "phase15b",
+    "run": "20261223_095954_537172",
+    "configurations": 1,
+    "registry_file": "D:\\CropYield-TFT\\reports\\phase15b\\20261223_095954_537172\\model_registry.json",
+    "registry_sha256": "7b637514e8902e4c7c2e0e6b135d620bdc24801d2b6a0a7df9cf39b3b6a88d76",
+    "registry": [
+      {
+        "config": "Refit_Compact",
+        "seed": 42,
+        "best_epoch": 36,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15b\\20261223_095954_537172\\Refit_Compact\\seed42\\fixed.ckpt",
+        "MAE": 0.36787023333367963,
+        "RMSE": 0.7438402201526991,
+        "R2": 0.5275542653522658,
+        "coverage": 0.6914893617021277,
+        "interval_width": 0.7623618841171265,
+        "crossings": 0,
+        "pinball": 0.13128267175157335
+      },
+      {
+        "config": "Refit_Compact",
+        "seed": 43,
+        "best_epoch": 36,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15b\\20261223_095954_537172\\Refit_Compact\\seed43\\fixed.ckpt",
+        "MAE": 0.37589428350118065,
+        "RMSE": 0.7865714616780273,
+        "R2": 0.4717141379030405,
+        "coverage": 0.6808510638297872,
+        "interval_width": 0.7987621426582336,
+        "crossings": 0,
+        "pinball": 0.13959415534016478
+      },
+      {
+        "config": "Refit_Compact",
+        "seed": 44,
+        "best_epoch": 36,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15b\\20261223_095954_537172\\Refit_Compact\\seed44\\fixed.ckpt",
+        "MAE": 0.41021208624710165,
+        "RMSE": 0.8210777248436371,
+        "R2": 0.4243464885705437,
+        "coverage": 0.5531914893617021,
+        "interval_width": 0.7325823903083801,
+        "crossings": 0,
+        "pinball": 0.15324852952450738
+      }
+    ]
+  },
+  {
+    "phase": "phase15c",
+    "run": "20261223_100737_717081_No_Weather",
+    "configurations": 1,
+    "registry_file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_100737_717081_No_Weather\\model_registry.json",
+    "registry_sha256": "f7c4e35ce02bdb920b6e8356c5884f8b35f76386cc0d492c79b005787eaee2c9",
+    "registry": [
+      {
+        "seed": 42,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_100737_717081_No_Weather\\seed42\\best.ckpt",
+        "parameters": 20466,
+        "MAE": 0.290575321571384,
+        "RMSE": 0.7037349810184762,
+        "R2": 0.577126085161415,
+        "coverage": 0.7021276595744681,
+        "interval_width": 0.6843933463096619,
+        "crossings": 0,
+        "pinball": 0.11353696195581957
+      },
+      {
+        "seed": 43,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_100737_717081_No_Weather\\seed43\\best.ckpt",
+        "parameters": 20466,
+        "MAE": 0.33787591760546704,
+        "RMSE": 0.7368369074352039,
+        "R2": 0.5364086116756106,
+        "coverage": 0.7340425531914894,
+        "interval_width": 0.8034335374832153,
+        "crossings": 0,
+        "pinball": 0.12474900745729943
+      },
+      {
+        "seed": 44,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_100737_717081_No_Weather\\seed44\\best.ckpt",
+        "parameters": 20466,
+        "MAE": 0.32359750818486815,
+        "RMSE": 0.7023628886680017,
+        "R2": 0.5787734565201507,
+        "coverage": 0.6170212765957447,
+        "interval_width": 0.7957631945610046,
+        "crossings": 0,
+        "pinball": 0.12015838765432521
+      }
+    ]
+  },
+  {
+    "phase": "phase15c",
+    "run": "20261223_101623_905371_No_Soil",
+    "configurations": 1,
+    "registry_file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_101623_905371_No_Soil\\model_registry.json",
+    "registry_sha256": "949453bd865c4adecefff6d92e9b4c1616cc29f682e6fba11affe18dcfe64d30",
+    "registry": [
+      {
+        "seed": 42,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_101623_905371_No_Soil\\seed42\\best.ckpt",
+        "parameters": 40070,
+        "MAE": 0.30018006066631925,
+        "RMSE": 0.7298104126412363,
+        "R2": 0.5452080923032017,
+        "coverage": 0.6276595744680851,
+        "interval_width": 0.4565381109714508,
+        "crossings": 0,
+        "pinball": 0.11685190909944858
+      },
+      {
+        "seed": 43,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_101623_905371_No_Soil\\seed43\\best.ckpt",
+        "parameters": 40070,
+        "MAE": 0.323380406460201,
+        "RMSE": 0.7787621759822878,
+        "R2": 0.48215198299073636,
+        "coverage": 0.6808510638297872,
+        "interval_width": 0.6077470779418945,
+        "crossings": 0,
+        "pinball": 0.12042277131393687
+      },
+      {
+        "seed": 44,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_101623_905371_No_Soil\\seed44\\best.ckpt",
+        "parameters": 40070,
+        "MAE": 0.39716180677961205,
+        "RMSE": 0.8411751562387969,
+        "R2": 0.39582118553072154,
+        "coverage": 0.5851063829787234,
+        "interval_width": 0.6590560674667358,
+        "crossings": 1,
+        "pinball": 0.14963022620997846
+      }
+    ]
+  },
+  {
+    "phase": "phase15c",
+    "run": "20261223_102706_031157_No_Cultivation",
+    "configurations": 1,
+    "registry_file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_102706_031157_No_Cultivation\\model_registry.json",
+    "registry_sha256": "a57eaf832469ab634693d20a1149378041c3e981b7298a57a8880761b5967786",
+    "registry": [
+      {
+        "seed": 42,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_102706_031157_No_Cultivation\\seed42\\best.ckpt",
+        "parameters": 42644,
+        "MAE": 0.31493975729306667,
+        "RMSE": 0.730653492990543,
+        "R2": 0.5441567299724714,
+        "coverage": 0.5957446808510638,
+        "interval_width": 0.4533647894859314,
+        "crossings": 2,
+        "pinball": 0.12461239032938386
+      },
+      {
+        "seed": 43,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_102706_031157_No_Cultivation\\seed43\\best.ckpt",
+        "parameters": 42644,
+        "MAE": 0.3521871763388758,
+        "RMSE": 0.7529085906246928,
+        "R2": 0.5159646027344211,
+        "coverage": 0.6063829787234043,
+        "interval_width": 0.6401887536048889,
+        "crossings": 0,
+        "pinball": 0.13213016684429751
+      },
+      {
+        "seed": 44,
+        "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_102706_031157_No_Cultivation\\seed44\\best.ckpt",
+        "parameters": 42644,
+        "MAE": 0.31432250279374035,
+        "RMSE": 0.702000423870586,
+        "R2": 0.5792081047621747,
+        "coverage": 0.648936170212766,
+        "interval_width": 0.54267418384552,
+        "crossings": 0,
+        "pinball": 0.11783434508465643
+      }
+    ]
+  }
+]

@@ -1,0 +1,441 @@
+
+FILE: phase03b2_build_season_windows.py
+27: OUT_DIR.mkdir(parents=True, exist_ok=True)
+28: REPORT_DIR.mkdir(parents=True, exist_ok=True)
+29: 
+30: FORECAST_HORIZON = 30
+31: 
+32: KEYS = [
+33:     "province",
+36: ]
+37: 
+38: PARAMETERS = [
+39:     "T2M",
+40:     "T2M_MAX",
+41:     "T2M_MIN",
+42:     "RH2M",
+43:     "PRECTOTCORR",
+44:     "ALLSKY_SFC_SW_DWN",
+45:     "WS2M",
+46:     "GWETROOT",
+47: ]
+48: 
+49: PROVINCE_MAPPING = {
+72: 
+73: DATE_FIELDS = [
+74:     ("PLANT_ST", "plant_start_doy"),
+75:     ("PLANT_PK", "plant_peak_doy"),
+76:     ("PLANT_END", "plant_end_doy"),
+77:     ("HARV_ST", "harvest_start_doy"),
+78:     ("HARV_PK", "harvest_peak_doy"),
+79:     ("HARV_END", "harvest_end_doy")
+80: ]
+81: 
+500:         )
+501:     ]
+502: 
+503: windows["forecast_cutoff_date"] = (
+504:     windows["harvest_peak_reference_date"]
+505:     - pd.Timedelta(days=FORECAST_HORIZON)
+506: )
+507: 
+508: windows["forecast_horizon_days"] = (
+509:     FORECAST_HORIZON
+510: )
+511: 
+512: windows["expected_weather_days"] = (
+513: 
+514:     (
+515:         windows["forecast_cutoff_date"]
+516: 
+517:         - windows["plant_start_reference_date"]
+518:     ).dt.days + 1
+519: )
+520: 
+521: if (
+522:     windows["forecast_cutoff_date"]
+523:     < windows["plant_peak_reference_date"]
+524: ).any():
+525: 
+526:     raise RuntimeError(
+527:         "Forecast cutoff before peak planting."
+528:     )
+529: 
+530: if (
+531:     windows["forecast_cutoff_date"]
+532:     >= windows["harvest_start_reference_date"]
+533: ).any():
+534: 
+535:     raise RuntimeError(
+536:         "Forecast cutoff must precede "
+537:         "reference harvest start."
+538:     )
+539: 
+540: if (
+541:     windows["expected_weather_days"] <= 0
+542: ).any():
+543: 
+544:     raise RuntimeError(
+554: 
+555: 
+556: # ============================================================
+557: # 5. EXTRACT WEATHER BEFORE FORECAST CUTOFF
+558: # ============================================================
+559: 
+560: print("\n[4/7] Extracting weather sequences...")
+581:         "plant_start_reference_date"
+582:     ]
+583: 
+584:     cutoff = row[
+585:         "forecast_cutoff_date"
+586:     ]
+587: 
+588:     expected_dates = pd.date_range(
+589:         start,
+590:         cutoff,
+591:         freq="D"
+592:     )
+593: 
+632:         len(selected) + 1
+633:     )
+634: 
+635:     selected["forecast_cutoff_date"] = cutoff
+636: 
+637:     selected["days_to_forecast"] = (
+638:         cutoff - selected["date"]
+639:     ).dt.days
+640: 
+641:     if (selected["date"] > cutoff).any():
+642: 
+643:         raise RuntimeError(
+644:             "Future weather leakage detected."
+659:         "missing_dates": len(missing_dates),
+660:         "missing_weather_cells": missing_cells,
+661:         "future_weather_rows": int(
+662:             (selected["date"] > cutoff).sum()
+663:         )
+664:     })
+665: 
+695: future_rows = int(
+696:     (
+697:         sequences["date"]
+698:         > sequences["forecast_cutoff_date"]
+699:     ).sum()
+700: )
+701: 
+712: ].drop_duplicates().shape[0]
+713: 
+714: expected_daily_rows = int(
+715:     windows["expected_weather_days"].sum()
+716: )
+717: 
+718: key_comparison = yield_df[
+800:         "Winter-spring": "spring",
+801:         "Summer": "mua"
+802:     },
+803:     "forecast_horizon_days": FORECAST_HORIZON,
+804:     "forecast_origin": (
+805:         "End of day, 30 days before reference "
+806:         "peak harvest date."
+809:         "Reference planting start date."
+810:     ),
+811:     "weather_end": (
+812:         "Forecast cutoff date, inclusive."
+813:     ),
+814:     "actual_future_weather_used": False,
+815:     "riceatlas_is_annual_observed_calendar": False,
+838:     "weather_sequences": sequence_count,
+839:     "expected_daily_rows": expected_daily_rows,
+840:     "actual_daily_rows": len(sequences),
+841:     "forecast_horizon_days": FORECAST_HORIZON,
+842:     "minimum_sequence_days": int(
+843:         coverage["expected_days"].min()
+844:     ),
+897:     windows[
+898:         KEYS + [
+899:             "plant_start_reference_date",
+900:             "forecast_cutoff_date",
+901:             "harvest_peak_reference_date",
+902:             "expected_weather_days"
+903:         ]
+904:     ].head(10).to_string(index=False)
+905: )
+
+FILE: phase04a_integrate_datasets.py
+23: TARGET = "yield_ton_ha"
+24: 
+25: WEATHER_COLUMNS = [
+26:     "T2M",
+27:     "T2M_MAX",
+28:     "T2M_MIN",
+29:     "RH2M",
+30:     "PRECTOTCORR",
+31:     "ALLSKY_SFC_SW_DWN",
+32:     "WS2M",
+33:     "GWETROOT",
+34: ]
+35: 
+36: SOIL_COLUMNS = [
+43: ]
+44: 
+45: CULTIVATION_COLUMNS = [
+46:     "area_lag2_ha",
+47:     "area_source_year",
+48: ]
+49: 
+473: )
+474: 
+475: require(
+476:     (cultivation["area_lag2_ha"] > 0).all(),
+477:     "Non-positive historical cultivation area"
+478: )
+479: 
+514: 
+515: WINDOW_COLUMNS = [
+516:     "plant_start_reference_date",
+517:     "forecast_cutoff_date",
+518:     "harvest_peak_reference_date",
+519:     "forecast_horizon_days",
+520:     "expected_weather_days",
+521: ]
+522: 
+523: check_columns(
+528: 
+529: check_columns(
+530:     weather,
+531:     KEYS + ["date", "forecast_cutoff_date"],
+532:     "weather"
+533: )
+534: 
+535: windows = numeric_columns(
+536:     windows,
+537:     [
+538:         "forecast_horizon_days",
+539:         "expected_weather_days"
+540:     ],
+541:     "windows"
+542: )
+543: 
+544: for column in [
+545:     "plant_start_reference_date",
+546:     "forecast_cutoff_date",
+547:     "harvest_peak_reference_date",
+548: ]:
+549:     dates = pd.to_datetime(
+560: 
+561: for column in [
+562:     "date",
+563:     "forecast_cutoff_date",
+564: ]:
+565:     dates = pd.to_datetime(
+566:         weather[column],
+587: 
+588: calculated_horizon = (
+589:     windows["harvest_peak_reference_date"]
+590:     - windows["forecast_cutoff_date"]
+591: ).dt.days
+592: 
+593: require(
+599: 
+600: require(
+601:     (
+602:         windows["forecast_horizon_days"] == 30
+603:     ).all(),
+604:     "Stored forecast horizon mismatch"
+605: )
+607: require(
+608:     (
+609:         weather["date"]
+610:         <= weather["forecast_cutoff_date"]
+611:     ).all(),
+612:     "Future weather data detected"
+613: )
+642: 
+643:     expected_dates = pd.date_range(
+644:         start=row["plant_start_reference_date"],
+645:         end=row["forecast_cutoff_date"],
+646:         freq="D"
+647:     )
+648: 
+656:     )
+657: 
+658:     require(
+659:         len(group) == row["expected_weather_days"],
+660:         f"Sequence length mismatch: {key}"
+661:     )
+662: 
+663:     require(
+664:         (
+665:             group["forecast_cutoff_date"]
+666:             == row["forecast_cutoff_date"]
+667:         ).all(),
+668:         f"Forecast cutoff mismatch: {key}"
+669:     )
+670: 
+671:     sequence_audit.append({
+672:         "province": key[0],
+673:         "year": key[1],
+674:         "season": key[2],
+675:         "weather_days": len(group),
+676:         "first_date": str(
+677:             actual_dates.min().date()
+678:         ),
+679:         "last_date": str(
+680:             actual_dates.max().date()
+681:         ),
+682:         "forecast_cutoff_date": str(
+683:             row["forecast_cutoff_date"].date()
+684:         ),
+685:         "valid": True
+686:     })
+690: print("Missing weather dates: 0")
+691: print("Duplicate weather dates: 0")
+692: print("Future weather rows: 0")
+693: print("Forecast cutoff validation: PASS")
+694: 
+695: 
+696: # ============================================================
+707: # descriptive feature, not an agronomic threshold.
+708: 
+709: weather["is_rain_day"] = (
+710:     weather["PRECTOTCORR"] >= 1.0
+711: ).astype(int)
+712: 
+713: aggregates = (
+714:     weather.groupby(KEYS, sort=False)
+715:     .agg(
+716:         weather_days=("date", "size"),
+717: 
+718:         temp_mean=("T2M", "mean"),
+719:         temp_std=("T2M", "std"),
+720:         temp_max=("T2M_MAX", "max"),
+721:         temp_min=("T2M_MIN", "min"),
+722: 
+723:         humidity_mean=("RH2M", "mean"),
+724:         humidity_std=("RH2M", "std"),
+725: 
+726:         rainfall_total=(
+727:             "PRECTOTCORR", "sum"
+728:         ),
+729:         rainfall_mean=(
+730:             "PRECTOTCORR", "mean"
+731:         ),
+732:         rain_days=("is_rain_day", "sum"),
+733: 
+734:         solar_mean=(
+735:             "ALLSKY_SFC_SW_DWN", "mean"
+736:         ),
+737:         solar_total=(
+738:             "ALLSKY_SFC_SW_DWN", "sum"
+739:         ),
+740: 
+741:         wind_mean=("WS2M", "mean"),
+742:         wind_max=("WS2M", "max"),
+743: 
+744:         root_wetness_mean=(
+745:             "GWETROOT", "mean"
+746:         ),
+747:         root_wetness_min=(
+748:             "GWETROOT", "min"
+749:         ),
+750:     )
+751:     .reset_index()
+823: 
+824: require(
+825:     (
+826:         samples["weather_days"]
+827:         == samples["expected_weather_days"]
+828:     ).all(),
+829:     "Aggregated weather length mismatch"
+830: )
+849: NUMERIC_FEATURES = (
+850:     ["year"]
+851:     + WEATHER_FEATURES
+852:     + ["area_lag2_ha"]
+853:     + SOIL_COLUMNS
+854: )
+855: 
+899:         KEYS + [
+900:             "sample_id",
+901:             "split",
+902:             "forecast_cutoff_date",
+903:         ]
+904:     ],
+905:     on=KEYS,
+916:     .cumcount() + 1
+917: )
+918: 
+919: sequence["days_to_cutoff"] = (
+920:     sequence["forecast_cutoff_date"]
+921:     - sequence["date"]
+922: ).dt.days
+923: 
+929:         "year",
+930:         "season",
+931:         "date",
+932:         "forecast_cutoff_date",
+933:         "sequence_step",
+934:         "days_to_cutoff",
+935:     ]
+936:     + WEATHER_COLUMNS
+937: ]
+952: )
+953: 
+954: require(
+955:     (sequence["days_to_cutoff"] >= 0).all(),
+956:     "Future sequence observations detected"
+957: )
+958: 
+985:         "province",
+986:         "year",
+987:         "season",
+988:         "area_lag2_ha",
+989:     ]
+990:     + SOIL_COLUMNS
+991: ].copy()
+1178:     "categorical_features": CATEGORICAL_FEATURES,
+1179:     "daily_dynamic_features": WEATHER_COLUMNS,
+1180:     "soil_static_features": SOIL_COLUMNS,
+1181:     "cultivation_features": ["area_lag2_ha"],
+1182:     "weather_aggregate_features": WEATHER_FEATURES,
+1183: 
+1184:     "features_without_soil": [
+1192:         "split",
+1193:         "area_source_year",
+1194:         "plant_start_reference_date",
+1195:         "forecast_cutoff_date",
+1196:         "harvest_peak_reference_date",
+1197:     ],
+1198: 
+1199:     "forecast_horizon_days": 30,
+1200: 
+1201:     "rain_day_definition":
+1202:         "PRECTOTCORR >= 1 mm/day",
+1203: 
+1204:     "normalization_applied": False,
+1205: 
+1282:         len(NUMERIC_FEATURES)
+1283:         + len(CATEGORICAL_FEATURES),
+1284: 
+1285:     "forecast_horizon_days": 30,
+1286: 
+1287:     "train_samples": len(train),
+1288:     "validation_samples": len(validation),
+1289:     "test_samples": len(test),
+1290: 
+1291:     "minimum_sequence_days": int(
+1292:         samples["weather_days"].min()
+1293:     ),
+1294: 
+1295:     "maximum_sequence_days": int(
+1296:         samples["weather_days"].max()
+1297:     ),
+1298: 
+1299:     "missing_cells": int(
+1306:     ),
+1307: 
+1308:     "future_weather_rows": int(
+1309:         (sequence["days_to_cutoff"] < 0).sum()
+1310:     ),
+1311: 
+1312:     "lost_samples": 330 - len(samples),

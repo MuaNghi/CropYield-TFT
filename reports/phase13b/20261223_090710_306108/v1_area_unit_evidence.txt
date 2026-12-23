@@ -1,0 +1,41 @@
+34: 
+35: TABLES = [
+36:     ("V06.16", "spring", "area_thousand_ha"),
+37:     ("V06.22", "mua", "area_thousand_ha"),
+38:     ("V06.18", "spring", "production_thousand_ton"),
+39:     ("V06.24", "mua", "production_thousand_ton"),
+40: ]
+41: 
+403:     start_year = (
+404:         2008
+405:         if variable == "area_thousand_ha"
+406:         else 2010
+407:     )
+462:     ]
+463: 
+464:     if variable == "area_thousand_ha":
+465: 
+466:         valid["area_ha"] = (
+467:             valid[variable] * 1000
+468:         )
+469: 
+470:         area_frames.append(valid)
+471: 
+472:         unit = "thousand ha"
+473: 
+474:     else:
+475: 
+476:         valid["production_ton"] = (
+477:             valid[variable] * 1000
+478:         )
+479: 
+480:         production_frames.append(valid)
+481: 
+482:         unit = "thousand ton"
+483: 
+484:     manifest.append({
+705:     "forbidden_model_features": [
+706:         "production_ton",
+707:         "production_thousand_ton",
+708:         "area_ha_current_season_final",
+709:         "calculated_yield_ton_ha",

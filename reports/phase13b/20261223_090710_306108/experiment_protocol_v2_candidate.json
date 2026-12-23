@@ -1,0 +1,77 @@
+{
+  "version": "V2_candidate",
+  "numeric_features": [
+    "year",
+    "weather_days",
+    "temp_mean",
+    "temp_std",
+    "temp_max",
+    "temp_min",
+    "humidity_mean",
+    "humidity_std",
+    "rainfall_total",
+    "rainfall_mean",
+    "rain_days",
+    "solar_mean",
+    "solar_total",
+    "wind_mean",
+    "wind_max",
+    "root_wetness_mean",
+    "root_wetness_min",
+    "area_lag2_ha",
+    "soil_ph",
+    "soil_soc_g_kg",
+    "soil_nitrogen_g_kg",
+    "soil_clay_pct",
+    "soil_sand_pct",
+    "soil_silt_pct"
+  ],
+  "categorical_features": [
+    "province",
+    "season",
+    "region"
+  ],
+  "target": "target_yield",
+  "encoder_length": 3,
+  "decoder_length": 1,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "primary_selection_metric": "MAE",
+  "secondary_metrics": [
+    "RMSE",
+    "R2",
+    "MAPE"
+  ],
+  "train_end": 2019,
+  "validation_years": [
+    2020,
+    2021
+  ],
+  "test_years": [
+    2022,
+    2023,
+    2024
+  ],
+  "preprocessing_fit_on_train_only": true,
+  "target_history_allowed": false,
+  "test_based_model_selection": false,
+  "test_metrics_computed": false,
+  "matched_sample_comparison_required": true,
+  "region_specific_evaluation_required": true,
+  "extreme_targets_retained": true,
+  "rainfall_clipping": false,
+  "area_unit_metadata_verified": false,
+  "combined_season_protocol_approved": false,
+  "soil_exception_approved": false,
+  "historical_publication_vintage_verified": false,
+  "retrospective_evaluation": true,
+  "training_approved": false
+}

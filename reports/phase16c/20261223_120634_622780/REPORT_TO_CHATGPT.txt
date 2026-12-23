@@ -1,0 +1,30 @@
+{
+  "phase": "16C_V2_SUMMARY",
+  "complete": true,
+  "models": 20,
+  "matched_samples": 142,
+  "paired_north_samples": 66,
+  "figures": 7,
+  "training_performed": false,
+  "source_hashes": {
+    "D:\\CropYield-TFT\\reports\\phase10b\\20261218_085835_066\\final_test_predictions.csv": "31b537de33833ab200db55446f866dcd1891bde4e01d70af493b4eb4000d71b8",
+    "D:\\CropYield-TFT\\reports\\phase16b\\20261223_120249_668832\\test_predictions.csv": "9983c98ea26c930c4c054d20dc383885a47663ed83fc0eb5ca1a80139e438bee",
+    "D:\\CropYield-TFT\\reports\\phase16b\\20261223_120249_668832\\test_metrics.csv": "5db43bc68e14186404925a5ac3206f249d63f881d92daa2ee9af25448b613f15"
+  },
+  "report_path": "D:\\CropYield-TFT\\reports\\phase16c\\20261223_120634_622780"
+}
+
+PAIRED NORTH
+version  samples      MAE     RMSE       R2      bias     WAPE
+     V1       66 0.242242 0.478546 0.672585  0.013651 4.057659
+     V2       66 0.292273 0.520353 0.612880 -0.021823 4.895698
+
+TOP TFT ERRORS
+ province          season  year   actual  prediction  absolute_error
+Hải Phòng             mua  2024 2.980000    5.694285        2.714285
+ Hưng Yên             mua  2024 3.860000    5.804505        1.944505
+Thái Bình             mua  2024 4.580000    5.746618        1.166618
+Vĩnh Phúc          spring  2022 5.130000    6.133562        1.003562
+ Trà Vinh he_thu-thu_dong  2022 4.757058    5.549392        0.792334
+
+STATUS: PHASE 16C COMPLETE

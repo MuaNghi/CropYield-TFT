@@ -1,0 +1,19 @@
+{
+  "phase": "12D5B_SEASON_UNIT_COMPARISON",
+  "reference_tables": 9,
+  "metadata_rows_found": 0,
+  "candidate_mappings_tested": 3,
+  "comparison_rows": 1170,
+  "original_kaggle_rows": 780,
+  "kaggle_targets_modified": false,
+  "extreme_targets_removed": false,
+  "target_units_verified": false,
+  "season_mapping_approved": false,
+  "forecast_cutoff_verified": false,
+  "soil_exception_approved": false,
+  "integration_approved": false,
+  "training_approved": false,
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12d5b\\20261223_090006_892771",
+  "data_path": "D:\\CropYield-TFT\\data\\external\\mekong_nso_seasons\\20261223_090006_892771"
+}

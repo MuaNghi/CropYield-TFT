@@ -1,0 +1,14 @@
+﻿province,reference_latitude,reference_longitude,latitude,longitude,weather_point_id,region,sampling_method,province_average
+An Giang,10.572849699953991,105.14469251252902,10.5,105.0,P_10.500_105.000,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Bạc Liêu,9.328213699802632,105.5321664067997,9.5,105.625,P_9.500_105.625,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Bến Tre,10.071517200208802,106.48577233861327,10.0,106.25,P_10.000_106.250,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Cà Mau,9.127478699582582,105.02939695061144,9.0,105.0,P_9.000_105.000,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Cần Thơ,10.124051699626506,105.516484425225,10.0,105.625,P_10.000_105.625,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Hậu Giang,9.788040699718778,105.63857389262594,10.0,105.625,P_10.000_105.625,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Kiên Giang,9.960293199921438,105.29486953877174,10.0,105.0,P_10.000_105.000,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Long An,10.713873699861551,106.12452152145556,10.5,106.25,P_10.500_106.250,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Sóc Trăng,9.590832699819517,105.9102527398344,9.5,105.625,P_9.500_105.625,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Tiền Giang,10.392938199988208,106.31877176030396,10.5,106.25,P_10.500_106.250,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Trà Vinh,9.805434699651954,106.28253599514888,10.0,106.25,P_10.000_106.250,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Vĩnh Long,10.106679699808438,105.98631030538787,10.0,106.25,P_10.000_106.250,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False
+Đồng Tháp,10.55447769988615,105.6530042985641,10.5,105.625,P_10.500_105.625,mekong_delta,riceatlas_reference_rounded_to_v1_grid,False

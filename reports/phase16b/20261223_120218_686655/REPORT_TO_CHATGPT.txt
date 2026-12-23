@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\CropYield-TFT\scripts\phase16b_evaluate_v2_fix.py", line 141, in <module>
+    try: main()
+         ^^^^^^
+  File "D:\CropYield-TFT\scripts\phase16b_evaluate_v2_fix.py", line 49, in main
+    gate=Path(sys.argv[2]); g=read(gate); assert g['complete'] and g['mode']=='replay' and g['models']==20 and g['max_replay_difference']<=1e-5
+              ~~~~~~~~^^^
+IndexError: list index out of range

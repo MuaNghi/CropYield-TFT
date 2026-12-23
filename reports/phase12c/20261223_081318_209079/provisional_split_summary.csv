@@ -1,0 +1,4 @@
+﻿proposed_split,rows,available_targets,review_flags,area_lag2_available
+test,78,78,0,78
+train,650,619,1,568
+validation,52,52,1,51

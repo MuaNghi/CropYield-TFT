@@ -1,0 +1,146 @@
+[
+  {
+    "property": "phh2o",
+    "coverage_id": "phh2o_5-15cm_mean",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fphh2o.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=phh2o_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811408750%2C11755750%29&SUBSET=Y%28952750%2C1228750%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_soil_cache\\phh2o_5-15cm_mean_7acfe1eb98895f8b.tif",
+    "sha256": "5a3b7ae6feeaa037837a3d3f6f05c76d8352fb197949d26875a07c81218fb055",
+    "cached": false,
+    "metadata": {
+      "width": 1388,
+      "height": 1104,
+      "resolution": [
+        250.0,
+        250.0
+      ],
+      "nodata": "None",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "tags": {
+        "TIFFTAG_XRESOLUTION": "72",
+        "TIFFTAG_YRESOLUTION": "72",
+        "TIFFTAG_RESOLUTIONUNIT": "2 (pixels/inch)",
+        "AREA_OR_POINT": "Area"
+      }
+    }
+  },
+  {
+    "property": "soc",
+    "coverage_id": "soc_5-15cm_mean",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsoc.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=soc_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811408750%2C11755750%29&SUBSET=Y%28952750%2C1228750%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_soil_cache\\soc_5-15cm_mean_bbe3daa721412a29.tif",
+    "sha256": "e42ab859765efafb0b5df0867a2b593d9e93d81afd1e088dab6ef43cf65ee03c",
+    "cached": false,
+    "metadata": {
+      "width": 1388,
+      "height": 1104,
+      "resolution": [
+        250.0,
+        250.0
+      ],
+      "nodata": "None",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "tags": {
+        "TIFFTAG_XRESOLUTION": "72",
+        "TIFFTAG_YRESOLUTION": "72",
+        "TIFFTAG_RESOLUTIONUNIT": "2 (pixels/inch)",
+        "AREA_OR_POINT": "Area"
+      }
+    }
+  },
+  {
+    "property": "nitrogen",
+    "coverage_id": "nitrogen_5-15cm_mean",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fnitrogen.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=nitrogen_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811408750%2C11755750%29&SUBSET=Y%28952750%2C1228750%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_soil_cache\\nitrogen_5-15cm_mean_f0bec87ae822ee63.tif",
+    "sha256": "2153bbd37b041b25014da829fad8c66ff9acda532cc5f8fcf66424a7517b60ae",
+    "cached": false,
+    "metadata": {
+      "width": 1388,
+      "height": 1104,
+      "resolution": [
+        250.0,
+        250.0
+      ],
+      "nodata": "None",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "tags": {
+        "TIFFTAG_XRESOLUTION": "72",
+        "TIFFTAG_YRESOLUTION": "72",
+        "TIFFTAG_RESOLUTIONUNIT": "2 (pixels/inch)",
+        "AREA_OR_POINT": "Area"
+      }
+    }
+  },
+  {
+    "property": "clay",
+    "coverage_id": "clay_5-15cm_mean",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fclay.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=clay_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811408750%2C11755750%29&SUBSET=Y%28952750%2C1228750%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_soil_cache\\clay_5-15cm_mean_fe5bccdb04eedeab.tif",
+    "sha256": "318a2d43cd2509ed2afb2b129d9deaf3323bda14c7f1b285b2f03ae5a035a193",
+    "cached": false,
+    "metadata": {
+      "width": 1388,
+      "height": 1104,
+      "resolution": [
+        250.0,
+        250.0
+      ],
+      "nodata": "None",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "tags": {
+        "TIFFTAG_XRESOLUTION": "72",
+        "TIFFTAG_YRESOLUTION": "72",
+        "TIFFTAG_RESOLUTIONUNIT": "2 (pixels/inch)",
+        "AREA_OR_POINT": "Area"
+      }
+    }
+  },
+  {
+    "property": "sand",
+    "coverage_id": "sand_5-15cm_mean",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsand.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=sand_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811408750%2C11755750%29&SUBSET=Y%28952750%2C1228750%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_soil_cache\\sand_5-15cm_mean_9b61207b4fd5eedb.tif",
+    "sha256": "6806649a1f1afed87bb01a5342cb7ceccf90eff5bbded56818a274235db42a65",
+    "cached": false,
+    "metadata": {
+      "width": 1388,
+      "height": 1104,
+      "resolution": [
+        250.0,
+        250.0
+      ],
+      "nodata": "None",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "tags": {
+        "TIFFTAG_XRESOLUTION": "72",
+        "TIFFTAG_YRESOLUTION": "72",
+        "TIFFTAG_RESOLUTIONUNIT": "2 (pixels/inch)",
+        "AREA_OR_POINT": "Area"
+      }
+    }
+  },
+  {
+    "property": "silt",
+    "coverage_id": "silt_5-15cm_mean",
+    "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsilt.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=silt_5-15cm_mean&FORMAT=GEOTIFF_INT16&SUBSET=X%2811408750%2C11755750%29&SUBSET=Y%28952750%2C1228750%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F152160",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_soil_cache\\silt_5-15cm_mean_bc24ed8e6df2302a.tif",
+    "sha256": "ca19fe09ce14d9cdba1ed7e2610d44f6afbc247ec556f96cf74f83d77895a0f0",
+    "cached": false,
+    "metadata": {
+      "width": 1388,
+      "height": 1104,
+      "resolution": [
+        250.0,
+        250.0
+      ],
+      "nodata": "None",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "tags": {
+        "TIFFTAG_XRESOLUTION": "72",
+        "TIFFTAG_YRESOLUTION": "72",
+        "TIFFTAG_RESOLUTIONUNIT": "2 (pixels/inch)",
+        "AREA_OR_POINT": "Area"
+      }
+    }
+  }
+]

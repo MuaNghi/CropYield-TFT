@@ -1,0 +1,18 @@
+{
+  "phase": "14B_V2_RECURRENT",
+  "train_samples": 641,
+  "validation_samples": 94,
+  "runs": 6,
+  "encoder_length": 3,
+  "dynamic_features": 18,
+  "static_numeric_features": 6,
+  "categorical_features": 3,
+  "target_history_used": false,
+  "preprocessing_train_only": true,
+  "early_stopping_on_validation": true,
+  "test_metrics_computed": false,
+  "protected_files_verified": 42,
+  "complete": true,
+  "model_path": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase14b\\20261223_091624_225158"
+}

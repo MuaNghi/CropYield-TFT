@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 42,
+    "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase14c\\20261223_091917_308139\\seed42\\best.ckpt",
+    "parameters": 44018,
+    "MAE": 0.2799901774873743,
+    "RMSE": 0.6776736783689624,
+    "R2": 0.6078665840539572,
+    "coverage": 0.6808510638297872,
+    "interval_width": 0.47994038462638855,
+    "crossings": 0,
+    "pinball": 0.10909793975124463
+  },
+  {
+    "seed": 43,
+    "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase14c\\20261223_091917_308139\\seed43\\best.ckpt",
+    "parameters": 44018,
+    "MAE": 0.3426911633189093,
+    "RMSE": 0.7695086118521944,
+    "R2": 0.49438542243505834,
+    "coverage": 0.5851063829787234,
+    "interval_width": 0.5537765026092529,
+    "crossings": 0,
+    "pinball": 0.13141164477756487
+  },
+  {
+    "seed": 44,
+    "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase14c\\20261223_091917_308139\\seed44\\best.ckpt",
+    "parameters": 44018,
+    "MAE": 0.3456416400257632,
+    "RMSE": 0.7724181433327505,
+    "R2": 0.49055471113759497,
+    "coverage": 0.7553191489361702,
+    "interval_width": 0.7461192607879639,
+    "crossings": 2,
+    "pinball": 0.12822890542227053
+  }
+]

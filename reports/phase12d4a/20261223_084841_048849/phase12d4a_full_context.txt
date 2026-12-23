@@ -1,0 +1,1059 @@
+﻿
+============================================================
+summary.json
+============================================================
+{
+  "phase": "12D4A_SOILGRIDS_RESOURCE_AUDIT",
+  "weather_collection_verified": true,
+  "weather_rows": 147199,
+  "weather_raw_responses_verified": 48,
+  "soil_coordinate_candidates": 13,
+  "requested_soil_depth": "5-15cm",
+  "requested_soil_statistic": "mean",
+  "v1_soil_scripts_inspected": 3,
+  "v1_soil_configuration_entries": 39,
+  "existing_soil_resources": 9,
+  "v1_soil_reports_found": 3,
+  "protected_files_verified": 67,
+  "soil_coordinates_approved": false,
+  "soil_sampling_method_approved": false,
+  "soil_version_verified": false,
+  "soil_unit_conversion_verified": false,
+  "new_soil_downloaded": false,
+  "soil_imputation": false,
+  "v1_model_modified": false,
+  "v1_test_data_loaded": false,
+  "model_retraining": false,
+  "integration_approved": false,
+  "training_approved": false,
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12d4a\\20261223_084841_048849"
+}
+
+============================================================
+python_library_audit.csv
+============================================================
+library,available
+pandas,True
+numpy,True
+requests,True
+geopandas,True
+shapely,True
+rasterio,False
+pyproj,True
+fiona,False
+pyogrio,True
+xarray,False
+rioxarray,False
+owslib,False
+
+============================================================
+v1_soil_configuration.csv
+============================================================
+script,line,name,value
+phase03c_collect_soilgrids.py,55,DEPTH,'5-15cm'
+phase03c_collect_soilgrids.py,57,RESOLUTION,250
+phase03c_collect_soilgrids.py,59,MIN_COVERAGE,0.5
+phase03c_collect_soilgrids.py,61,LAYERS,"{'phh2o': {'feature': 'soil_ph', 'factor': 10, 'unit': 'pH', 'minimum': 0, 'maximum': 14}, 'soc': {'feature': 'soil_soc_g_kg', 'factor': 10, 'unit': 'g/kg', 'minimum': 0, 'maximum': 1000}, 'nitrogen': {'feature': 'soil_nitrogen_g_kg', 'factor': 100, 'unit': 'g/kg', 'minimum': 0, 'maximum': 1000}, 'clay': {'feature': 'soil_clay_pct', 'factor': 10, 'unit': '%', 'minimum': 0, 'maximum': 100}, 'sand': {'feature': 'soil_sand_pct', 'factor': 10, 'unit': '%', 'minimum': 0, 'maximum': 100}, 'silt': {'feature': 'soil_silt_pct', 'factor': 10, 'unit': '%', 'minimum': 0, 'maximum': 100}}"
+phase03c_collect_soilgrids.py,106,WCS_CRS,'http://www.opengis.net/def/crs/EPSG/0/152160'
+phase03c_collect_soilgrids.py,275,geometries,{}
+phase03c_collect_soilgrids.py,277,required_extensions,"['.shp', '.shx', '.dbf', '.prj']"
+phase03c_collect_soilgrids.py,690,rasters,{}
+phase03c_collect_soilgrids.py,691,source_manifest,[]
+phase03c_collect_soilgrids.py,802,results,[]
+phase03c_collect_soilgrids.py,803,quality_rows,[]
+phase03c2_audit_soil_pixels.py,35,MIN_COVERAGE,0.5
+phase03c2_audit_soil_pixels.py,40,TEXTURE_TOLERANCE,1.0
+phase03c2_audit_soil_pixels.py,42,LAYERS,"{'phh2o': {'feature': 'soil_ph', 'factor': 10, 'min': 0.01, 'max': 14}, 'soc': {'feature': 'soil_soc_g_kg', 'factor': 10, 'min': 0, 'max': 1000}, 'nitrogen': {'feature': 'soil_nitrogen_g_kg', 'factor': 100, 'min': 0, 'max': 1000}, 'clay': {'feature': 'soil_clay_pct', 'factor': 10, 'min': 0, 'max': 100}, 'sand': {'feature': 'soil_sand_pct', 'factor': 10, 'min': 0, 'max': 100}, 'silt': {'feature': 'soil_silt_pct', 'factor': 10, 'min': 0, 'max': 100}}"
+phase03c2_audit_soil_pixels.py,213,arrays,{}
+phase03c2_audit_soil_pixels.py,214,masks,{}
+phase03c2_audit_soil_pixels.py,215,metadata_rows,[]
+phase03c2_audit_soil_pixels.py,217,reference_shape,None
+phase03c2_audit_soil_pixels.py,218,reference_transform,None
+phase03c2_audit_soil_pixels.py,219,reference_crs,None
+phase03c2_audit_soil_pixels.py,372,converted,{}
+phase03c2_audit_soil_pixels.py,453,soil_results,[]
+phase03c2_audit_soil_pixels.py,454,quality_results,[]
+phase03c2_audit_soil_pixels.py,455,distribution_results,[]
+phase03c2_audit_soil_pixels.py,776,approved_path,None
+phase03c3_finalize_soil.py,37,MAX_PARTIAL_INVALID_FRACTION,0.01
+phase03c3_finalize_soil.py,38,MIN_VALID_COVERAGE,0.5
+phase03c3_finalize_soil.py,39,TEXTURE_TOLERANCE,1.0
+phase03c3_finalize_soil.py,41,LAYERS,"{'phh2o': ('soil_ph', 10, 0.01, 14), 'soc': ('soil_soc_g_kg', 10, 0, 1000), 'nitrogen': ('soil_nitrogen_g_kg', 100, 0, 1000), 'clay': ('soil_clay_pct', 10, 0, 100), 'sand': ('soil_sand_pct', 10, 0, 100), 'silt': ('soil_silt_pct', 10, 0, 100)}"
+phase03c3_finalize_soil.py,188,raw_arrays,{}
+phase03c3_finalize_soil.py,189,available_masks,{}
+phase03c3_finalize_soil.py,191,reference_shape,None
+phase03c3_finalize_soil.py,192,reference_transform,None
+phase03c3_finalize_soil.py,193,reference_crs,None
+phase03c3_finalize_soil.py,375,review_records,[]
+phase03c3_finalize_soil.py,376,pixel_examples,[]
+phase03c3_finalize_soil.py,377,recomputed_rows,[]
+phase03c3_finalize_soil.py,618,feature_errors,[]
+phase03c3_finalize_soil.py,709,approved_path,None
+
+============================================================
+soil_resource_inventory.csv
+============================================================
+file,extension,bytes
+D:\CropYield-TFT\data\raw\soilgrids\clay_5-15cm_mean_d07101ccf227.tif,.tif,646831
+D:\CropYield-TFT\data\raw\soilgrids\nitrogen_5-15cm_mean_7b635acf37c3.tif,.tif,679054
+D:\CropYield-TFT\data\raw\soilgrids\phh2o_5-15cm_mean_4057a45c01f2.tif,.tif,295991
+D:\CropYield-TFT\data\raw\soilgrids\sand_5-15cm_mean_112635936185.tif,.tif,612006
+D:\CropYield-TFT\data\raw\soilgrids\silt_5-15cm_mean_667013742743.tif,.tif,658614
+D:\CropYield-TFT\data\raw\soilgrids\soc_5-15cm_mean_1393544238bb.tif,.tif,756663
+D:\CropYield-TFT\data\interim\20261218_005040_222598\soil_static_features.csv,.csv,1452
+D:\CropYield-TFT\data\interim\20261218_005256_065474\soil_static_features_candidate.csv,.csv,1446
+D:\CropYield-TFT\data\interim\20261218_005421_306866\soil_static_features.csv,.csv,1446
+
+============================================================
+v1_soil_source_context.txt
+============================================================
+
+======================================================================
+phase03c_collect_soilgrids.py
+======================================================================
+0016: import pandas as pd
+0017: import shapefile
+0018: import rasterio
+0019: 
+0020: from rasterio.mask import raster_geometry_mask
+0021: from pyproj import CRS, Transformer
+0022: from shapely.geometry import shape, mapping
+0023: from shapely.ops import transform, unary_union
+0024: from shapely.validation import make_valid
+0025: 
+0035: ).strftime("%Y%m%d_%H%M%S_%f")
+0036: 
+0037: RAW_DIR = ROOT / "data" / "raw" / "soilgrids"
+0038: OUT_DIR = ROOT / "data" / "interim" / RUN_ID
+0039: 
+0053:     )
+0054: 
+0055: DEPTH = "5-15cm"
+0056: 
+0057: RESOLUTION = 250
+0058: 
+0059: MIN_COVERAGE = 0.50
+0060: 
+0061: LAYERS = {
+0062:     "phh2o": {
+0063:         "feature": "soil_ph",
+0064:         "factor": 10,
+0065:         "unit": "pH",
+0066:         "minimum": 0,
+0067:         "maximum": 14
+0068:     },
+0069:     "soc": {
+0070:         "feature": "soil_soc_g_kg",
+0071:         "factor": 10,
+0072:         "unit": "g/kg",
+0073:         "minimum": 0,
+0074:         "maximum": 1000
+0075:     },
+0076:     "nitrogen": {
+0077:         "feature": "soil_nitrogen_g_kg",
+0078:         "factor": 100,
+0079:         "unit": "g/kg",
+0080:         "minimum": 0,
+0081:         "maximum": 1000
+0082:     },
+0083:     "clay": {
+0084:         "feature": "soil_clay_pct",
+0085:         "factor": 10,
+0086:         "unit": "%",
+0087:         "minimum": 0,
+0088:         "maximum": 100
+0089:     },
+0090:     "sand": {
+0091:         "feature": "soil_sand_pct",
+0092:         "factor": 10,
+0093:         "unit": "%",
+0094:         "minimum": 0,
+0095:         "maximum": 100
+0096:     },
+0097:     "silt": {
+0098:         "feature": "soil_silt_pct",
+0099:         "factor": 10,
+0100:         "unit": "%",
+0101:         "minimum": 0,
+0104: }
+0105: 
+0106: WCS_CRS = (
+0107:     "http://www.opengis.net/def/crs/EPSG/0/152160"
+0108: )
+0109: 
+0179: 
+0180: print("=" * 65)
+0181: print("PHASE 03C - SOILGRIDS REGIONAL SOIL COLLECTION")
+0182: print("=" * 65)
+0183: 
+0450: 
+0451: # ============================================================
+0452: # 4. CREATE SOILGRIDS DOWNLOAD BOUNDING BOX
+0453: # ============================================================
+0454: 
+0455: print("\n[3/6] Building regional bounding box...")
+0456: 
+0457: to_native = Transformer.from_crs(
+0458:     source_crs,
+0459:     NATIVE_CRS,
+0463: native_geometries = {
+0464: 
+0465:     province: transform(
+0466:         to_native.transform,
+0467:         geometry
+0468:     )
+0477: xmin, ymin, xmax, ymax = combined.bounds
+0478: 
+0479: # Add a small buffer and align to 250 m grid.
+0480: 
+0481: xmin = (
+0482:     math.floor(xmin / RESOLUTION)
+0483:     * RESOLUTION - 500
+0484: )
+0485: 
+0486: ymin = (
+0487:     math.floor(ymin / RESOLUTION)
+0488:     * RESOLUTION - 500
+0489: )
+0490: 
+0491: xmax = (
+0492:     math.ceil(xmax / RESOLUTION)
+0493:     * RESOLUTION + 500
+0494: )
+0495: 
+0496: ymax = (
+0497:     math.ceil(ymax / RESOLUTION)
+0498:     * RESOLUTION + 500
+0499: )
+0500: 
+0501: estimated_pixels = int(
+0502:     (xmax - xmin) / RESOLUTION
+0503:     * (ymax - ymin) / RESOLUTION
+0504: )
+0505: 
+0506: if not 0 < estimated_pixels < 15000000:
+0507: 
+0508:     raise RuntimeError(
+0509:         "Unexpected raster extent. "
+0510:         "Review boundary CRS."
+0511:     )
+0517: 
+0518: print(
+0519:     "Estimated pixels per layer:",
+0520:     estimated_pixels
+0521: )
+0522: 
+0525:     "native_crs": NATIVE_CRS.to_string(),
+0526:     "bbox": [xmin, ymin, xmax, ymax],
+0527:     "estimated_pixels": estimated_pixels,
+0528:     "resolution_m": RESOLUTION,
+0529:     "depth": DEPTH
+0530: }, REPORT_DIR / "spatial_configuration.json")
+0531: 
+0532: to_wgs84 = Transformer.from_crs(
+0533:     source_crs,
+0534:     "EPSG:4326",
+0545:             },
+0546:             "geometry": mapping(
+0547:                 transform(
+0548:                     to_wgs84.transform,
+0549:                     geometry
+0550:                 )
+0563: 
+0564: # ============================================================
+0565: # 5. DOWNLOAD SOILGRIDS RASTERS
+0566: # ============================================================
+0567: 
+0572:         try:
+0573: 
+0574:             with rasterio.open(output) as src:
+0575: 
+0576:                 if (
+0579:                 ):
+0580: 
+0581:                     print("  Using cached GeoTIFF")
+0582:                     return
+0583: 
+0622: 
+0623:                 raise RuntimeError(
+0624:                     f"WCS did not return GeoTIFF: "
+0625:                     f"{preview}"
+0626:                 )
+0628:             temporary.write_bytes(raw)
+0629: 
+0630:             with rasterio.open(temporary) as src:
+0631: 
+0632:                 if src.crs is None:
+0633: 
+0634:                     raise RuntimeError(
+0635:                         "Downloaded raster has no CRS."
+0636:                     )
+0637: 
+0686: 
+0687: 
+0688: print("\n[4/6] Downloading SoilGrids layers...")
+0689: 
+0690: rasters = {}
+0691: source_manifest = []
+0692: 
+0697: 
+0698:     coverage_id = (
+0699:         f"{property_name}_{DEPTH}_mean"
+0700:     )
+0701: 
+0703: 
+0704:         ("map", f"/map/{property_name}.map"),
+0705:         ("SERVICE", "WCS"),
+0706:         ("VERSION", "2.0.1"),
+0707:         ("REQUEST", "GetCoverage"),
+0708:         ("COVERAGEID", coverage_id),
+0709:         ("FORMAT", "GEOTIFF_INT16"),
+0710:         ("SUBSET", f"X({xmin},{xmax})"),
+0711:         ("SUBSET", f"Y({ymin},{ymax})"),
+0712:         ("SUBSETTINGCRS", WCS_CRS),
+0713:         ("OUTPUTCRS", WCS_CRS)
+0714:     ]
+0715: 
+0716:     url = (
+0717:         "https://maps.isric.org/mapserv?"
+0718:         + urlencode(query)
+0719:     )
+0737:         download_tiff(url, output)
+0738: 
+0739:         with rasterio.open(output) as src:
+0740: 
+0741:             resolution = tuple(
+0742:                 abs(value)
+0743:                 for value in src.res
+0747:                 np.isclose(
+0748:                     value,
+0749:                     RESOLUTION,
+0750:                     rtol=0.05
+0751:                 )
+0752:                 for value in resolution
+0753:             ):
+0754: 
+0755:                 raise RuntimeError(
+0756:                     f"Unexpected raster resolution: "
+0757:                     f"{resolution}"
+0758:                 )
+0759: 
+0761:                 "property": property_name,
+0762:                 "coverage_id": coverage_id,
+0763:                 "depth": DEPTH,
+0764:                 "file": str(output),
+0765:                 "sha256": sha256_file(output),
+0767:                 "width": src.width,
+0768:                 "height": src.height,
+0769:                 "resolution": list(resolution),
+0770:                 "crs": src.crs.to_wkt(),
+0771:                 "conversion_factor":
+0772:                     config["factor"],
+0773:                 "output_unit":
+0774:                     config["unit"]
+0775:             })
+0776: 
+0777:         rasters[property_name] = output
+0778: 
+0779:         save_json(
+0788:             "url": url,
+0789:             "error": str(error),
+0790:             "completed_layers": list(rasters)
+0791:         }, REPORT_DIR / "download_error.json")
+0792: 
+0813:     for property_name, config in LAYERS.items():
+0814: 
+0815:         with rasterio.open(
+0816:             rasters[property_name]
+0817:         ) as src:
+0818: 
+0819:             transformer = Transformer.from_crs(
+0820:                 source_crs,
+0821:                 CRS.from_wkt(
+0825:             )
+0826: 
+0827:             projected = transform(
+0828:                 transformer.transform,
+0829:                 geometry
+0830:             )
+0837: 
+0838:             if (
+0839:                 bxmin < bounds.left - RESOLUTION
+0840:                 or bymin < bounds.bottom - RESOLUTION
+0841:                 or bxmax > bounds.right + RESOLUTION
+0842:                 or bymax > bounds.top + RESOLUTION
+0843:             ):
+0844: 
+0845:                 raise RuntimeError(
+0846:                     f"Incomplete raster coverage: "
+0847:                     f"{province}"
+0848:                 )
+0849: 
+0850:             outside_mask, _, window = (
+0851:                 raster_geometry_mask(
+0852:                     src,
+0853:                     [mapping(projected)],
+0867:             values = (
+0868:                 raw_data.data.astype("float64")
+0869:                 / config["factor"]
+0870:             )
+0871: 
+0883:             valid = available & physical
+0884: 
+0885:             sample = values[valid]
+0886: 
+0887:             total_pixels = int(
+0888:                 inside.sum()
+0889:             )
+0890: 
+0891:             valid_pixels = int(
+0892:                 valid.sum()
+0893:             )
+0894: 
+0895:             invalid_pixels = int(
+0896:                 (available & ~physical).sum()
+0897:             )
+0898: 
+0899:             coverage = (
+0900:                 valid_pixels / total_pixels
+0901:                 if total_pixels > 0
+0902:                 else 0.0
+0903:             )
+0904: 
+0905:             mean_value = (
+0906:                 float(sample.mean())
+0907:                 if len(sample) > 0
+0908:                 else np.nan
+0909:             )
+0911:             record[
+0912:                 config["feature"]
+0913:             ] = mean_value
+0914: 
+0915:             quality_rows.append({
+0918:                 "feature": config["feature"],
+0919:                 "unit": config["unit"],
+0920:                 "depth": DEPTH,
+0921:                 "total_polygon_pixels":
+0922:                     total_pixels,
+0923:                 "valid_pixels":
+0924:                     valid_pixels,
+0925:                 "invalid_pixels":
+0926:                     invalid_pixels,
+0927:                 "coverage_fraction":
+0928:                     coverage,
+0929:                 "mean":
+0930:                     mean_value,
+0931:                 "std": (
+0932:                     float(sample.std())
+0933:                     if len(sample) > 0
+0934:                     else np.nan
+0935:                 ),
+0936:                 "minimum": (
+0937:                     float(sample.min())
+0938:                     if len(sample) > 0
+0939:                     else np.nan
+0940:                 ),
+0941:                 "maximum": (
+0942:                     float(sample.max())
+0943:                     if len(sample) > 0
+0944:                     else np.nan
+0945:                 ),
+0946:                 "review_required": bool(
+0947:                     coverage < MIN_COVERAGE
+0948:                     or invalid_pixels > 0
+0949:                     or len(sample) == 0
+0950:                 )
+0951:             })
+0953:             print(
+0954:                 f"  {property_name}: "
+0955:                 f"mean={mean_value:.3f}, "
+0956:                 f"coverage={coverage:.1%}"
+0957:             )
+0967: soil["texture_sum_pct"] = (
+0968: 
+0969:     soil["soil_clay_pct"]
+0970:     + soil["soil_sand_pct"]
+0971:     + soil["soil_silt_pct"]
+0972: )
+0973: 
+1046:     and set(soil["province"])
+1047:         == expected_provinces
+1048:     and len(rasters) == len(LAYERS)
+1049:     and duplicates == 0
+1050:     and missing_cells == 0
+1054: 
+1055: summary = {
+1056:     "source": "ISRIC SoilGrids",
+1057:     "access_method": "WCS",
+1058:     "depth": DEPTH,
+1059:     "resolution_m": RESOLUTION,
+1060:     "provinces": len(soil),
+1061:     "soil_variables": len(feature_names),
+1062:     "downloaded_rasters": len(rasters),
+1063:     "expected_feature_cells": 11 * len(feature_names),
+1064:     "missing_feature_cells": missing_cells,
+1071:     "complete": bool(complete),
+1072:     "aggregation": (
+1073:         "Mean of valid raster pixels inside "
+1074:         "RiceAtlas reference-region polygons."
+1075:     ),
+
+======================================================================
+phase03c2_audit_soil_pixels.py
+======================================================================
+0006: import pandas as pd
+0007: import numpy as np
+0008: import rasterio
+0009: 
+0010: from rasterio.features import geometry_mask
+0011: from pyproj import CRS, Transformer
+0012: from shapely.geometry import shape, mapping
+0013: from shapely.ops import transform
+0014: 
+0015: 
+0041: 
+0042: LAYERS = {
+0043:     "phh2o": {
+0044:         "feature": "soil_ph",
+0045:         "factor": 10,
+0046:         "min": 0.01,
+0047:         "max": 14
+0048:     },
+0049:     "soc": {
+0050:         "feature": "soil_soc_g_kg",
+0051:         "factor": 10,
+0052:         "min": 0,
+0053:         "max": 1000
+0054:     },
+0055:     "nitrogen": {
+0056:         "feature": "soil_nitrogen_g_kg",
+0057:         "factor": 100,
+0058:         "min": 0,
+0059:         "max": 1000
+0060:     },
+0061:     "clay": {
+0062:         "feature": "soil_clay_pct",
+0063:         "factor": 10,
+0064:         "min": 0,
+0065:         "max": 100
+0066:     },
+0067:     "sand": {
+0068:         "feature": "soil_sand_pct",
+0069:         "factor": 10,
+0070:         "min": 0,
+0071:         "max": 100
+0072:     },
+0073:     "silt": {
+0074:         "feature": "soil_silt_pct",
+0075:         "factor": 10,
+0076:         "min": 0,
+0077:         "max": 100
+0132: 
+0133: print("=" * 70)
+0134: print("PHASE 03C2 - SOIL PIXEL QUALITY AUDIT")
+0135: print("=" * 70)
+0136: 
+0140: # ============================================================
+0141: 
+0142: print("\n[1/6] Loading previous SoilGrids results...")
+0143: 
+0144: summaries = sorted(
+0192: 
+0193:     raise RuntimeError(
+0194:         "Expected six SoilGrids rasters."
+0195:     )
+0196: 
+0201:     )
+0202: 
+0203: print("Raster manifest:", len(manifest))
+0204: print("Province boundaries:", len(boundaries["features"]))
+0205: 
+0206: 
+0207: # ============================================================
+0208: # 3. VERIFY RASTERS AND GRID ALIGNMENT
+0209: # ============================================================
+0210: 
+0211: print("\n[2/6] Verifying rasters and grid alignment...")
+0212: 
+0213: arrays = {}
+0216: 
+0217: reference_shape = None
+0218: reference_transform = None
+0219: reference_crs = None
+0220: 
+0243:         )
+0244: 
+0245:     with rasterio.open(path) as src:
+0246: 
+0247:         if src.crs is None:
+0259: 
+0260:             reference_shape = current_shape
+0261:             reference_transform = src.transform
+0262:             reference_crs = src.crs
+0263: 
+0266:             same_grid = (
+0267:                 current_shape == reference_shape
+0268:                 and src.transform.almost_equals(
+0269:                     reference_transform
+0270:                 )
+0271:                 and src.crs == reference_crs
+0275: 
+0276:                 raise RuntimeError(
+0277:                     f"Raster grid mismatch: "
+0278:                     f"{property_name}"
+0279:                 )
+0280: 
+0281:         raster = src.read(
+0282:             1,
+0283:             masked=True
+0284:         )
+0285: 
+0286:         raw = raster.data.astype(
+0287:             np.float64
+0288:         )
+0289: 
+0290:         valid_mask = (
+0291:             ~np.ma.getmaskarray(raster)
+0292:             & np.isfinite(raw)
+0293:         )
+0302:             "width": src.width,
+0303:             "height": src.height,
+0304:             "nodata": (
+0305:                 str(src.nodata)
+0306:             ),
+0307:             "mask_flags": str(
+0308:                 src.mask_flag_enums
+0309:             ),
+0310:             "raw_zero_pixels": int(
+0311:                 (
+0312:                     valid_mask
+0314:                 ).sum()
+0315:             ),
+0316:             "masked_pixels": int(
+0317:                 (~valid_mask).sum()
+0318:             ),
+0325:             "| SHA256: PASS",
+0326:             "| GRID: PASS",
+0327:             "| NODATA:", src.nodata
+0328:         )
+0329: 
+0336: save_csv(
+0337:     pd.DataFrame(metadata_rows),
+0338:     REPORT_DIR / "raster_metadata_audit.csv"
+0339: )
+0340: 
+0341: 
+0342: # ============================================================
+0343: # 4. BUILD COMMON PIXEL MASKS
+0344: # ============================================================
+0345: 
+0346: print("\n[3/6] Inspecting pixel values...")
+0347: 
+0348: common_available = np.logical_and.reduce(
+0360: three_texture_zero = (
+0361:     common_available
+0362:     & (arrays["clay"] == 0)
+0363:     & (arrays["sand"] == 0)
+0364:     & (arrays["silt"] == 0)
+0365: )
+0366: 
+0381:     values = (
+0382:         arrays[property_name]
+0383:         / config["factor"]
+0384:     )
+0385: 
+0393: 
+0394: texture_sum = (
+0395:     converted["clay"]
+0396:     + converted["sand"]
+0397:     + converted["silt"]
+0398: )
+0399: 
+0422: 
+0423: print(
+0424:     "All-six-zero pixels:",
+0425:     int(all_six_zero.sum())
+0426: )
+0427: 
+0428: print(
+0429:     "Unexplained invalid pixels:",
+0430:     int(unexplained_invalid.sum())
+0431: )
+0441: # ============================================================
+0442: 
+0443: print("\n[4/6] Computing region pixel audits...")
+0444: 
+0445: to_raster_crs = Transformer.from_crs(
+0446:     "EPSG:4326",
+0447:     CRS.from_wkt(
+0465:     )
+0466: 
+0467:     projected = transform(
+0468:         to_raster_crs.transform,
+0469:         geom
+0470:     )
+0473:         [mapping(projected)],
+0474:         out_shape=reference_shape,
+0475:         transform=reference_transform,
+0476:         invert=True,
+0477:         all_touched=False
+0478:     )
+0479: 
+0480:     total_pixels = int(
+0481:         inside.sum()
+0482:     )
+0483: 
+0484:     if total_pixels == 0:
+0485: 
+0486:         raise RuntimeError(
+0487:             f"No pixels inside {province}"
+0488:         )
+0489: 
+0493:     )
+0494: 
+0495:     valid_pixels = int(
+0496:         valid.sum()
+0497:     )
+0498: 
+0499:     masked_pixels = int(
+0500:         (
+0501:             inside
+0504:     )
+0505: 
+0506:     zero_pixels = int(
+0507:         (
+0508:             inside
+0533: 
+0534:     coverage = (
+0535:         valid_pixels
+0536:         / total_pixels
+0537:     )
+0538: 
+0541:     ]
+0542: 
+0543:     mean_texture = (
+0544:         float(texture_values.mean())
+0545:         if valid_pixels > 0
+0546:         else np.nan
+0547:     )
+0560:             config["feature"]
+0561:         ] = (
+0562:             float(values.mean())
+0563:             if len(values) > 0
+0564:             else np.nan
+0565:         )
+0566: 
+0567:     record["texture_sum_pct"] = mean_texture
+0568: 
+0569:     soil_results.append(record)
+0570: 
+0571:     review_required = (
+0572:         valid_pixels == 0
+0573:         or coverage < MIN_COVERAGE
+0574:         or unexplained_count > 0
+0575:         or texture_zero_mismatch > 0
+0576:         or texture_bad_count > 0
+0577:         or not np.isfinite(mean_texture)
+0578:         or abs(mean_texture - 100)
+0579:             > TEXTURE_TOLERANCE
+0580:     )
+0582:     quality_results.append({
+0583:         "province": province,
+0584:         "total_polygon_pixels":
+0585:             total_pixels,
+0586:         "metadata_masked_pixels":
+0587:             masked_pixels,
+0588:         "all_six_zero_excluded":
+0589:             zero_pixels,
+0590:         "valid_common_pixels":
+0591:             valid_pixels,
+0592:         "common_coverage_fraction":
+0593:             coverage,
+0594:         "texture_zero_other_nonzero":
+0595:             texture_zero_mismatch,
+0596:         "unexplained_invalid_pixels":
+0597:             unexplained_count,
+0598:         "texture_closure_bad_pixels":
+0599:             texture_bad_count,
+0600:         "mean_texture_sum_pct":
+0601:             mean_texture,
+0602:         "review_required":
+0603:             bool(review_required)
+0604:     })
+0605: 
+0606:     # Save the distribution of per-pixel texture totals.
+0607: 
+0608:     if valid_pixels > 0:
+0609: 
+0610:         sums, counts = np.unique(
+0624:                 "province": province,
+0625:                 "texture_sum_pct": float(value),
+0626:                 "pixel_count": int(count)
+0627:             })
+0628: 
+0629:     print(
+0630:         f"{province} | "
+0631:         f"zero={zero_pixels} | "
+0632:         f"coverage={coverage:.2%} | "
+0633:         f"texture={mean_texture:.3f}% | "
+0634:         f"bad={texture_bad_count}"
+0635:     )
+0649: save_csv(
+0650:     quality,
+0651:     REPORT_DIR / "pixel_quality_audit.csv"
+0652: )
+0653: 
+0659: save_csv(
+0660:     quality[quality["review_required"]],
+0661:     REPORT_DIR / "pixel_review_required.csv"
+0662: )
+0663: 
+0672: 
+0673: before["texture_sum_pct"] = (
+0674:     before["soil_clay_pct"]
+0675:     + before["soil_sand_pct"]
+0676:     + before["soil_silt_pct"]
+0677: )
+0678: 
+0756: total_closure_bad = int(
+0757:     quality[
+0758:         "texture_closure_bad_pixels"
+0759:     ].sum()
+0760: )
+0806: 
+0807: summary = {
+0808:     "source": "ISRIC SoilGrids",
+0809:     "depth": "5-15cm",
+0810:     "rasters_verified": len(arrays),
+0811:     "rasters_grid_aligned": True,
+0812:     "provinces": len(candidate_dataset),
+0813:     "soil_variables": len(feature_names),
+0815:     "duplicate_provinces": duplicate_provinces,
+0816:     "all_six_zero_excluded": total_zero_excluded,
+0817:     "remaining_texture_bad_pixels":
+0818:         total_closure_bad,
+0819:     "quality_review_rows": review_rows,
+0861: 
+0862:     print(
+0863:         "\nSTATUS: SOIL PIXEL QUALITY VALIDATION PASS"
+0864:     )
+0865: 
+
+======================================================================
+phase03c3_finalize_soil.py
+======================================================================
+0007: import numpy as np
+0008: import pandas as pd
+0009: import rasterio
+0010: 
+0011: from rasterio.features import geometry_mask
+0012: from pyproj import CRS, Transformer
+0013: from shapely.geometry import shape, mapping
+0014: from shapely.ops import transform
+0015: 
+0016: 
+0040: 
+0041: LAYERS = {
+0042:     "phh2o": ("soil_ph", 10, 0.01, 14),
+0043:     "soc": ("soil_soc_g_kg", 10, 0, 1000),
+0044:     "nitrogen": ("soil_nitrogen_g_kg", 100, 0, 1000),
+0045:     "clay": ("soil_clay_pct", 10, 0, 100),
+0046:     "sand": ("soil_sand_pct", 10, 0, 100),
+0047:     "silt": ("soil_silt_pct", 10, 0, 100)
+0048: }
+0049: 
+0135: 
+0136: if phase03c2[
+0137:     "remaining_texture_bad_pixels"
+0138: ] != 0:
+0139: 
+0161: previous_audit = pd.read_csv(
+0162:     Path(phase03c2["report_path"])
+0163:     / "pixel_quality_audit.csv",
+0164:     encoding="utf-8-sig"
+0165: )
+0181: 
+0182: # ============================================================
+0183: # 3. VERIFY AND LOAD ORIGINAL RASTERS
+0184: # ============================================================
+0185: 
+0186: print("\n[2/5] Verifying source rasters...")
+0187: 
+0188: raw_arrays = {}
+0190: 
+0191: reference_shape = None
+0192: reference_transform = None
+0193: reference_crs = None
+0194: 
+0207:         )
+0208: 
+0209:     with rasterio.open(path) as src:
+0210: 
+0211:         current_shape = (
+0217: 
+0218:             reference_shape = current_shape
+0219:             reference_transform = src.transform
+0220:             reference_crs = src.crs
+0221: 
+0224:             if not (
+0225:                 reference_shape == current_shape
+0226:                 and reference_transform.almost_equals(
+0227:                     src.transform
+0228:                 )
+0229:                 and reference_crs == src.crs
+0255: 
+0256:     raise RuntimeError(
+0257:         "Incorrect raster layer inventory."
+0258:     )
+0259: 
+0260: 
+0261: # ============================================================
+0262: # 4. IDENTIFY PARTIALLY INVALID PIXELS
+0263: # ============================================================
+0264: 
+0265: print("\n[3/5] Diagnosing partial invalid pixels...")
+0266: 
+0267: common_available = np.logical_and.reduce(
+0309:     for name in LAYERS
+0310: 
+0311:     if name != "phh2o"
+0312: ])
+0313: 
+0314: texture_sum = (
+0315:     converted["clay"]
+0316:     + converted["sand"]
+0317:     + converted["silt"]
+0318: )
+0319: 
+0324: 
+0325: texture_all_zero = (
+0326:     (raw_arrays["clay"] == 0)
+0327:     & (raw_arrays["sand"] == 0)
+0328:     & (raw_arrays["silt"] == 0)
+0329: )
+0330: 
+0341: identified_ph_zero = (
+0342:     partial_invalid
+0343:     & (raw_arrays["phh2o"] == 0)
+0344:     & other_physical
+0345:     & (
+0365: )
+0366: 
+0367: transformer = Transformer.from_crs(
+0368:     "EPSG:4326",
+0369:     CRS.from_wkt(
+0374: 
+0375: review_records = []
+0376: pixel_examples = []
+0377: recomputed_rows = []
+0378: 
+0389:     )
+0390: 
+0391:     projected = transform(
+0392:         transformer.transform,
+0393:         geometry
+0394:     )
+0397:         [mapping(projected)],
+0398:         out_shape=reference_shape,
+0399:         transform=reference_transform,
+0400:         invert=True,
+0401:         all_touched=False
+0409: 
+0410:         raise RuntimeError(
+0411:             f"No soil pixels: {province}"
+0412:         )
+0413: 
+0467: 
+0468:     old_valid_count = int(
+0469:         old.iloc[0]["valid_common_pixels"]
+0470:     )
+0471: 
+0493:     review_records.append({
+0494:         "province": province,
+0495:         "total_pixels": total,
+0496:         "valid_pixels": valid_count,
+0497:         "partial_invalid_pixels": partial_count,
+0498:         "identified_ph_zero": ph_zero_count,
+0499:         "unexplained_pixels": unexplained_count,
+0500:         "closure_bad_pixels": closure_count,
+0501:         "partial_invalid_fraction":
+0502:             partial_fraction,
+0525: 
+0526:         record[config[0]] = (
+0527:             float(data.mean())
+0528:             if len(data) > 0
+0529:             else np.nan
+0536:     )
+0537: 
+0538:     for pixel_row, pixel_col in positions[:1000]:
+0539: 
+0540:         example = {
+0541:             "province": province,
+0542:             "raster_row": int(pixel_row),
+0543:             "raster_col": int(pixel_col),
+0544:             "identified_ph_zero": bool(
+0545:                 identified_ph_zero[
+0546:                     pixel_row,
+0547:                     pixel_col
+0548:                 ]
+0549:             )
+0554:             example[name + "_raw"] = float(
+0555:                 raw_arrays[name][
+0556:                     pixel_row,
+0557:                     pixel_col
+0558:                 ]
+0559:             )
+0561:         example["texture_sum_pct"] = float(
+0562:             texture_sum[
+0563:                 pixel_row,
+0564:                 pixel_col
+0565:             ]
+0566:         )
+0567: 
+0568:         pixel_examples.append(example)
+0569: 
+0570: review = pd.DataFrame(
+0578: save_csv(
+0579:     review,
+0580:     REPORT_DIR / "final_pixel_audit.csv"
+0581: )
+0582: 
+0583: save_csv(
+0584:     pd.DataFrame(pixel_examples),
+0585:     REPORT_DIR / "partial_invalid_pixel_examples.csv"
+0586: )
+0587: 
+0674: unexplained_count = int(
+0675:     review[
+0676:         "unexplained_pixels"
+0677:     ].sum()
+0678: )
+0680: closure_count = int(
+0681:     review[
+0682:         "closure_bad_pixels"
+0683:     ].sum()
+0684: )
+0686: partial_count = int(
+0687:     review[
+0688:         "partial_invalid_pixels"
+0689:     ].sum()
+0690: )
+0738: 
+0739: summary = {
+0740:     "source": "ISRIC SoilGrids",
+0741:     "depth": "5-15cm",
+0742:     "provinces": len(recomputed),
+0743:     "soil_variables": len(feature_names),
+0744:     "rasters_verified": len(raw_arrays),
+0745:     "all_six_zero_previously_excluded":
+0746:         phase03c2["all_six_zero_excluded"],
+0747:     "partial_invalid_pixels":
+0748:         partial_count,
+0749:     "identified_ph_zero_pixels":
+0750:         identified_count,
+0751:     "unexplained_pixels":
+0752:         unexplained_count,
+0753:     "remaining_texture_bad_pixels":
+0754:         closure_count,
+0755:     "missing_feature_cells":

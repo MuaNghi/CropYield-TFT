@@ -1,0 +1,67 @@
+{
+  "phase": "12D4B_SOILGRIDS_COLLECTION",
+  "source": "ISRIC SoilGrids WCS",
+  "depth": "5-15cm",
+  "resolution_m": 250,
+  "provinces": 13,
+  "rasters_verified": 6,
+  "rasters_grid_aligned": true,
+  "soil_variables": 6,
+  "expected_feature_cells": 78,
+  "missing_feature_cells": 0,
+  "minimum_common_coverage": 0.8621714778112882,
+  "all_six_zero_excluded": 42719,
+  "partial_invalid_pixels": 3229,
+  "identified_ph_zero_pixels": 3229,
+  "unexplained_pixels": 0,
+  "remaining_texture_bad_pixels": 0,
+  "quality_review_rows": 1,
+  "common_mask_used": true,
+  "texture_renormalized": false,
+  "soil_imputation": false,
+  "crop_area_weighted": false,
+  "annual_observed_soil_data": false,
+  "soil_version_verified": false,
+  "historical_publication_vintage_verified": false,
+  "soil_quality_pass": false,
+  "protected_files_verified": 16,
+  "v1_model_modified": false,
+  "model_retraining": false,
+  "integration_approved": false,
+  "training_approved": false,
+  "complete": false,
+  "data_path": "D:\\CropYield-TFT\\data\\external\\mekong_soil\\20261223_085236_159283",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12d4b\\20261223_085236_159283"
+}
+
+SOIL FEATURES
+  province       region  soil_ph  soil_soc_g_kg  soil_nitrogen_g_kg  soil_clay_pct  soil_sand_pct  soil_silt_pct  texture_sum_pct
+  An Giang mekong_delta 5.664601      21.728465            2.545650      36.448100      24.137086      39.414814       100.000000
+  Bạc Liêu mekong_delta 5.592168      29.790280            3.357062      40.876200      29.925431      29.198289        99.999920
+   Bến Tre mekong_delta 6.236287      34.980107            2.810506      37.661105      21.177580      41.161790       100.000475
+    Cà Mau mekong_delta 5.519279      35.963688            3.369197      39.174446      30.517807      30.307748       100.000001
+   Cần Thơ mekong_delta 5.818985      25.928065            2.742700      36.227850      22.915816      40.856839       100.000505
+ Hậu Giang mekong_delta 5.885877      33.970620            3.095040      38.190476      25.389648      36.419941       100.000066
+Kiên Giang mekong_delta 5.541818      30.451645            3.000097      35.678182      27.475307      36.846509        99.999998
+   Long An mekong_delta 5.887527      25.040241            2.596339      39.572634      20.085238      40.342238       100.000110
+ Sóc Trăng mekong_delta 5.874532      30.876619            3.211675      38.753940      27.753701      33.492381       100.000022
+Tiền Giang mekong_delta 6.322511      29.078259            2.601270      39.752115      19.408580      40.839044        99.999739
+  Trà Vinh mekong_delta 6.162561      27.557155            2.816213      38.393932      25.483030      36.122751        99.999712
+ Vĩnh Long mekong_delta 6.213365      28.321244            2.862850      37.274574      22.622932      40.102428        99.999934
+ Đồng Tháp mekong_delta 5.781570      24.279738            2.375889      37.424978      20.256948      42.318136       100.000063
+
+PIXEL QUALITY
+  province  total_pixels  valid_common_pixels  common_coverage_fraction  all_six_zero_excluded  partial_invalid_pixels  partial_invalid_fraction  identified_ph_zero  unexplained_pixels  texture_bad_pixels  review_required
+  An Giang         56876                53990                  0.949258                   2886                       0                  0.000000                   0                   0                   0            False
+  Bạc Liêu         39626                35063                  0.884848                   4563                       0                  0.000000                   0                   0                   0            False
+   Bến Tre         36595                31981                  0.873917                   4614                       0                  0.000000                   0                   0                   0            False
+    Cà Mau         82747                72442                  0.875464                  10305                       0                  0.000000                   0                   0                   0            False
+   Cần Thơ         23210                20011                  0.862171                   1617                    1582                  0.068160                1582                   0                   0             True
+ Hậu Giang         26120                25851                  0.989701                    269                       0                  0.000000                   0                   0                   0            False
+Kiên Giang        101487                97463                  0.960350                   3552                     472                  0.004651                 472                   0                   0            False
+   Long An         72373                69733                  0.963522                   1993                     647                  0.008940                 647                   0                   0            False
+ Sóc Trăng         52626                49891                  0.948029                   2735                       0                  0.000000                   0                   0                   0            False
+Tiền Giang         38503                35573                  0.923902                   2930                       0                  0.000000                   0                   0                   0            False
+  Trà Vinh         35548                33040                  0.929448                   2508                       0                  0.000000                   0                   0                   0            False
+ Vĩnh Long         24562                22693                  0.923907                   1869                       0                  0.000000                   0                   0                   0            False
+ Đồng Tháp         54442                51036                  0.937438                   2878                     528                  0.009698                 528                   0                   0            False

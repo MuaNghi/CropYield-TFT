@@ -1,0 +1,56 @@
+[
+  {
+    "table": "V06_16",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_16.parquet",
+    "sha256": "51b84b61ae79b996c8c20c2829568b8da13ac31897eeffd238445d1370fd6ff6",
+    "rows": 355
+  },
+  {
+    "table": "V06_17",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_17.parquet",
+    "sha256": "b405b5c7bb0c8e767b0efc3c28c6ccc11968f037d0fcac8c088b758aa513ba34",
+    "rows": 355
+  },
+  {
+    "table": "V06_18",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_18.parquet",
+    "sha256": "6699798facb65b7aa52f96ba2d9714ad910a6570031ed83cf73b940a39797256",
+    "rows": 355
+  },
+  {
+    "table": "V06_19",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_nso_seasons\\20261223_090006_892771\\V06_19.parquet",
+    "sha256": "6a2d0eee9af14dab272cd42d1e14b40bde8d1dc9ca5aa926aae3b848ccc97517",
+    "rows": 368
+  },
+  {
+    "table": "V06_20",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_nso_seasons\\20261223_090006_892771\\V06_20.parquet",
+    "sha256": "505a525ad12f4770ca72d064a8487fec521b35a9d18d07fa6e6598e5d99c43ae",
+    "rows": 368
+  },
+  {
+    "table": "V06_21",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_nso_seasons\\20261223_090006_892771\\V06_21.parquet",
+    "sha256": "c2f81b8550a9b13ff13c241452bcd789f3842c550efe714a30bdb49111788db2",
+    "rows": 368
+  },
+  {
+    "table": "V06_22",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_22.parquet",
+    "sha256": "09236bc64f3e3c0781020df9eb5a65ddaf5b06d3f5f7fe25aa3d03bbd72ad6dc",
+    "rows": 255
+  },
+  {
+    "table": "V06_23",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_23.parquet",
+    "sha256": "70b5b501ad4f1f75d08f4b2a1ec83770f077558172b81afc53a49da6af133e91",
+    "rows": 255
+  },
+  {
+    "table": "V06_24",
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_24.parquet",
+    "sha256": "774bac82efc79a9a9827c487de6e953d26aa5d46462af474bb9240b6aa331945",
+    "rows": 255
+  }
+]

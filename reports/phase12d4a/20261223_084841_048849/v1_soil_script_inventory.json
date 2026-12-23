@@ -1,0 +1,38 @@
+[
+  {
+    "script": "phase03c_collect_soilgrids.py",
+    "lines": 1115,
+    "sha256": "78c3250e9275858fe463fd28f29870b8e66e719fcd5f5e0d47b654dd40507c11",
+    "functions": [
+      "save_json",
+      "save_csv",
+      "latest_summary",
+      "sha256_file",
+      "polygon_only",
+      "download_tiff"
+    ]
+  },
+  {
+    "script": "phase03c2_audit_soil_pixels.py",
+    "lines": 873,
+    "sha256": "504352411f3f8d2c636ff3331f9c2179d36c04776774af6237e37f237f3fd68f",
+    "functions": [
+      "save_csv",
+      "save_json",
+      "load_json",
+      "sha256_file"
+    ]
+  },
+  {
+    "script": "phase03c3_finalize_soil.py",
+    "lines": 806,
+    "sha256": "9609c6b4b535bc85395f8add6f418385961c4c69215e8e00c4f310b8ad130293",
+    "functions": [
+      "load_json",
+      "save_json",
+      "save_csv",
+      "latest_summary",
+      "sha256_file"
+    ]
+  }
+]

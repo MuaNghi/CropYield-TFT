@@ -1,0 +1,27 @@
+﻿sample_id,province,year,season,target_t_ha_candidate,label_evidence_status
+MD0030,An Giang,2024,dong_xuan,7.442932396839332,available_not_cross_verified
+MD0060,An Giang,2024,he_thu-thu_dong,6.092434805060676,available_not_cross_verified
+MD0090,Bạc Liêu,2024,dong_xuan,7.764444444444444,available_not_cross_verified
+MD0120,Bạc Liêu,2024,he_thu-thu_dong,6.257773319959879,available_not_cross_verified
+MD0150,Bến Tre,2024,dong_xuan,4.875,available_not_cross_verified
+MD0180,Bến Tre,2024,he_thu-thu_dong,4.511363636363637,available_not_cross_verified
+MD0210,Cà Mau,2024,dong_xuan,6.176136363636363,available_not_cross_verified
+MD0240,Cà Mau,2024,he_thu-thu_dong,5.028409090909091,available_not_cross_verified
+MD0270,Cần Thơ,2024,dong_xuan,7.498626373626373,available_not_cross_verified
+MD0300,Cần Thơ,2024,he_thu-thu_dong,5.67381974248927,available_not_cross_verified
+MD0330,Hậu Giang,2024,dong_xuan,7.760752688172042,available_not_cross_verified
+MD0360,Hậu Giang,2024,he_thu-thu_dong,5.845927379784103,available_not_cross_verified
+MD0390,Kiên Giang,2024,dong_xuan,7.749643366619116,available_not_cross_verified
+MD0420,Kiên Giang,2024,he_thu-thu_dong,5.741753821399839,available_not_cross_verified
+MD0450,Long An,2024,dong_xuan,6.60627916843445,available_not_cross_verified
+MD0480,Long An,2024,he_thu-thu_dong,5.492552135054617,available_not_cross_verified
+MD0510,Sóc Trăng,2024,dong_xuan,7.004395604395604,available_not_cross_verified
+MD0540,Sóc Trăng,2024,he_thu-thu_dong,5.85792724776939,available_not_cross_verified
+MD0570,Tiền Giang,2024,dong_xuan,7.015590200445435,available_not_cross_verified
+MD0600,Tiền Giang,2024,he_thu-thu_dong,5.720529801324503,available_not_cross_verified
+MD0630,Trà Vinh,2024,dong_xuan,6.703403565640195,available_not_cross_verified
+MD0660,Trà Vinh,2024,he_thu-thu_dong,5.257857142857144,available_not_cross_verified
+MD0690,Vĩnh Long,2024,dong_xuan,7.091863517060367,available_not_cross_verified
+MD0720,Vĩnh Long,2024,he_thu-thu_dong,5.67966573816156,available_not_cross_verified
+MD0750,Đồng Tháp,2024,dong_xuan,7.206987824245632,available_not_cross_verified
+MD0780,Đồng Tháp,2024,he_thu-thu_dong,6.414522956691632,available_not_cross_verified

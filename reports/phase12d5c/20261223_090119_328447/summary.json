@@ -1,0 +1,23 @@
+{
+  "phase": "12D5C_HARMONIZATION_CONTRACT",
+  "rows": 780,
+  "target_available": 749,
+  "nso_numeric_match": 723,
+  "available_not_cross_verified": 26,
+  "missing_target": 31,
+  "extreme_targets_retained": 2,
+  "extreme_targets_nso_corroborated": 2,
+  "metadata_rows_recovered": 9,
+  "target_values_modified": false,
+  "area_unit_metadata_verified": false,
+  "forecast_cutoff_verified": false,
+  "weather_windows_built": false,
+  "soil_exception_approved": false,
+  "v1_model_modified": false,
+  "v1_test_features_loaded": false,
+  "training_approved": false,
+  "protected_files_verified": 15,
+  "complete": true,
+  "data_path": "D:\\CropYield-TFT\\data\\external\\mekong_harmonized\\20261223_090119_328447",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12d5c\\20261223_090119_328447"
+}

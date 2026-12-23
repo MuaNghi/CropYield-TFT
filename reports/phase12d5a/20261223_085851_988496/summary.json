@@ -1,0 +1,23 @@
+{
+  "phase": "12D5A_NSO_LABEL_REFERENCE",
+  "repository": "tmquan/nso-gov-vn",
+  "revision": "0fa139f597ac6c0d78419cb30ca70ee18926dd97",
+  "reference_tables_downloaded": 6,
+  "mekong_provinces": 13,
+  "kaggle_winter_spring_rows": 390,
+  "comparable_yield_rows": 355,
+  "mean_absolute_difference": 0.0027750842023511503,
+  "median_absolute_difference": 0.0024476110645430538,
+  "within_0_15_t_ha": 355,
+  "above_0_15_t_ha": 0,
+  "manual_review_rows": 2,
+  "target_units_verified": false,
+  "season_mapping_approved": false,
+  "kaggle_targets_modified": false,
+  "soil_exception_approved": false,
+  "integration_approved": false,
+  "training_approved": false,
+  "complete": true,
+  "data_path": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12d5a\\20261223_085851_988496"
+}

@@ -1,0 +1,66 @@
+{
+  "phase": "12A_MEKONG_DATASET_ACQUISITION",
+  "dataset_id": "locduke2910/vietnamese-mekong-delta-rice-yield-dataset",
+  "dataset_url": "https://www.kaggle.com/datasets/locduke2910/vietnamese-mekong-delta-rice-yield-dataset",
+  "download_cache_path": "C:\\Users\\Admin\\.cache\\kagglehub\\datasets\\locduke2910\\vietnamese-mekong-delta-rice-yield-dataset\\versions\\1",
+  "data_path": "D:\\CropYield-TFT\\data\\external\\mekong_delta_kaggle\\20261223_080921_551760",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12a\\20261223_080921_551760",
+  "files_downloaded": 2,
+  "csv_files": 2,
+  "datasets": [
+    {
+      "file": "processed_mekong_delta_rice.csv",
+      "relative_path": "processed_mekong_delta_rice.csv",
+      "rows": 780,
+      "columns_count": 18,
+      "columns": [
+        "lat",
+        "lon",
+        "mua_vu_encoded",
+        "nam_offset",
+        "tổng số giờ nắng",
+        "tổng lượng mưa",
+        "độ ẩm trung bình",
+        "nhiệt độ trung bình",
+        "dien_tich",
+        "dien_tich_lag1_ss",
+        "dien_tich_lag2_ss",
+        "dien_tich_roll2_ss",
+        "dien_tich_cross",
+        "nang_suat_lag1_ss",
+        "nang_suat_lag2_ss",
+        "nang_suat_roll2_ss",
+        "nang_suat_cross",
+        "nang_suat"
+      ],
+      "missing_cells": 0,
+      "duplicate_rows": 0,
+      "encoding": "utf-8-sig"
+    },
+    {
+      "file": "raw_mekong_delta_rice.csv",
+      "relative_path": "raw_mekong_delta_rice.csv",
+      "rows": 780,
+      "columns_count": 9,
+      "columns": [
+        "tinh_thanh",
+        "nam",
+        "mua_vu",
+        "dien_tich",
+        "san_luong",
+        "tổng số giờ nắng",
+        "tổng lượng mưa",
+        "độ ẩm trung bình",
+        "nhiệt độ trung bình"
+      ],
+      "missing_cells": 62,
+      "duplicate_rows": 0,
+      "encoding": "utf-8-sig"
+    }
+  ],
+  "existing_dataset_modified": false,
+  "existing_models_modified": false,
+  "model_retraining": false,
+  "integration_approved": false,
+  "complete": true
+}

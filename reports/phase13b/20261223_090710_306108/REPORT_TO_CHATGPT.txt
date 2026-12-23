@@ -1,0 +1,106 @@
+{
+  "phase": "13B_V2_EXPERIMENT_PREFLIGHT",
+  "integrated_rows": 1110,
+  "numeric_features": 24,
+  "categorical_features": 3,
+  "temporal_windows_checked": 877,
+  "history_references_checked": 2631,
+  "cross_series_history": 0,
+  "invalid_history_years": 0,
+  "future_history_rows": 0,
+  "missing_history_features": 0,
+  "area_lag_checks_passed": 697,
+  "forbidden_model_features": 0,
+  "train_tabular_samples": 786,
+  "train_temporal_samples": 641,
+  "constant_train_features": [],
+  "static_soil_variation_errors": 0,
+  "eda_train_only": true,
+  "validation_target_statistics_computed": false,
+  "test_target_statistics_computed": false,
+  "scaling_performed": false,
+  "area_unit_metadata_verified": false,
+  "combined_season_protocol_approved": false,
+  "soil_exception_approved": false,
+  "structural_preflight_pass": true,
+  "training_approved": false,
+  "v1_model_modified": false,
+  "protected_files_verified": 15,
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase13b\\20261223_090710_306108"
+}
+
+TRAIN REGIONAL STATISTICS
+         region  samples  target_mean  target_std  target_min  target_max  area_min  area_median  area_max
+   mekong_delta      566     5.224765    1.184003     0.05298    7.735579     400.0     132600.0  424700.0
+red_river_delta      220     5.918409    0.752734     4.07000    7.260000   16500.0      39900.0  105500.0
+
+TRAIN TARGET CORRELATIONS
+           feature  pearson_correlation
+              year             0.525026
+      weather_days            -0.567313
+         temp_mean            -0.508910
+          temp_std             0.250974
+          temp_max            -0.335572
+          temp_min            -0.548870
+     humidity_mean             0.107640
+      humidity_std            -0.384175
+    rainfall_total            -0.579180
+     rainfall_mean            -0.405111
+         rain_days            -0.626886
+        solar_mean            -0.514584
+       solar_total            -0.619388
+         wind_mean            -0.404998
+          wind_max            -0.419043
+ root_wetness_mean            -0.132520
+  root_wetness_min             0.169130
+      area_lag2_ha             0.007453
+           soil_ph             0.075374
+     soil_soc_g_kg            -0.361893
+soil_nitrogen_g_kg            -0.321169
+     soil_clay_pct            -0.259773
+     soil_sand_pct             0.069025
+     soil_silt_pct             0.118669
+
+V1 AREA UNIT EVIDENCE
+34: 
+35: TABLES = [
+36:     ("V06.16", "spring", "area_thousand_ha"),
+37:     ("V06.22", "mua", "area_thousand_ha"),
+38:     ("V06.18", "spring", "production_thousand_ton"),
+39:     ("V06.24", "mua", "production_thousand_ton"),
+40: ]
+41: 
+403:     start_year = (
+404:         2008
+405:         if variable == "area_thousand_ha"
+406:         else 2010
+407:     )
+462:     ]
+463: 
+464:     if variable == "area_thousand_ha":
+465: 
+466:         valid["area_ha"] = (
+467:             valid[variable] * 1000
+468:         )
+469: 
+470:         area_frames.append(valid)
+471: 
+472:         unit = "thousand ha"
+473: 
+474:     else:
+475: 
+476:         valid["production_ton"] = (
+477:             valid[variable] * 1000
+478:         )
+479: 
+480:         production_frames.append(valid)
+481: 
+482:         unit = "thousand ton"
+483: 
+484:     manifest.append({
+705:     "forbidden_model_features": [
+706:         "production_ton",
+707:         "production_thousand_ton",
+708:         "area_ha_current_season_final",
+709:         "calculated_yield_ton_ha",

@@ -1,0 +1,48 @@
+[
+  {
+    "model": "LSTM",
+    "hidden_size": 32,
+    "static_input_size": 36,
+    "dynamic_input_size": 18,
+    "artifacts": [
+      {
+        "seed": 42,
+        "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\LSTM_seed42.pt",
+        "sha256": "8c6301fbbe7b639fe50d412b56bf3ba9cd462e340acdc40cfa7cc6b6657edb2b"
+      },
+      {
+        "seed": 43,
+        "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\LSTM_seed43.pt",
+        "sha256": "2e6bc1506f43fbb5e58c991990db2a7034e65a2ea92ce469daf8e6e4394d94f3"
+      },
+      {
+        "seed": 44,
+        "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\LSTM_seed44.pt",
+        "sha256": "f9cc5b41ec15d85f52bf3be716c4e30a48e35eb1d015bfaa833f6a32c7cc6cd0"
+      }
+    ]
+  },
+  {
+    "model": "GRU",
+    "hidden_size": 32,
+    "static_input_size": 36,
+    "dynamic_input_size": 18,
+    "artifacts": [
+      {
+        "seed": 42,
+        "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\GRU_seed42.pt",
+        "sha256": "3805145e6acd3480dac5f542c79b53b87806d9d26108763747da986e2ab6127b"
+      },
+      {
+        "seed": 43,
+        "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\GRU_seed43.pt",
+        "sha256": "b844ec2dc1d14b044d0dc792733546500384f7cf130095ca4393ab1a9ae6ab9e"
+      },
+      {
+        "seed": 44,
+        "file": "D:\\CropYield-TFT\\models\\v2\\phase14b\\20261223_091624_225158\\GRU_seed44.pt",
+        "sha256": "48965702183bf8e56eeb628296fe9fcd8b3ba4103606b66c07088f643e19167a"
+      }
+    ]
+  }
+]

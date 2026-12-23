@@ -1,0 +1,41 @@
+[
+  {
+    "config": "Refit_Compact",
+    "seed": 42,
+    "best_epoch": 36,
+    "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15b\\20261223_095954_537172\\Refit_Compact\\seed42\\fixed.ckpt",
+    "MAE": 0.36787023333367963,
+    "RMSE": 0.7438402201526991,
+    "R2": 0.5275542653522658,
+    "coverage": 0.6914893617021277,
+    "interval_width": 0.7623618841171265,
+    "crossings": 0,
+    "pinball": 0.13128267175157335
+  },
+  {
+    "config": "Refit_Compact",
+    "seed": 43,
+    "best_epoch": 36,
+    "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15b\\20261223_095954_537172\\Refit_Compact\\seed43\\fixed.ckpt",
+    "MAE": 0.37589428350118065,
+    "RMSE": 0.7865714616780273,
+    "R2": 0.4717141379030405,
+    "coverage": 0.6808510638297872,
+    "interval_width": 0.7987621426582336,
+    "crossings": 0,
+    "pinball": 0.13959415534016478
+  },
+  {
+    "config": "Refit_Compact",
+    "seed": 44,
+    "best_epoch": 36,
+    "checkpoint": "D:\\CropYield-TFT\\models\\v2\\phase15b\\20261223_095954_537172\\Refit_Compact\\seed44\\fixed.ckpt",
+    "MAE": 0.41021208624710165,
+    "RMSE": 0.8210777248436371,
+    "R2": 0.4243464885705437,
+    "coverage": 0.5531914893617021,
+    "interval_width": 0.7325823903083801,
+    "crossings": 0,
+    "pinball": 0.15324852952450738
+  }
+]

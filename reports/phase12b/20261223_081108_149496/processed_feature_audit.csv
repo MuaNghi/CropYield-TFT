@@ -1,0 +1,19 @@
+﻿feature,missing,minus_one_count,zero_count,proposed_role
+lat,0,0,0,mapping_requires_verification
+lon,0,0,0,mapping_requires_verification
+mua_vu_encoded,0,0,390,mapping_requires_verification
+nam_offset,0,0,26,mapping_requires_verification
+tổng số giờ nắng,0,0,0,weather_window_requires_verification
+tổng lượng mưa,0,0,0,weather_window_requires_verification
+độ ẩm trung bình,0,0,0,weather_window_requires_verification
+nhiệt độ trung bình,0,0,0,weather_window_requires_verification
+dien_tich,0,0,11,availability_requires_verification
+dien_tich_lag1_ss,0,26,11,reconstruct_from_raw
+dien_tich_lag2_ss,0,52,11,reconstruct_from_raw
+dien_tich_roll2_ss,0,26,9,reconstruct_from_raw
+dien_tich_cross,0,13,11,reconstruct_from_raw
+nang_suat_lag1_ss,0,26,11,excluded_v1_protocol
+nang_suat_lag2_ss,0,52,11,excluded_v1_protocol
+nang_suat_roll2_ss,0,26,9,excluded_v1_protocol
+nang_suat_cross,0,13,11,excluded_v1_protocol
+nang_suat,0,0,11,target_candidate

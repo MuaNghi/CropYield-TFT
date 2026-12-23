@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "D:\CropYield-TFT\scripts\phase15b_tune_tft_v2.py", line 122, in <module>
+    try: main()
+         ^^^^^^
+  File "D:\CropYield-TFT\scripts\phase15b_tune_tft_v2.py", line 107, in main
+    p,row=fit(ds,vd,yv,'Refit_'+winner,seed,configs[winner],epochs); preds.append(p); seeds.append(row)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CropYield-TFT\scripts\phase15b_tune_tft_v2.py", line 75, in fit
+    trainer.fit(model,tl)
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\trainer\trainer.py", line 561, in fit
+    call._call_and_handle_interrupt(
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\trainer\call.py", line 48, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\trainer\trainer.py", line 599, in _fit_impl
+    self._run(model, ckpt_path=ckpt_path)
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\trainer\trainer.py", line 988, in _run
+    self.strategy.setup(self)
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\strategies\strategy.py", line 159, in setup
+    self.setup_optimizers(trainer)
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\strategies\strategy.py", line 139, in setup_optimizers
+    self.optimizers, self.lr_scheduler_configs = _init_optimizers_and_lr_schedulers(self.lightning_module)
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\core\optimizer.py", line 190, in _init_optimizers_and_lr_schedulers
+    _configure_schedulers_automatic_opt(lr_schedulers, monitor)
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\core\optimizer.py", line 266, in _configure_schedulers_automatic_opt
+    raise MisconfigurationException(
+lightning.fabric.utilities.exceptions.MisconfigurationException: The lr scheduler dict must have the key "scheduler" with its item being an lr scheduler

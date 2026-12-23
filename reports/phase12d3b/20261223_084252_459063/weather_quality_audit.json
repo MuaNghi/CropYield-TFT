@@ -1,0 +1,10 @@
+{
+  "duplicate_point_dates": 0,
+  "negative_rainfall": 0,
+  "negative_solar": 0,
+  "negative_wind": 0,
+  "humidity_outside_range": 0,
+  "root_wetness_outside_range": 0,
+  "temperature_min_above_max": 0,
+  "temperature_mean_outside_range": 0
+}

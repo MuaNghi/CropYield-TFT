@@ -1,0 +1,42 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5c\\20261223_090119_328447\\label_coverage.csv",
+    "bytes": 265,
+    "sha256": "54f203e580644323029deb1427a016d5d6d563556e4382365c6568e72644eb90"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5c\\20261223_090119_328447\\nso_metadata_recovered.csv",
+    "bytes": 2979,
+    "sha256": "21f905bfec92dbdf1215930da42f704e9dfcdd85664ac00daf8662e6b6b341c5"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5c\\20261223_090119_328447\\REPORT_TO_CHATGPT.txt",
+    "bytes": 8300,
+    "sha256": "e4be4b3036626e4fb0ff178aa7596073645abcf7c161cb89570de51790bb5ae9"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5c\\20261223_090119_328447\\summary.json",
+    "bytes": 815,
+    "sha256": "1e3a7098d42e4d08135781d9f17cef93b62699bc85c0f19a4b22f8bd5a72cafa"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5c\\20261223_090119_328447\\unverified_labels.csv",
+    "bytes": 2245,
+    "sha256": "d148831f15f6d91325b76e6688bd266a499cd168cbc744aa12d409086d57faaa"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5c\\20261223_090119_328447\\v1_window_context.txt",
+    "bytes": 11595,
+    "sha256": "51aeea1bb1730abda5c9e2ff2309612b89f4cc94e454ea3ab4e395f476fcdd82"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5c\\20261223_090119_328447\\v2_candidate_contract.json",
+    "bytes": 1050,
+    "sha256": "d91db12e8a0dfb7a9359c10ef1056f2e33d57d2870a8279c1ee6d2629831df99"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_harmonized\\20261223_090119_328447\\mekong_harmonized_candidate.csv",
+    "bytes": 354312,
+    "sha256": "8d9675d692ca43e659870405856b5e2d3c2697ba895d15d7b770518d2474c129"
+  }
+]

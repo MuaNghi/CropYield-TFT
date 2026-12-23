@@ -1,0 +1,51 @@
+{
+  "phase": "16B_V2_EVALUATION",
+  "mode": "test",
+  "models": 20,
+  "complete": true,
+  "training_performed": false,
+  "test_metrics_computed": true,
+  "registry_sha256": "215bd32966c560831ba4d0f59d7d2c8f5855d000ffd6b1036c3857218e332668",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase16b\\20261223_120249_668832"
+}
+
+                    model evaluation_set region  samples      MAE     RMSE        R2      MAPE      WAPE      bias  coverage  interval_width  crossings  pinball
+                      GRU        matched    all      142 0.238978 0.416951  0.785853  4.563146  3.896656  0.037874       NaN             NaN        NaN      NaN
+                     LSTM        matched    all      142 0.253447 0.438149  0.763525  4.847465  4.132587  0.045845       NaN             NaN        NaN      NaN
+              TFT_Compact        matched    all      142 0.286149 0.404297  0.798654  5.084253  4.665809 -0.126671  0.704225        0.788937        0.0 0.097578
+TFT_031157_No_Cultivation        matched    all      142 0.293793 0.451779  0.748584  5.345192  4.790455 -0.092162  0.626761        0.567329        0.0 0.105123
+                 TFT_Full        matched    all      142 0.294161 0.441870  0.759492  5.403945  4.796457 -0.112808  0.605634        0.620259        0.0 0.100848
+       TFT_905371_No_Soil        matched    all      142 0.299515 0.458017  0.741592  5.436228  4.883746 -0.065804  0.598592        0.584087        0.0 0.103767
+    TFT_717081_No_Weather        matched    all      142 0.300780 0.463828  0.734994  5.460005  4.904372 -0.094030  0.669014        0.788170        0.0 0.106345
+    Ridge_history_matched        matched    all      142 0.329041 0.462882  0.736074  5.888233  5.365195  0.184513       NaN             NaN        NaN      NaN
+    Ridge_current_matched        matched    all      142 0.393455 0.520537  0.666231  7.053336  6.415501  0.234700       NaN             NaN        NaN      NaN
+            Ridge_reduced        matched    all      142 0.396726 0.526870  0.658061  7.153571  6.468827  0.214152       NaN             NaN        NaN      NaN
+               Ridge_full        matched    all      142 0.422244 0.550175  0.627142  7.593913  6.884920  0.249632       NaN             NaN        NaN      NaN
+             XGBoost_full        matched    all      142 0.450788 0.577135  0.589705  7.629385  7.350334 -0.332640       NaN             NaN        NaN      NaN
+          XGBoost_reduced        matched    all      142 0.450850 0.580390  0.585064  7.602196  7.351342 -0.338448       NaN             NaN        NaN      NaN
+           Ridge_calendar        matched    all      142 0.502068 0.677335  0.434869  9.191630  8.186482  0.422434       NaN             NaN        NaN      NaN
+LinearRegression_calendar        matched    all      142 0.511014 0.683108  0.425195  9.228914  8.332361  0.431895       NaN             NaN        NaN      NaN
+     RandomForest_reduced        matched    all      142 0.537555 0.657921  0.466801  8.859624  8.765125 -0.433364       NaN             NaN        NaN      NaN
+        RandomForest_full        matched    all      142 0.542753 0.664916  0.455403  8.945308  8.849883 -0.437905       NaN             NaN        NaN      NaN
+       ProvinceSeasonMean        matched    all      142 0.686788 0.888704  0.027126 11.627250 11.198450 -0.572000       NaN             NaN        NaN      NaN
+               SeasonMean        matched    all      142 0.812598 0.976720 -0.175119 13.333145 13.249836 -0.586312       NaN             NaN        NaN      NaN
+               GlobalMean        matched    all      142 0.930236 1.149598 -0.627921 14.505463 15.167994 -0.713973       NaN             NaN        NaN      NaN
+            Ridge_reduced        tabular    all      144 0.396175 0.524921  0.655834  7.135059  6.459671  0.206219       NaN             NaN        NaN      NaN
+               Ridge_full        tabular    all      144 0.422566 0.549097  0.623402  7.589468  6.889972  0.239979       NaN             NaN        NaN      NaN
+          XGBoost_reduced        tabular    all      144 0.447116 0.576929  0.584258  7.538075  7.290272 -0.331218       NaN             NaN        NaN      NaN
+             XGBoost_full        tabular    all      144 0.448692 0.574664  0.587515  7.591711  7.315970 -0.323855       NaN             NaN        NaN      NaN
+           Ridge_calendar        tabular    all      144 0.498099 0.673105  0.434093  9.112933  8.121549  0.419571       NaN             NaN        NaN      NaN
+LinearRegression_calendar        tabular    all      144 0.504294 0.678362  0.425219  9.106935  8.222559  0.426273       NaN             NaN        NaN      NaN
+     RandomForest_reduced        tabular    all      144 0.534092 0.654875  0.464330  8.802347  8.708419 -0.423342       NaN             NaN        NaN      NaN
+        RandomForest_full        tabular    all      144 0.538736 0.661034  0.454208  8.878586  8.784139 -0.430639       NaN             NaN        NaN      NaN
+       ProvinceSeasonMean        tabular    all      144 0.714066 0.936206 -0.094769 12.064806 11.642908 -0.600871       NaN             NaN        NaN      NaN
+               SeasonMean        tabular    all      144 0.804210 0.970258 -0.175857 13.194961 13.112713 -0.581067       NaN             NaN        NaN      NaN
+               GlobalMean        tabular    all      144 0.927398 1.144815 -0.637007 14.467912 15.121303 -0.714138       NaN             NaN        NaN      NaN
+
+TFT FULL REGIONAL
+   model evaluation_set          region  samples      MAE     RMSE       R2     MAPE     WAPE      bias  coverage  interval_width  crossings  pinball
+TFT_Full        matched             all      142 0.294161 0.441870 0.759492 5.403945 4.796457 -0.112808  0.605634        0.620259        0.0 0.100848
+TFT_Full        matched    mekong_delta       76 0.295801 0.360093 0.850331 4.803694 4.714454 -0.191821  0.552632        0.649190        0.0 0.097353
+TFT_Full        matched red_river_delta       66 0.292273 0.520353 0.612880 6.095142 4.895698 -0.021823  0.666667        0.586944        0.0 0.104872
+
+STATUS: V2 TEST COMPLETE

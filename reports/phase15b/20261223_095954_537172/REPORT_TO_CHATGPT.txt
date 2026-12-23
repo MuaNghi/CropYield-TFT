@@ -1,0 +1,26 @@
+{
+  "phase": "15B_V2_TFT_TUNING",
+  "inner_train_samples": 547,
+  "inner_validation_samples": 94,
+  "outer_train_samples": 641,
+  "outer_validation_samples": 94,
+  "winner": "Compact",
+  "fixed_refit_epochs": 36,
+  "runs": 12,
+  "recovered_inner_runs": 9,
+  "new_refit_runs": 3,
+  "source_tuning_run": "20261223_093219_527554",
+  "refit_scheduler_disabled": true,
+  "target_history_used": false,
+  "test_metrics_computed": false,
+  "protected_files_verified": 78,
+  "complete": true,
+  "model_path": "D:\\CropYield-TFT\\models\\v2\\phase15b\\20261223_095954_537172",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase15b\\20261223_095954_537172"
+}\n\nINNER RANKING\n     config      MAE     RMSE       R2  coverage  interval_width  crossings  pinball
+    Compact 0.207564 0.263974 0.891262  0.829787        0.756559          0 0.068362
+Regularized 0.218680 0.268940 0.887133  0.861702        0.795195          0 0.069010
+       Base 0.220323 0.277432 0.879893  0.904255        0.907359          0 0.070504\n\nOUTER VALIDATION\n         region  samples      MAE     RMSE       R2  coverage  interval_width  crossings  pinball
+            all       94 0.358430 0.772491 0.490458  0.659574        0.764569          0 0.133831
+   mekong_delta       50 0.479550 1.017591 0.451895  0.560000        0.762273          0 0.183912
+red_river_delta       44 0.220793 0.313311 0.717355  0.772727        0.767177          0 0.076922

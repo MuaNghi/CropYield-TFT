@@ -1,0 +1,4 @@
+﻿kaggle_season,reference_group,kaggle_rows,comparable_yield_rows,mean_absolute_yield_difference,median_absolute_yield_difference,maximum_yield_difference,within_0_15_t_ha,above_0_15_t_ha,area_comparable_rows,area_equal_rows,production_comparable_rows,production_equal_rows
+dong_xuan,V06_16/V06_17/V06_18,390,355,0.0027750842023511503,0.0024476110645430538,0.10818181818181838,355,0,355,355,355,355
+he_thu-thu_dong,V06_19/V06_20/V06_21,390,368,0.002550091469009869,0.0023724381906922165,0.01625000000000032,368,0,368,368,368,368
+he_thu-thu_dong,V06_22/V06_23/V06_24,390,255,0.8688055352806712,0.7374601487778962,3.6539229249011855,25,230,255,0,255,1

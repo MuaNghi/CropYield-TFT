@@ -1,0 +1,42 @@
+{
+  "variant": "No_Soil",
+  "static_features": [],
+  "dynamic_features": [
+    "year",
+    "weather_days",
+    "temp_mean",
+    "temp_std",
+    "temp_max",
+    "temp_min",
+    "humidity_mean",
+    "humidity_std",
+    "rainfall_total",
+    "rainfall_mean",
+    "rain_days",
+    "solar_mean",
+    "solar_total",
+    "wind_mean",
+    "wind_max",
+    "root_wetness_mean",
+    "root_wetness_min",
+    "area_lag2_ha"
+  ],
+  "phase": "15C_V2_ABLATION",
+  "train_samples": 641,
+  "validation_samples": 94,
+  "runs": 3,
+  "encoder_length": 3,
+  "decoder_length": 1,
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "target_history_used": false,
+  "validation_group_ids_registered_for_indexing_only": true,
+  "test_metrics_computed": false,
+  "protected_files_verified": 87,
+  "complete": true,
+  "model_path": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_101623_905371_No_Soil",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_101623_905371_No_Soil"
+}

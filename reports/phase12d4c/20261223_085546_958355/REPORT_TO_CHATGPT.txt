@@ -1,0 +1,39 @@
+{
+  "phase": "12D4C_SOIL_SENSITIVITY",
+  "rasters_verified": 6,
+  "provinces_replayed": 13,
+  "pixel_counts_reproduced": true,
+  "sensitivity_rows": 20,
+  "can_tho_max_relative_change_pct": 7.326448386051029,
+  "all_max_relative_change_pct": 7.326448386051029,
+  "ph_imputation": false,
+  "original_features_modified": false,
+  "quality_threshold_changed": false,
+  "soil_exception_approved": false,
+  "integration_approved": false,
+  "training_approved": false,
+  "complete": true
+}
+
+SENSITIVITY RESULTS
+  province variable  strict_pixels  extra_ph_zero_pixels  strict_mean  expanded_mean  ph_zero_group_mean  absolute_change  relative_change_pct
+   Cần Thơ      soc          20011                  1582    25.928065      24.028458            0.000000         1.899606             7.326448
+   Cần Thơ nitrogen          20011                  1582     2.742700       2.719057            2.419994         0.023643             0.862029
+   Cần Thơ     clay          20011                  1582    36.227850      36.243982           36.448040         0.016132             0.044530
+   Cần Thơ     sand          20011                  1582    22.915816      22.920882           22.984956         0.005065             0.022105
+   Cần Thơ     silt          20011                  1582    40.856839      40.835507           40.565676         0.021332             0.052211
+Kiên Giang      soc          97463                   472    30.451645      30.304883            0.000000         0.146762             0.481952
+Kiên Giang nitrogen          97463                   472     3.000097       2.999100            2.793093         0.000998             0.033254
+Kiên Giang     clay          97463                   472    35.678182      35.699654           40.133263         0.021471             0.060181
+Kiên Giang     sand          97463                   472    27.475307      27.456923           23.661017         0.018383             0.066908
+Kiên Giang     silt          97463                   472    36.846509      36.843429           36.207415         0.003080             0.008359
+   Long An      soc          69733                   647    25.040241      24.810047            0.000000         0.230194             0.919295
+   Long An nitrogen          69733                   647     2.596339       2.597591            2.732488         0.001252             0.048207
+   Long An     clay          69733                   647    39.572634      39.534616           35.437094         0.038018             0.096071
+   Long An     sand          69733                   647    20.085238      20.105507           22.290108         0.020269             0.100916
+   Long An     silt          69733                   647    40.342238      40.360011           42.275580         0.017773             0.044056
+ Đồng Tháp      soc          51036                   528    24.279738      24.031121            0.000000         0.248617             1.023970
+ Đồng Tháp nitrogen          51036                   528     2.375889       2.376804            2.465246         0.000915             0.038512
+ Đồng Tháp     clay          51036                   528    37.424978      37.436015           38.502841         0.011037             0.029491
+ Đồng Tháp     sand          51036                   528    20.256948      20.242353           18.831629         0.014595             0.072049
+ Đồng Tháp     silt          51036                   528    42.318136      42.321641           42.660417         0.003505             0.008282

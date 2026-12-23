@@ -1,0 +1,38 @@
+[
+  {
+    "table": "V06_16",
+    "repository_file": "tables/V06_16.parquet",
+    "local_file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_16.parquet",
+    "sha256": "51b84b61ae79b996c8c20c2829568b8da13ac31897eeffd238445d1370fd6ff6"
+  },
+  {
+    "table": "V06_17",
+    "repository_file": "tables/V06_17.parquet",
+    "local_file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_17.parquet",
+    "sha256": "b405b5c7bb0c8e767b0efc3c28c6ccc11968f037d0fcac8c088b758aa513ba34"
+  },
+  {
+    "table": "V06_18",
+    "repository_file": "tables/V06_18.parquet",
+    "local_file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_18.parquet",
+    "sha256": "6699798facb65b7aa52f96ba2d9714ad910a6570031ed83cf73b940a39797256"
+  },
+  {
+    "table": "V06_22",
+    "repository_file": "tables/V06_22.parquet",
+    "local_file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_22.parquet",
+    "sha256": "09236bc64f3e3c0781020df9eb5a65ddaf5b06d3f5f7fe25aa3d03bbd72ad6dc"
+  },
+  {
+    "table": "V06_23",
+    "repository_file": "tables/V06_23.parquet",
+    "local_file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_23.parquet",
+    "sha256": "70b5b501ad4f1f75d08f4b2a1ec83770f077558172b81afc53a49da6af133e91"
+  },
+  {
+    "table": "V06_24",
+    "repository_file": "tables/V06_24.parquet",
+    "local_file": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496\\V06_24.parquet",
+    "sha256": "774bac82efc79a9a9827c487de6e953d26aa5d46462af474bb9240b6aa331945"
+  }
+]

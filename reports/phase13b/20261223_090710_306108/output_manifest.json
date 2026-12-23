@@ -1,0 +1,37 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase13b\\20261223_090710_306108\\experiment_protocol_v2_candidate.json",
+    "bytes": 1607,
+    "sha256": "e349ae83a82e2f543de84883465089ce6e5fb295284303bf47ae985739b22f72"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase13b\\20261223_090710_306108\\REPORT_TO_CHATGPT.txt",
+    "bytes": 3573,
+    "sha256": "441db8ee9d2b65c31b14916de959c8bde4aafc488e0760c7648721c6cbd3b722"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase13b\\20261223_090710_306108\\summary.json",
+    "bytes": 1054,
+    "sha256": "295ea99746d182d1da751484da5a7dc0505966a7a992f15f04ab4ea26bcd8b3d"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase13b\\20261223_090710_306108\\train_numeric_statistics.csv",
+    "bytes": 3171,
+    "sha256": "d459260211e5441397800c4d1e2c4d2b8b1e32665209f71f9eb5780aa592c77a"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase13b\\20261223_090710_306108\\train_regional_statistics.csv",
+    "bytes": 304,
+    "sha256": "9a3138a13f418a7d34fbcbe12131898d24ec8c573c946e2f250f48cdb389e345"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase13b\\20261223_090710_306108\\train_target_correlations.csv",
+    "bytes": 833,
+    "sha256": "9cf0b23000f7649862c64094a865f1483ca39b2b34cea56753c81623d3b4e9b7"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase13b\\20261223_090710_306108\\v1_area_unit_evidence.txt",
+    "bytes": 1085,
+    "sha256": "2671a5676f9b063fb05900819fef7359a0da2c011f9edcfe5ef3a849ace9c5cf"
+  }
+]

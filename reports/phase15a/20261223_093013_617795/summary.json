@@ -1,0 +1,22 @@
+{
+  "phase": "15A_V2_TFT_REPLAY_XAI",
+  "complete": true,
+  "replay_max_diff": 2.3730468790006398e-07,
+  "label_checks": [
+    {
+      "seed": 42,
+      "label_perturbation_max_diff": 0.0
+    },
+    {
+      "seed": 43,
+      "label_perturbation_max_diff": 0.0
+    },
+    {
+      "seed": 44,
+      "label_perturbation_max_diff": 0.0
+    }
+  ],
+  "protected_files_verified": 23,
+  "test_metrics_computed": false,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase15a\\20261223_093013_617795"
+}

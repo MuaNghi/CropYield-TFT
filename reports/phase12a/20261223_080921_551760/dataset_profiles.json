@@ -1,0 +1,51 @@
+[
+  {
+    "file": "processed_mekong_delta_rice.csv",
+    "relative_path": "processed_mekong_delta_rice.csv",
+    "rows": 780,
+    "columns_count": 18,
+    "columns": [
+      "lat",
+      "lon",
+      "mua_vu_encoded",
+      "nam_offset",
+      "tổng số giờ nắng",
+      "tổng lượng mưa",
+      "độ ẩm trung bình",
+      "nhiệt độ trung bình",
+      "dien_tich",
+      "dien_tich_lag1_ss",
+      "dien_tich_lag2_ss",
+      "dien_tich_roll2_ss",
+      "dien_tich_cross",
+      "nang_suat_lag1_ss",
+      "nang_suat_lag2_ss",
+      "nang_suat_roll2_ss",
+      "nang_suat_cross",
+      "nang_suat"
+    ],
+    "missing_cells": 0,
+    "duplicate_rows": 0,
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw_mekong_delta_rice.csv",
+    "relative_path": "raw_mekong_delta_rice.csv",
+    "rows": 780,
+    "columns_count": 9,
+    "columns": [
+      "tinh_thanh",
+      "nam",
+      "mua_vu",
+      "dien_tich",
+      "san_luong",
+      "tổng số giờ nắng",
+      "tổng lượng mưa",
+      "độ ẩm trung bình",
+      "nhiệt độ trung bình"
+    ],
+    "missing_cells": 62,
+    "duplicate_rows": 0,
+    "encoding": "utf-8-sig"
+  }
+]

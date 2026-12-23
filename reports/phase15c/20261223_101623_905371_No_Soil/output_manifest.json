@@ -1,0 +1,52 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_101623_905371_No_Soil\\model_registry.json",
+    "bytes": 1206,
+    "sha256": "949453bd865c4adecefff6d92e9b4c1616cc29f682e6fba11affe18dcfe64d30"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_101623_905371_No_Soil\\REPORT_TO_CHATGPT.txt",
+    "bytes": 1809,
+    "sha256": "9191da99fa7e04dd72778ab52f06b54b9564f47808d6517ecd35075fe3b95059"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_101623_905371_No_Soil\\seed_metrics.csv",
+    "bytes": 718,
+    "sha256": "e47768b7400d7a66fa5cbea83170a5726c3d04a22ce878c08b4c1b9eda77767c"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_101623_905371_No_Soil\\summary.json",
+    "bytes": 1007,
+    "sha256": "760bfa5a44a5cda9f9ac2ff6cdfc1b01141564081b7cad02c0fd8306a1e74486"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_101623_905371_No_Soil\\validation_metrics.csv",
+    "bytes": 455,
+    "sha256": "6a7302d790145b609fac101e7ae15d4f92e0de6e560b1ccd3f704414cfe86c7e"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_101623_905371_No_Soil\\validation_predictions.csv",
+    "bytes": 9865,
+    "sha256": "bc55ef35f731e4aedb2adda21d6ae64aa77f2c1f53f95911010055134a7979a3"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_101623_905371_No_Soil\\dataset_parameters.pt",
+    "bytes": 100733,
+    "sha256": "dd6463bb8f6d2dd6367852d644b3d017b5f9e7ae8ecfeb9d251f13cf64968d93"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_101623_905371_No_Soil\\seed42\\best.ckpt",
+    "bytes": 1312790,
+    "sha256": "d2eeadf4a1090ef04d1ba58ba1c15a6e23d2f078f67cf4f4390cfd6ecaad9669"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_101623_905371_No_Soil\\seed43\\best.ckpt",
+    "bytes": 1312790,
+    "sha256": "8fc5d0dbc8459b8242af42296d9914c5a3ad46c547774c7880c7ef159009235a"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_101623_905371_No_Soil\\seed44\\best.ckpt",
+    "bytes": 1312790,
+    "sha256": "e22de959282182ed55364b32db1669eebfffc0cb1e9d0255eb74bb250f7cb91f"
+  }
+]

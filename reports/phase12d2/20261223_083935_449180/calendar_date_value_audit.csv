@@ -1,0 +1,7 @@
+﻿field,records,missing,numeric,integer_1_to_366,numeric_min,numeric_max,unique_raw_values,date_encoding_verified
+plant_st_raw,39,0,39,39,79.0,298.0,140|298|79,False
+plant_pk_raw,39,0,39,39,91.0,322.0,161.0|322.0|91.0,False
+plant_end_raw,39,0,39,39,100.0,329.0,100|181|329,False
+harv_st_raw,39,0,39,39,53.0,260.0,199|260|53,False
+harv_pk_raw,39,0,39,39,53.0,273.0,212|273|53,False
+harv_end_raw,39,0,39,39,84.0,281.0,220|281|84,False

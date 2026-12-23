@@ -1,0 +1,52 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase14c\\20261223_091917_308139\\model_registry.json",
+    "bytes": 1182,
+    "sha256": "bacdfcb78bf59412e7a4bd13707536f3ce893a5f92d99618a692b282df35c91d"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase14c\\20261223_091917_308139\\REPORT_TO_CHATGPT.txt",
+    "bytes": 1352,
+    "sha256": "86d016c6f1bd12fb2e5a514a536d7136bdb33a9ccc19b807fbd1ff838a0ef52d"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase14c\\20261223_091917_308139\\seed_metrics.csv",
+    "bytes": 694,
+    "sha256": "5964cb9f10fdeb5826d41db5a73bf9838860c2a2e83a7456ec6d9d824a5c7e3c"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase14c\\20261223_091917_308139\\summary.json",
+    "bytes": 550,
+    "sha256": "c9cd5cae656f81e9537926bf903e826eee3ef5c9aa8fa2029a957f8f1b56f77b"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase14c\\20261223_091917_308139\\validation_metrics.csv",
+    "bytes": 452,
+    "sha256": "1a00bd5e0e7c51fbf0ef3f079b6d657e2b145b1a5f8e9476ceff176dd5fc99a6"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase14c\\20261223_091917_308139\\validation_predictions.csv",
+    "bytes": 9849,
+    "sha256": "dfc3687e13741c7ee6136fe8546ec977255e7090b57e323d23b40645dac40daa"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase14c\\20261223_091917_308139\\dataset_parameters.pt",
+    "bytes": 103933,
+    "sha256": "700bd4186c08b1779c95fe8e2030f25cd8f13e30f17f339c0efa040ec8dbe3b9"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase14c\\20261223_091917_308139\\seed42\\best.ckpt",
+    "bytes": 1461726,
+    "sha256": "b92085b290894f850baa3c91f82e5f311d42aa7856cb21ab3a74772bcbc85699"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase14c\\20261223_091917_308139\\seed43\\best.ckpt",
+    "bytes": 1461726,
+    "sha256": "a7fee62d8428f2d21febd10933877bbc374a80ddf0e1144144a2b9ca01276158"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase14c\\20261223_091917_308139\\seed44\\best.ckpt",
+    "bytes": 1461726,
+    "sha256": "6f4ab0e7933ef82a5b767a911d8452d3aca18719eb65fe4f0ca5defb8cb721c8"
+  }
+]

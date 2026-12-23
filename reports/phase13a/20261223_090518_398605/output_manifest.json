@@ -1,0 +1,67 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase13a\\20261223_090518_398605\\dataset_coverage.csv",
+    "bytes": 334,
+    "sha256": "7dbec85a2e7936f32dc174a308433452627f881fb09f97667a66ac88fbfb7e0d"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase13a\\20261223_090518_398605\\incomplete_feature_rows.csv",
+    "bytes": 5307,
+    "sha256": "130c8c04ebfa9332c3e793d2a0d3c4ac020b18e8592e4da3e99f53c5c30feb84"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase13a\\20261223_090518_398605\\REPORT_TO_CHATGPT.txt",
+    "bytes": 2351,
+    "sha256": "7d251630a5a6f20866142726099b7d5d6fe03f07edd14b736cd4b113a19e91bb"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase13a\\20261223_090518_398605\\summary.json",
+    "bytes": 1152,
+    "sha256": "fddf59a7e57b73b8eca6892ae2ffff9aca1256efd08e8e07af9d9b40264e086e"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\integrated_v2\\20261223_090518_398605\\feature_schema_v2_candidate.json",
+    "bytes": 1244,
+    "sha256": "eced22f394aa54d56cb1ab720349a46664fabfc20509f2b04831c86d69957ee5"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\integrated_v2\\20261223_090518_398605\\integrated_panel_candidate.csv",
+    "bytes": 538781,
+    "sha256": "bd86ac908092fbad8eefc1303ed8a62d2aaed8cbd7ed7cd3469eb0a2ddae4b75"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\integrated_v2\\20261223_090518_398605\\tabular_test_candidate.csv",
+    "bytes": 61992,
+    "sha256": "e5af076c6706757f6da36f92f65ebf96049c23a09b19b5dd60c1dffb19e33245"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\integrated_v2\\20261223_090518_398605\\tabular_train_candidate.csv",
+    "bytes": 340424,
+    "sha256": "716bf3865e825445930abe5510f4c65c035a6b1b41231e225a96df3d33392820"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\integrated_v2\\20261223_090518_398605\\tabular_validation_candidate.csv",
+    "bytes": 41594,
+    "sha256": "b260cddc6bdbea2adee118efe52c0325af824a605de938fadd9a7816ed2be7df"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\integrated_v2\\20261223_090518_398605\\temporal_test_manifest_candidate.csv",
+    "bytes": 24453,
+    "sha256": "ff72c74b994af528497e09b3e1b4d53cfac87139fefcd65f1dccf88528fb4c24"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\integrated_v2\\20261223_090518_398605\\temporal_train_manifest_candidate.csv",
+    "bytes": 110441,
+    "sha256": "c17c38ac65b9bae3501d6c2197cbe2741d2d3ce1f974b092ffd2ce8fbf661280"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\integrated_v2\\20261223_090518_398605\\temporal_validation_manifest_candidate.csv",
+    "bytes": 16813,
+    "sha256": "fb6dd1a06ab8be43d9b507d593a75cdd3082dd86880be48b1fc8f0601b072fbf"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\integrated_v2\\20261223_090518_398605\\temporal_window_manifest_candidate.csv",
+    "bytes": 151389,
+    "sha256": "3bfd5cfd3141cc5ad0b68bc13bb336120b94d10290f2dbfce417664b352e504b"
+  }
+]

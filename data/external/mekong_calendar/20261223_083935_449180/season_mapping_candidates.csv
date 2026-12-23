@@ -1,0 +1,27 @@
+﻿province,kaggle_season,candidate_riceatlas_slots,candidate_riceatlas_names,candidate_count,mapping_type,mapping_approved,weather_window_approved
+An Giang,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+An Giang,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Bạc Liêu,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Bạc Liêu,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Bến Tre,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Bến Tre,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Cà Mau,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Cà Mau,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Cần Thơ,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Cần Thơ,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Hậu Giang,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Hậu Giang,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Kiên Giang,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Kiên Giang,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Long An,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Long An,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Sóc Trăng,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Sóc Trăng,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Tiền Giang,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Tiền Giang,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Trà Vinh,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Trà Vinh,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Vĩnh Long,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Vĩnh Long,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False
+Đồng Tháp,dong_xuan,1,Winter-spring,1,provisional_name_equivalence,False,False
+Đồng Tháp,he_thu-thu_dong,2|3,Spring-summer|Summer-autumn,2,unverified_combined_season,False,False

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\CropYield-TFT\scripts\phase13a_integrate_v2.py", line 559, in <module>
+    main()
+  File "D:\CropYield-TFT\scripts\phase13a_integrate_v2.py", line 169, in main
+    require(
+  File "D:\CropYield-TFT\scripts\phase13a_integrate_v2.py", line 47, in require
+    raise RuntimeError(message)
+RuntimeError: V1 moisture name unresolved: mean. ['sample_id', 'split', 'province', 'season', 'year', 'weather_days', 'temp_mean', 'temp_std', 'temp_max', 'temp_min', 'humidity_mean', 'humidity_std', 'rainfall_total', 'rainfall_mean', 'rain_days', 'solar_mean', 'solar_total', 'wind_mean', 'wind_max', 'root_wetness_mean', 'root_wetness_min', 'area_lag2_ha', 'soil_ph', 'soil_soc_g_kg', 'soil_nitrogen_g_kg', 'soil_clay_pct', 'soil_sand_pct', 'soil_silt_pct', 'yield_ton_ha']

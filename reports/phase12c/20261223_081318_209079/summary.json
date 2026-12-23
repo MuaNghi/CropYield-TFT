@@ -1,0 +1,69 @@
+{
+  "phase": "12C_MEKONG_STANDARDIZATION",
+  "source_integrity_pass": true,
+  "rows": 780,
+  "provinces": 13,
+  "series": 26,
+  "first_year": 1995,
+  "last_year": 2024,
+  "available_target_candidates": 749,
+  "missing_targets": 31,
+  "target_review_required": 2,
+  "area_lag2_available": 697,
+  "candidate_windows": 679,
+  "strict_candidate_windows": 611,
+  "provisional_split": [
+    {
+      "proposed_split": "test",
+      "rows": 78,
+      "available_targets": 78,
+      "review_flags": 0,
+      "area_lag2_available": 78
+    },
+    {
+      "proposed_split": "train",
+      "rows": 650,
+      "available_targets": 619,
+      "review_flags": 1,
+      "area_lag2_available": 568
+    },
+    {
+      "proposed_split": "validation",
+      "rows": 52,
+      "available_targets": 52,
+      "review_flags": 1,
+      "area_lag2_available": 51
+    }
+  ],
+  "window_summary": [
+    {
+      "proposed_split": "test",
+      "candidate_windows": 78,
+      "strict_candidates": 76
+    },
+    {
+      "proposed_split": "train",
+      "candidate_windows": 549,
+      "strict_candidates": 486
+    },
+    {
+      "proposed_split": "validation",
+      "candidate_windows": 52,
+      "strict_candidates": 49
+    }
+  ],
+  "original_source_modified": false,
+  "v1_test_data_loaded": false,
+  "v1_model_modified": false,
+  "model_retraining": false,
+  "target_history_as_input": false,
+  "target_imputation": false,
+  "synthetic_features_created": false,
+  "weather_cutoff_verified": false,
+  "units_verified": false,
+  "integration_approved": false,
+  "training_approved": false,
+  "complete": true,
+  "data_path": "D:\\CropYield-TFT\\data\\external\\mekong_standardized\\20261223_081318_209079",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12c\\20261223_081318_209079"
+}

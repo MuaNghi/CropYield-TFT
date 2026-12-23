@@ -1,0 +1,213 @@
+{
+  "phase": "12D5C_HARMONIZATION_CONTRACT",
+  "rows": 780,
+  "target_available": 749,
+  "nso_numeric_match": 723,
+  "available_not_cross_verified": 26,
+  "missing_target": 31,
+  "extreme_targets_retained": 2,
+  "extreme_targets_nso_corroborated": 2,
+  "metadata_rows_recovered": 9,
+  "target_values_modified": false,
+  "area_unit_metadata_verified": false,
+  "forecast_cutoff_verified": false,
+  "weather_windows_built": false,
+  "soil_exception_approved": false,
+  "v1_model_modified": false,
+  "v1_test_features_loaded": false,
+  "training_approved": false,
+  "protected_files_verified": 15,
+  "complete": true,
+  "data_path": "D:\\CropYield-TFT\\data\\external\\mekong_harmonized\\20261223_090119_328447",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12d5c\\20261223_090119_328447"
+}
+
+NSO METADATA
+requested_code table_id                                                                                             title    source                                                                                                  parquet
+        V06_16   V06.16          Diện tích gieo trồng lúa đông xuân phân theo địa phương chia theo Tỉnh, thành phố và Năm html_form data/nso-gov-vn/raw/pxweb/vi/Nong-lam-nghiep-va-thuy-san__Nong-lam-nghiep-va-thuy-san__V06.16.px.parquet
+        V06_17   V06.17          Năng suất gieo trồng lúa đông xuân phân theo địa phương chia theo Tỉnh, thành phố và Năm html_form data/nso-gov-vn/raw/pxweb/vi/Nong-lam-nghiep-va-thuy-san__Nong-lam-nghiep-va-thuy-san__V06.17.px.parquet
+        V06_18   V06.18                     Sản lượng lúa đông xuân phân theo địa phương chia theo Tỉnh, thành phố và Năm html_form data/nso-gov-vn/raw/pxweb/vi/Nong-lam-nghiep-va-thuy-san__Nong-lam-nghiep-va-thuy-san__V06.18.px.parquet
+        V06_19   V06.19 Diện tích gieo trồng lúa hè thu và thu đông phân theo địa phương chia theo Tỉnh, thành phố và Năm html_form data/nso-gov-vn/raw/pxweb/vi/Nong-lam-nghiep-va-thuy-san__Nong-lam-nghiep-va-thuy-san__V06.19.px.parquet
+        V06_20   V06.20 Năng suất gieo trồng lúa hè thu và thu đông phân theo địa phương chia theo Tỉnh, thành phố và Năm html_form data/nso-gov-vn/raw/pxweb/vi/Nong-lam-nghiep-va-thuy-san__Nong-lam-nghiep-va-thuy-san__V06.20.px.parquet
+        V06_21   V06.21            Sản lượng lúa hè thu và thu đông phân theo địa phương chia theo Tỉnh, thành phố và Năm html_form data/nso-gov-vn/raw/pxweb/vi/Nong-lam-nghiep-va-thuy-san__Nong-lam-nghiep-va-thuy-san__V06.21.px.parquet
+        V06_22   V06.22                Diện tích gieo trồng lúa mùa phân theo địa phương chia theo Tỉnh, thành phố và Năm html_form data/nso-gov-vn/raw/pxweb/vi/Nong-lam-nghiep-va-thuy-san__Nong-lam-nghiep-va-thuy-san__V06.22.px.parquet
+        V06_23   V06.23                Năng suất gieo trồng lúa mùa phân theo địa phương chia theo Tỉnh, thành phố và Năm html_form data/nso-gov-vn/raw/pxweb/vi/Nong-lam-nghiep-va-thuy-san__Nong-lam-nghiep-va-thuy-san__V06.23.px.parquet
+        V06_24   V06.24                           Sản lượng lúa mùa phân theo địa phương chia theo Tỉnh, thành phố và Năm html_form data/nso-gov-vn/raw/pxweb/vi/Nong-lam-nghiep-va-thuy-san__Nong-lam-nghiep-va-thuy-san__V06.24.px.parquet
+
+LABEL COVERAGE
+         season        label_evidence_status  rows
+      dong_xuan available_not_cross_verified    13
+      dong_xuan               missing_target    22
+      dong_xuan            nso_numeric_match   355
+he_thu-thu_dong available_not_cross_verified    13
+he_thu-thu_dong               missing_target     9
+he_thu-thu_dong            nso_numeric_match   368
+
+UNVERIFIED LABELS BY YEAR
+year  season         
+2024  dong_xuan          13
+      he_thu-thu_dong    13
+
+V1 WINDOW RULES
+
+FILE: phase03b2_build_season_windows.py
+27: OUT_DIR.mkdir(parents=True, exist_ok=True)
+28: REPORT_DIR.mkdir(parents=True, exist_ok=True)
+29: 
+30: FORECAST_HORIZON = 30
+31: 
+32: KEYS = [
+33:     "province",
+36: ]
+37: 
+38: PARAMETERS = [
+39:     "T2M",
+40:     "T2M_MAX",
+41:     "T2M_MIN",
+42:     "RH2M",
+43:     "PRECTOTCORR",
+44:     "ALLSKY_SFC_SW_DWN",
+45:     "WS2M",
+46:     "GWETROOT",
+47: ]
+48: 
+49: PROVINCE_MAPPING = {
+72: 
+73: DATE_FIELDS = [
+74:     ("PLANT_ST", "plant_start_doy"),
+75:     ("PLANT_PK", "plant_peak_doy"),
+76:     ("PLANT_END", "plant_end_doy"),
+77:     ("HARV_ST", "harvest_start_doy"),
+78:     ("HARV_PK", "harvest_peak_doy"),
+79:     ("HARV_END", "harvest_end_doy")
+80: ]
+81: 
+500:         )
+501:     ]
+502: 
+503: windows["forecast_cutoff_date"] = (
+504:     windows["harvest_peak_reference_date"]
+505:     - pd.Timedelta(days=FORECAST_HORIZON)
+506: )
+507: 
+508: windows["forecast_horizon_days"] = (
+509:     FORECAST_HORIZON
+510: )
+511: 
+512: windows["expected_weather_days"] = (
+513: 
+514:     (
+515:         windows["forecast_cutoff_date"]
+516: 
+517:         - windows["plant_start_reference_date"]
+518:     ).dt.days + 1
+519: )
+520: 
+521: if (
+522:     windows["forecast_cutoff_date"]
+523:     < windows["plant_peak_reference_date"]
+524: ).any():
+525: 
+526:     raise RuntimeError(
+527:         "Forecast cutoff before peak planting."
+528:     )
+529: 
+530: if (
+531:     windows["forecast_cutoff_date"]
+532:     >= windows["harvest_start_reference_date"]
+533: ).any():
+534: 
+535:     raise RuntimeError(
+536:         "Forecast cutoff must precede "
+537:         "reference harvest start."
+538:     )
+539: 
+540: if (
+541:     windows["expected_weather_days"] <= 0
+542: ).any():
+543: 
+544:     raise RuntimeError(
+554: 
+555: 
+556: # ============================================================
+557: # 5. EXTRACT WEATHER BEFORE FORECAST CUTOFF
+558: # ============================================================
+559: 
+560: print("\n[4/7] Extracting weather sequences...")
+581:         "plant_start_reference_date"
+582:     ]
+583: 
+584:     cutoff = row[
+585:         "forecast_cutoff_date"
+586:     ]
+587: 
+588:     expected_dates = pd.date_range(
+589:         start,
+590:         cutoff,
+591:         freq="D"
+592:     )
+593: 
+632:         len(selected) + 1
+633:     )
+634: 
+635:     selected["forecast_cutoff_date"] = cutoff
+636: 
+637:     selected["days_to_forecast"] = (
+638:         cutoff - selected["date"]
+639:     ).dt.days
+640: 
+641:     if (selected["date"] > cutoff).any():
+642: 
+643:         raise RuntimeError(
+644:             "Future weather leakage detected."
+659:         "missing_dates": len(missing_dates),
+660:         "missing_weather_cells": missing_cells,
+661:         "future_weather_rows": int(
+662:             (selected["date"] > cutoff).sum()
+663:         )
+664:     })
+665: 
+695: future_rows = int(
+696:     (
+697:         sequences["date"]
+698:         > sequences["forecast_cutoff_date"]
+699:     ).sum()
+700: )
+701: 
+712: ].drop_duplicates().shape[0]
+713: 
+714: expected_daily_rows = int(
+715:     windows["expected_weather_days"].sum()
+716: )
+717: 
+718: key_comparison = yield_df[
+800:         "Winter-spring": "spring",
+801:         "Summer": "mua"
+802:     },
+803:     "forecast_horizon_days": FORECAST_HORIZON,
+804:     "forecast_origin": (
+805:         "End of day, 30 days before reference "
+806:         "peak harvest date."
+809:         "Reference planting start date."
+810:     ),
+811:     "weather_end": (
+812:         "Forecast cutoff date, inclusive."
+813:     ),
+814:     "actual_future_weather_used": False,
+815:     "riceatlas_is_annual_observed_calendar": False,
+838:     "weather_sequences": sequence_count,
+839:     "expected_daily_rows": expected_daily_rows,
+840:     "actual_daily_rows": len(sequences),
+841:     "forecast_horizon_days": FORECAST_HORIZON,
+842:     "minimum_sequence_days": int(
+843:         coverage["expected_days"].min()
+844:     ),
+897:     windows[
+898:         KEYS + [
+899:             "plant_start_reference_date",
+900:             "forecast_cutoff_date",
+901:             "harvest_peak_reference_date",
+902:             "expected_weather_days"
+903:         ]
+904:     ].head(10).to_string(index=False)
+905: )

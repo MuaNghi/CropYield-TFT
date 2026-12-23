@@ -1,0 +1,16 @@
+{
+  "phase": "16A_V2_REGISTRY_VERIFICATION",
+  "primary_model": "TFT_Full",
+  "configurations_verified": 20,
+  "registries_verified": 7,
+  "referenced_model_artifacts": 42,
+  "frozen_model_files_verified": 69,
+  "frozen_dataset_files_verified": 9,
+  "protected_files_verified": 104,
+  "registry_integrity_passed": true,
+  "checkpoint_inference_replay_performed": false,
+  "training_performed": false,
+  "test_metrics_computed": false,
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase16a\\20261223_115729_207228"
+}

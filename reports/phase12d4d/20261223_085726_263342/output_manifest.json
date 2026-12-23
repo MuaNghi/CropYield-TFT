@@ -1,0 +1,27 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4d\\20261223_085726_263342\\REPORT_TO_CHATGPT.txt",
+    "bytes": 1105,
+    "sha256": "fd15b0dabe9519b61ac6424f84acd36d3e7172bb03e8a1dec771cd58b2c10e22"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4d\\20261223_085726_263342\\soil_quality_register.csv",
+    "bytes": 3933,
+    "sha256": "11b84b4cffe4d4a58f03ffecc32274968eaa8eee9961b58a9cc2af0edb7f5729"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4d\\20261223_085726_263342\\soil_sensitivity.csv",
+    "bytes": 2492,
+    "sha256": "213d1d0e6bd17a23e0b696989b8ae15083e474b3aeacba2ab5c4da8b31b58422"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4d\\20261223_085726_263342\\summary.json",
+    "bytes": 1105,
+    "sha256": "fd15b0dabe9519b61ac6424f84acd36d3e7172bb03e8a1dec771cd58b2c10e22"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_soil_final\\20261223_085726_263342\\mekong_soil_static_features_candidate.csv",
+    "bytes": 2090,
+    "sha256": "c43629f7d33c5b457f6223408159b13d8498bb5ed6168857a9cb4f53659428cb"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "phase": "14C_V2_TFT",
+  "train_samples": 641,
+  "validation_samples": 94,
+  "runs": 3,
+  "encoder_length": 3,
+  "decoder_length": 1,
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "target_history_used": false,
+  "validation_group_ids_registered_for_indexing_only": true,
+  "test_metrics_computed": false,
+  "protected_files_verified": 55,
+  "complete": true,
+  "model_path": "D:\\CropYield-TFT\\models\\v2\\phase14c\\20261223_091917_308139",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase14c\\20261223_091917_308139"
+}
+
+VALIDATION METRICS
+         region  samples      MAE     RMSE       R2  coverage  interval_width  crossings  pinball
+            all       94 0.308602 0.731379 0.543250  0.712766        0.593279          0 0.117320
+   mekong_delta       50 0.434750 0.979110 0.492565  0.600000        0.564630          0 0.170089
+red_river_delta       44 0.165251 0.231070 0.846264  0.840909        0.625834          0 0.057354
+
+SEED METRICS
+ seed  parameters      MAE     RMSE       R2  coverage  interval_width  crossings  pinball
+   42       44018 0.279990 0.677674 0.607867  0.680851        0.479940          0 0.109098
+   43       44018 0.342691 0.769509 0.494385  0.585106        0.553777          0 0.131412
+   44       44018 0.345642 0.772418 0.490555  0.755319        0.746119          2 0.128229

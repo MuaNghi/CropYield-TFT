@@ -1,0 +1,7 @@
+﻿region,split,rows,available_targets,complete_features,tabular_candidates,temporal_candidates
+mekong_delta,test,78,78,78,78,76
+mekong_delta,train,650,619,568,566,487
+mekong_delta,validation,52,52,51,51,50
+red_river_delta,test,66,66,66,66,66
+red_river_delta,train,220,220,220,220,154
+red_river_delta,validation,44,44,44,44,44

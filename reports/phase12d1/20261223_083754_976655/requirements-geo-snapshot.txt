@@ -1,0 +1,15 @@
+﻿certifi==2026.11.20
+charset-normalizer==3.5.3
+geopandas==1.1.4
+idna==3.22
+numpy==1.26.4
+packaging==26.4
+pandas==2.2.3
+pyogrio==0.13.0
+pyproj==3.8.0
+python-dateutil==4.0.0
+pytz==2026.6
+requests==2.34.2
+shapely==2.2.0
+tzdata==2026.6
+urllib3==2.8.1

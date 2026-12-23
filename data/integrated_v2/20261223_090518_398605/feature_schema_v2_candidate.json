@@ -1,0 +1,51 @@
+{
+  "numeric_features": [
+    "year",
+    "weather_days",
+    "temp_mean",
+    "temp_std",
+    "temp_max",
+    "temp_min",
+    "humidity_mean",
+    "humidity_std",
+    "rainfall_total",
+    "rainfall_mean",
+    "rain_days",
+    "solar_mean",
+    "solar_total",
+    "wind_mean",
+    "wind_max",
+    "root_wetness_mean",
+    "root_wetness_min",
+    "area_lag2_ha",
+    "soil_ph",
+    "soil_soc_g_kg",
+    "soil_nitrogen_g_kg",
+    "soil_clay_pct",
+    "soil_sand_pct",
+    "soil_silt_pct"
+  ],
+  "categorical_features": [
+    "province",
+    "season",
+    "region"
+  ],
+  "target": "target_yield",
+  "target_unit_candidate": "tonne_per_hectare",
+  "encoder_length": 3,
+  "decoder_length": 1,
+  "target_history_allowed": false,
+  "moisture_feature_mapping": {
+    "soil_moisture_mean": "root_wetness_mean",
+    "soil_moisture_min": "root_wetness_min"
+  },
+  "current_area_allowed": false,
+  "current_production_allowed": false,
+  "audit_flags_allowed_as_features": false,
+  "area_conversion_candidate": 1000,
+  "area_unit_metadata_verified": false,
+  "combined_season_protocol_approved": false,
+  "soil_exception_approved": false,
+  "retrospective_evaluation": true,
+  "training_approved": false
+}

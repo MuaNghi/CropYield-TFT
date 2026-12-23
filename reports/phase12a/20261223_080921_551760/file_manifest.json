@@ -1,0 +1,12 @@
+[
+  {
+    "file": "processed_mekong_delta_rice.csv",
+    "size_bytes": 128275,
+    "sha256": "9dcbe489308f2965517ad2f598a0d9e63f0a0982bdc3d5b261f92be159a863f7"
+  },
+  {
+    "file": "raw_mekong_delta_rice.csv",
+    "size_bytes": 51953,
+    "sha256": "7bb25e58c3a6e1153e39b9480634a5ae0ab65fb07e46d822bb8cf1bdcf3a6f4a"
+  }
+]

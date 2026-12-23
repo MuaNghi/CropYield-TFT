@@ -1,0 +1,59 @@
+{
+  "phase": "12B_MEKONG_DATASET_AUDIT",
+  "source_integrity_pass": true,
+  "raw_rows": 780,
+  "processed_rows": 780,
+  "province_count": 13,
+  "provinces": [
+    "An Giang",
+    "Bạc Liêu",
+    "Bến Tre",
+    "Cà Mau",
+    "Cần Thơ",
+    "Hậu Giang",
+    "Kiên Giang",
+    "Long An",
+    "Sóc Trăng",
+    "Tiền Giang",
+    "Trà Vinh",
+    "Vĩnh Long",
+    "Đồng Tháp"
+  ],
+  "seasons": [
+    "dong_xuan",
+    "he_thu-thu_dong"
+  ],
+  "first_year": 1995,
+  "last_year": 2024,
+  "duplicate_key_rows": 0,
+  "processed_duplicate_key_rows": 0,
+  "area_missing": 31,
+  "production_missing": 31,
+  "both_target_fields_missing": 31,
+  "either_target_field_missing": 31,
+  "invalid_area_rows": 0,
+  "invalid_production_rows": 0,
+  "zero_production_rows": 0,
+  "valid_target_candidates": 749,
+  "yield_review_flags": 2,
+  "candidate_temporal_windows": 679,
+  "v1_schema_candidates": [
+    "D:\\CropYield-TFT\\data\\processed\\20261218_075710_601516\\feature_schema.json"
+  ],
+  "v1_test_data_loaded": false,
+  "dataset_modified": false,
+  "model_modified": false,
+  "model_retraining": false,
+  "integration_approved": false,
+  "integration_blockers": [
+    "Original area and production units not verified.",
+    "Original statistical sources not verified.",
+    "Raw and processed row mapping not verified.",
+    "Weather observation cutoff not verified.",
+    "Season calendars not harmonized.",
+    "Missing soil and weather features.",
+    "Dataset license and redistribution rights not verified."
+  ],
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12b\\20261223_081108_149496"
+}

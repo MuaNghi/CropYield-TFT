@@ -1,0 +1,11 @@
+{
+  "phase": "16B_V2_EVALUATION",
+  "mode": "replay",
+  "models": 20,
+  "complete": true,
+  "training_performed": false,
+  "test_metrics_computed": false,
+  "registry_sha256": "215bd32966c560831ba4d0f59d7d2c8f5855d000ffd6b1036c3857218e332668",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase16b\\20261223_120101_056765",
+  "max_replay_difference": 2.3837280238581116e-07
+}

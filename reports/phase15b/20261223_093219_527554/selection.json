@@ -1,0 +1,11 @@
+{
+  "config": "Compact",
+  "parameters": {
+    "hidden_size": 8,
+    "hidden_continuous_size": 4,
+    "attention_head_size": 2,
+    "dropout": 0.15
+  },
+  "fixed_refit_epochs": 36,
+  "selection_metric": "inner ensemble MAE"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_102706_031157_No_Cultivation\\model_registry.json",
+    "bytes": 1221,
+    "sha256": "a57eaf832469ab634693d20a1149378041c3e981b7298a57a8880761b5967786"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_102706_031157_No_Cultivation\\REPORT_TO_CHATGPT.txt",
+    "bytes": 1943,
+    "sha256": "7edbc2e60d12c6e159a0c49aacd5205afb7283f5af08c5647041e77af5629bfd"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_102706_031157_No_Cultivation\\seed_metrics.csv",
+    "bytes": 733,
+    "sha256": "07c5c33cf10c057fa6eddf845f8af1eed728d15a9d21eee7f3853a8bc52aff5c"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_102706_031157_No_Cultivation\\summary.json",
+    "bytes": 1141,
+    "sha256": "e80102bc5f92b1b32558663d18dd38210f32124c78a2ba4efbc3e58a0de20bf5"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_102706_031157_No_Cultivation\\validation_metrics.csv",
+    "bytes": 436,
+    "sha256": "b643a82d8549e9f6bcf70a3c026b732ccd8eec8be3fd377025647f74d8fb4a8d"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_102706_031157_No_Cultivation\\validation_predictions.csv",
+    "bytes": 9843,
+    "sha256": "7a0d03f6fd4e7c8b5fd0390fe3d12c0fb07fd42408b10e35757b49c8fbd535a5"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_102706_031157_No_Cultivation\\dataset_parameters.pt",
+    "bytes": 103421,
+    "sha256": "66fdef9cfc18e86ccd07a678fd11adb91702dc7dfc3afd70859bd95981cc19df"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_102706_031157_No_Cultivation\\seed42\\best.ckpt",
+    "bytes": 1414142,
+    "sha256": "bca473f170dfb4f2bf8f4a45cea883a0faabfcf22422c462950007673d995d70"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_102706_031157_No_Cultivation\\seed43\\best.ckpt",
+    "bytes": 1414142,
+    "sha256": "b760c3243f88321e32487c697a93bcfd18b9fa8ddeaf134c33aac9b7252765f0"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_102706_031157_No_Cultivation\\seed44\\best.ckpt",
+    "bytes": 1414142,
+    "sha256": "6cada6031d93227b213ca6e0a922891a2220b9c192976195c8db926cd5121cb3"
+  }
+]

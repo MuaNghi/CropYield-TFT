@@ -1,0 +1,42 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4a\\20261223_084817_238850\\mekong_soil_coordinate_candidates.csv",
+    "bytes": 1666,
+    "sha256": "bced6860b2f648e89c8f5b57cab5553202438661060538fc98d7443b4917ccaf"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4a\\20261223_084817_238850\\python_library_audit.csv",
+    "bytes": 193,
+    "sha256": "8a49ea3aee27c4bf2768940ce493cbe53aa2ef7c75347f3464cc3f0f30c18eb5"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4a\\20261223_084817_238850\\soil_resource_inventory.csv",
+    "bytes": 804,
+    "sha256": "5e3c92cbcffd398819404125b571226c794e3caf05a50c5792c1aa27d50f6c7a"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4a\\20261223_084817_238850\\summary.json",
+    "bytes": 930,
+    "sha256": "ab464ce41392f5e49abf6cc72bb301036a2a70d414ccebf52cfbc6614cb9ae91"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4a\\20261223_084817_238850\\v1_soil_configuration.csv",
+    "bytes": 3387,
+    "sha256": "cdbf0a735328dabd4bfedb0a5a9dbb5b9252c0a4ce3d238d5286480d49783173"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4a\\20261223_084817_238850\\v1_soil_previous_reports.json",
+    "bytes": 3546,
+    "sha256": "86caafacff085e58bb3ecd1581ddce26243662b5c8a3f8f164d56a9b474401ad"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4a\\20261223_084817_238850\\v1_soil_script_inventory.json",
+    "bytes": 883,
+    "sha256": "8d46beb2dfb6d5904ea9929cc69e521cc861739a7563b2e9193e3f48c1ea972a"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4a\\20261223_084817_238850\\v1_soil_source_context.txt",
+    "bytes": 28512,
+    "sha256": "c9f542f38b61ec7b70f5f6d8d132c973b86ce0dee2b97c05bce4083f6d31b4a3"
+  }
+]

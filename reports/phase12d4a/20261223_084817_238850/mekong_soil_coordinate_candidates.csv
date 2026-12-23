@@ -1,0 +1,14 @@
+﻿province,latitude,longitude,region,depth,statistic,coordinate_method,coordinate_approved
+An Giang,10.572849699953991,105.14469251252902,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Bạc Liêu,9.328213699802632,105.5321664067997,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Bến Tre,10.071517200208802,106.48577233861327,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Cà Mau,9.127478699582582,105.02939695061144,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Cần Thơ,10.124051699626506,105.516484425225,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Hậu Giang,9.788040699718778,105.63857389262594,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Kiên Giang,9.960293199921438,105.29486953877174,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Long An,10.713873699861551,106.12452152145556,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Sóc Trăng,9.590832699819517,105.9102527398344,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Tiền Giang,10.392938199988208,106.31877176030396,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Trà Vinh,9.805434699651954,106.28253599514888,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Vĩnh Long,10.106679699808438,105.98631030538787,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False
+Đồng Tháp,10.55447769988615,105.6530042985641,mekong_delta,5-15cm,mean,riceatlas_representative_point_unrounded,False

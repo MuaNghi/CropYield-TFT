@@ -1,0 +1,17 @@
+﻿candidate_feature,name_present_in_v1_source
+weather_days,True
+temp_mean,True
+temp_std,True
+temp_max,True
+temp_min,True
+humidity_mean,True
+humidity_std,True
+rainfall_total,True
+rainfall_mean,True
+rain_days,True
+solar_mean,True
+solar_total,True
+wind_mean,True
+wind_max,True
+soil_moisture_mean,False
+soil_moisture_min,False

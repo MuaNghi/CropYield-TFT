@@ -1,0 +1,35 @@
+{
+  "status": "staging_only",
+  "group_keys": [
+    "region",
+    "province",
+    "season"
+  ],
+  "time_key": "year",
+  "target_candidate": "yield_ratio_candidate",
+  "proposed_input_candidates": [
+    "region",
+    "province",
+    "season",
+    "year",
+    "temperature_original",
+    "humidity_original",
+    "rainfall_original",
+    "sunshine_hours_original",
+    "area_lag2_original"
+  ],
+  "forbidden_model_inputs": [
+    "production_original",
+    "area_original",
+    "yield_ratio_candidate",
+    "target_available",
+    "target_review_required",
+    "target_status"
+  ],
+  "target_history_as_input": false,
+  "target_imputation": false,
+  "weather_cutoff_verified": false,
+  "units_verified": false,
+  "soil_features_available": false,
+  "training_approved": false
+}

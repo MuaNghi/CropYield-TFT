@@ -1,0 +1,12 @@
+﻿library,available
+pandas,True
+numpy,True
+requests,True
+geopandas,True
+shapely,True
+rasterio,False
+pyproj,True
+fiona,False
+pyogrio,True
+torch,False
+pytorch_forecasting,False

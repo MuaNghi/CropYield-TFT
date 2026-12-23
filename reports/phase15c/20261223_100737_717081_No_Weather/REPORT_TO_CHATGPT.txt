@@ -1,0 +1,45 @@
+{
+  "variant": "No_Weather",
+  "static_features": [
+    "soil_ph",
+    "soil_soc_g_kg",
+    "soil_nitrogen_g_kg",
+    "soil_clay_pct",
+    "soil_sand_pct",
+    "soil_silt_pct"
+  ],
+  "dynamic_features": [
+    "year",
+    "area_lag2_ha"
+  ],
+  "phase": "15C_V2_ABLATION",
+  "train_samples": 641,
+  "validation_samples": 94,
+  "runs": 3,
+  "encoder_length": 3,
+  "decoder_length": 1,
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "target_history_used": false,
+  "validation_group_ids_registered_for_indexing_only": true,
+  "test_metrics_computed": false,
+  "protected_files_verified": 87,
+  "complete": true,
+  "model_path": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_100737_717081_No_Weather",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_100737_717081_No_Weather"
+}
+
+VALIDATION METRICS
+         region  samples      MAE     RMSE       R2  coverage  interval_width  crossings  pinball
+            all       94 0.307517 0.708084 0.571883  0.712766        0.761197          0 0.115786
+   mekong_delta       50 0.455947 0.951596 0.520683  0.600000        0.782750          0 0.168111
+red_river_delta       44 0.138847 0.205229 0.878726  0.840909        0.736705          0 0.056327
+
+SEED METRICS
+ seed  parameters      MAE     RMSE       R2  coverage  interval_width  crossings  pinball
+   42       20466 0.290575 0.703735 0.577126  0.702128        0.684393          0 0.113537
+   43       20466 0.337876 0.736837 0.536409  0.734043        0.803434          0 0.124749
+   44       20466 0.323598 0.702363 0.578773  0.617021        0.795763          0 0.120158

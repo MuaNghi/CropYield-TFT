@@ -1,0 +1,12 @@
+{
+  "phase": "15D_V2_ERROR_ANALYSIS",
+  "models": 20,
+  "validation_samples": 94,
+  "series_clusters": 47,
+  "bootstrap_replicates": 5000,
+  "protected_files_verified": 104,
+  "test_metrics_computed": false,
+  "training_performed": false,
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase15d\\20261223_115200_908915"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d2\\20261223_083935_449180\\calendar_coverage_summary.csv",
+    "bytes": 130,
+    "sha256": "403542f09e2040d6c087b5081e8d9ab76d024306922556506e3522419f5eaff0"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d2\\20261223_083935_449180\\calendar_date_value_audit.csv",
+    "bytes": 441,
+    "sha256": "24d3940065b807ace11702637bbef41fb3f8192774826141e0564e4a50fa9c93"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d2\\20261223_083935_449180\\riceatlas_variable_documentation.txt",
+    "bytes": 2850,
+    "sha256": "9e633a155b462a76fa362af55d32e0e18b67ec4599a6b16205b3c95cf76bbbde"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d2\\20261223_083935_449180\\summary.json",
+    "bytes": 1217,
+    "sha256": "a9374e3994d1c729d828c825a9ae609a7cba4b0a46be1a0ed22666edfaa82b97"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d2\\20261223_083935_449180\\v1_environment_configuration.csv",
+    "bytes": 13133,
+    "sha256": "82590850bb5af89434b81a0732069043b8e81d0f4e175535009f464f249fb3fb"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d2\\20261223_083935_449180\\v1_source_inventory.csv",
+    "bytes": 661,
+    "sha256": "c0234dfe403ee332b20012396a8142f8753ad7f9386094709598632d6523960a"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_calendar\\20261223_083935_449180\\riceatlas_mekong_calendar_long.csv",
+    "bytes": 4906,
+    "sha256": "442f8b2354b1768302b1ce3d98d5409b53c9372df6259e2dd2a29d0204a66340"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_calendar\\20261223_083935_449180\\season_mapping_candidates.csv",
+    "bytes": 2513,
+    "sha256": "bfa3a1a0343174b88546a7c62cd6674d626a9140666b9ffeadd761b5f2a5ef58"
+  }
+]

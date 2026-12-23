@@ -1,0 +1,326 @@
+[
+  {
+    "sample_id": "mekong_delta|MD0028",
+    "region": "mekong_delta",
+    "province": "An Giang",
+    "season": "dong_xuan",
+    "year": 2022,
+    "split": "test",
+    "p10": 7.024048328399658,
+    "p50": 7.280971050262451,
+    "p90": 7.430741786956787,
+    "model": "TFT_Full",
+    "model_version": "V2",
+    "ensemble_size": 3,
+    "prediction_mode": "retrospective_replay",
+    "forecast_horizon_reference_days": 30,
+    "history_years": [
+      2019,
+      2020,
+      2021
+    ],
+    "unit": "ton/ha",
+    "actual_yield_used_as_input": false,
+    "raw_quantiles_preserved": true,
+    "quantile_crossing": false,
+    "inverted_interval": false,
+    "weather_features": {
+      "weather_days": 91.0,
+      "temp_mean": 25.7678021978022,
+      "temp_std": 1.1182404851648784,
+      "temp_max": 33.44,
+      "temp_min": 18.19,
+      "humidity_mean": 85.74109890109891,
+      "humidity_std": 5.412245262273207,
+      "rainfall_total": 314.44999999999993,
+      "rainfall_mean": 3.4554945054945048,
+      "rain_days": 41.0,
+      "solar_mean": 17.06505494505495,
+      "solar_total": 1552.9200000000003,
+      "wind_mean": 2.14989010989011,
+      "wind_max": 3.74,
+      "root_wetness_mean": 0.8561538461538459,
+      "root_wetness_min": 0.63
+    },
+    "soil_features": {
+      "soil_ph": 5.664600852009633,
+      "soil_soc_g_kg": 21.728464530468607,
+      "soil_nitrogen_g_kg": 2.5456499351731803,
+      "soil_clay_pct": 36.44809964808297,
+      "soil_sand_pct": 24.13708649749953,
+      "soil_silt_pct": 39.41481385441748
+    },
+    "area_lag2_ha": 229400.0,
+    "seed_predictions": [
+      {
+        "seed": 42,
+        "p10": 6.966301918029785,
+        "p50": 7.20043420791626,
+        "p90": 7.3935089111328125
+      },
+      {
+        "seed": 43,
+        "p10": 7.135152816772461,
+        "p50": 7.344937324523926,
+        "p90": 7.478723526000977
+      },
+      {
+        "seed": 44,
+        "p10": 6.970690727233887,
+        "p50": 7.297540187835693,
+        "p90": 7.419992446899414
+      }
+    ],
+    "soil_conditional_review": false,
+    "coverage_test": 0.605634,
+    "limitations": [
+      "Retrospective replay only; publication vintage unverified",
+      "Mekong area unit metadata not independently verified",
+      "Combined season cutoff follows final harvest reference; not early forecast of both crops",
+      "Can Tho soil quality conditional"
+    ]
+  },
+  {
+    "sample_id": "mekong_delta|MD0026",
+    "region": "mekong_delta",
+    "province": "An Giang",
+    "season": "dong_xuan",
+    "year": 2020,
+    "split": "validation",
+    "p10": 7.218151092529297,
+    "p50": 7.400244235992432,
+    "p90": 7.416732311248779,
+    "model": "TFT_Full",
+    "model_version": "V2",
+    "ensemble_size": 3,
+    "prediction_mode": "retrospective_replay",
+    "forecast_horizon_reference_days": 30,
+    "history_years": [
+      2017,
+      2018,
+      2019
+    ],
+    "unit": "ton/ha",
+    "actual_yield_used_as_input": false,
+    "raw_quantiles_preserved": true,
+    "quantile_crossing": false,
+    "inverted_interval": false,
+    "weather_features": {
+      "weather_days": 91.0,
+      "temp_mean": 26.70494505494505,
+      "temp_std": 1.3381441324348131,
+      "temp_max": 36.35,
+      "temp_min": 17.45,
+      "humidity_mean": 77.2710989010989,
+      "humidity_std": 7.518904094281213,
+      "rainfall_total": 106.12,
+      "rainfall_mean": 1.166153846153846,
+      "rain_days": 21.0,
+      "solar_mean": 18.52769230769231,
+      "solar_total": 1686.02,
+      "wind_mean": 1.9549450549450555,
+      "wind_max": 4.21,
+      "root_wetness_mean": 0.7194505494505496,
+      "root_wetness_min": 0.53
+    },
+    "soil_features": {
+      "soil_ph": 5.664600852009633,
+      "soil_soc_g_kg": 21.728464530468607,
+      "soil_nitrogen_g_kg": 2.5456499351731803,
+      "soil_clay_pct": 36.44809964808297,
+      "soil_sand_pct": 24.13708649749953,
+      "soil_silt_pct": 39.41481385441748
+    },
+    "area_lag2_ha": 235000.0,
+    "seed_predictions": [
+      {
+        "seed": 42,
+        "p10": 7.121376037597656,
+        "p50": 7.416460990905762,
+        "p90": 7.4758100509643555
+      },
+      {
+        "seed": 43,
+        "p10": 7.257752418518066,
+        "p50": 7.370723724365234,
+        "p90": 7.473232746124268
+      },
+      {
+        "seed": 44,
+        "p10": 7.275323867797852,
+        "p50": 7.413549423217773,
+        "p90": 7.301153182983398
+      }
+    ],
+    "soil_conditional_review": false,
+    "coverage_test": 0.605634,
+    "limitations": [
+      "Retrospective replay only; publication vintage unverified",
+      "Mekong area unit metadata not independently verified",
+      "Combined season cutoff follows final harvest reference; not early forecast of both crops",
+      "Can Tho soil quality conditional"
+    ]
+  },
+  {
+    "sample_id": "red_river_delta|S0265",
+    "region": "red_river_delta",
+    "province": "Bắc Ninh",
+    "season": "mua",
+    "year": 2022,
+    "split": "test",
+    "p10": 5.405416011810303,
+    "p50": 5.733945846557617,
+    "p90": 6.051385879516602,
+    "model": "TFT_Full",
+    "model_version": "V2",
+    "ensemble_size": 3,
+    "prediction_mode": "retrospective_replay",
+    "forecast_horizon_reference_days": 30,
+    "history_years": [
+      2019,
+      2020,
+      2021
+    ],
+    "unit": "ton/ha",
+    "actual_yield_used_as_input": false,
+    "raw_quantiles_preserved": true,
+    "quantile_crossing": false,
+    "inverted_interval": false,
+    "weather_features": {
+      "weather_days": 95.0,
+      "temp_mean": 28.03052631578948,
+      "temp_std": 0.9460819185675932,
+      "temp_max": 34.26,
+      "temp_min": 22.44,
+      "humidity_mean": 87.24926315789475,
+      "humidity_std": 3.795578962958583,
+      "rainfall_total": 1137.8700000000003,
+      "rainfall_mean": 11.977578947368425,
+      "rain_days": 73.0,
+      "solar_mean": 17.214842105263156,
+      "solar_total": 1635.41,
+      "wind_mean": 1.678842105263158,
+      "wind_max": 4.06,
+      "root_wetness_mean": 0.8864210526315792,
+      "root_wetness_min": 0.78
+    },
+    "soil_features": {
+      "soil_ph": 6.090115080728274,
+      "soil_soc_g_kg": 17.682248368258332,
+      "soil_nitrogen_g_kg": 1.7736473720371004,
+      "soil_clay_pct": 32.951975266231535,
+      "soil_sand_pct": 29.32518035039505,
+      "soil_silt_pct": 37.72274991411886
+    },
+    "area_lag2_ha": 31500.0,
+    "seed_predictions": [
+      {
+        "seed": 42,
+        "p10": 5.260367393493652,
+        "p50": 5.604804515838623,
+        "p90": 5.901883125305176
+      },
+      {
+        "seed": 43,
+        "p10": 5.374922752380371,
+        "p50": 5.647346496582031,
+        "p90": 5.99868106842041
+      },
+      {
+        "seed": 44,
+        "p10": 5.58095645904541,
+        "p50": 5.949686050415039,
+        "p90": 6.253593921661377
+      }
+    ],
+    "soil_conditional_review": false,
+    "coverage_test": 0.605634,
+    "limitations": [
+      "Retrospective replay only; publication vintage unverified",
+      "Mekong area unit metadata not independently verified",
+      "Combined season cutoff follows final harvest reference; not early forecast of both crops",
+      "Can Tho soil quality conditional"
+    ]
+  },
+  {
+    "sample_id": "red_river_delta|S0221",
+    "region": "red_river_delta",
+    "province": "Bắc Ninh",
+    "season": "mua",
+    "year": 2020,
+    "split": "validation",
+    "p10": 5.548952579498291,
+    "p50": 5.909114360809326,
+    "p90": 6.125053405761719,
+    "model": "TFT_Full",
+    "model_version": "V2",
+    "ensemble_size": 3,
+    "prediction_mode": "retrospective_replay",
+    "forecast_horizon_reference_days": 30,
+    "history_years": [
+      2017,
+      2018,
+      2019
+    ],
+    "unit": "ton/ha",
+    "actual_yield_used_as_input": false,
+    "raw_quantiles_preserved": true,
+    "quantile_crossing": false,
+    "inverted_interval": false,
+    "weather_features": {
+      "weather_days": 95.0,
+      "temp_mean": 28.30873684210526,
+      "temp_std": 1.4125548320031516,
+      "temp_max": 34.6,
+      "temp_min": 18.89,
+      "humidity_mean": 86.87073684210526,
+      "humidity_std": 4.092532962241412,
+      "rainfall_total": 793.84,
+      "rainfall_mean": 8.35621052631579,
+      "rain_days": 68.0,
+      "solar_mean": 16.775684210526315,
+      "solar_total": 1593.69,
+      "wind_mean": 1.9707368421052631,
+      "wind_max": 6.25,
+      "root_wetness_mean": 0.7181052631578947,
+      "root_wetness_min": 0.59
+    },
+    "soil_features": {
+      "soil_ph": 6.090115080728274,
+      "soil_soc_g_kg": 17.682248368258332,
+      "soil_nitrogen_g_kg": 1.7736473720371004,
+      "soil_clay_pct": 32.951975266231535,
+      "soil_sand_pct": 29.32518035039505,
+      "soil_silt_pct": 37.72274991411886
+    },
+    "area_lag2_ha": 32700.000000000004,
+    "seed_predictions": [
+      {
+        "seed": 42,
+        "p10": 5.489393711090088,
+        "p50": 5.788848876953125,
+        "p90": 6.045019149780273
+      },
+      {
+        "seed": 43,
+        "p10": 5.384066581726074,
+        "p50": 5.852835655212402,
+        "p90": 6.0082478523254395
+      },
+      {
+        "seed": 44,
+        "p10": 5.773397445678711,
+        "p50": 6.085658073425293,
+        "p90": 6.321893692016602
+      }
+    ],
+    "soil_conditional_review": false,
+    "coverage_test": 0.605634,
+    "limitations": [
+      "Retrospective replay only; publication vintage unverified",
+      "Mekong area unit metadata not independently verified",
+      "Combined season cutoff follows final harvest reference; not early forecast of both crops",
+      "Can Tho soil quality conditional"
+    ]
+  }
+]

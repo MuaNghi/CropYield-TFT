@@ -1,0 +1,16 @@
+{
+  "phase": "12D4C_SOIL_SENSITIVITY",
+  "rasters_verified": 6,
+  "provinces_replayed": 13,
+  "pixel_counts_reproduced": true,
+  "sensitivity_rows": 20,
+  "can_tho_max_relative_change_pct": 7.326448386051029,
+  "all_max_relative_change_pct": 7.326448386051029,
+  "ph_imputation": false,
+  "original_features_modified": false,
+  "quality_threshold_changed": false,
+  "soil_exception_approved": false,
+  "integration_approved": false,
+  "training_approved": false,
+  "complete": true
+}

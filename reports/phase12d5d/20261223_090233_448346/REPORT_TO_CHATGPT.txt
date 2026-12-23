@@ -1,0 +1,68 @@
+{
+  "phase": "12D5D_WEATHER_WINDOWS",
+  "source_weather_rows": 147199,
+  "season_windows": 780,
+  "aggregated_feature_rows": 780,
+  "weather_features": 16,
+  "daily_sequence_rows": 99931,
+  "future_weather_rows": 0,
+  "missing_weather_cells": 0,
+  "duplicate_sample_dates": 0,
+  "extreme_rainfall_sequence_rows": 6,
+  "maximum_daily_rainfall": 691.39,
+  "extreme_rainfall_removed": false,
+  "weather_imputation": false,
+  "forecast_horizon_days": 30,
+  "combined_season_cutoff": "slot3_peak_harvest_minus_30_days",
+  "combined_season_protocol_approved": false,
+  "historical_weather_vintage_verified": false,
+  "v1_feature_names_matched": 14,
+  "area_unit_metadata_verified": false,
+  "soil_exception_approved": false,
+  "protected_files_verified": 28,
+  "v1_test_data_loaded": false,
+  "v1_model_modified": false,
+  "training_approved": false,
+  "complete": true,
+  "data_path": "D:\\CropYield-TFT\\data\\external\\mekong_weather_features\\20261223_090233_448346",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12d5d\\20261223_090233_448346"
+}
+
+WINDOW COVERAGE
+         season  samples  minimum_days  maximum_days  total_days
+      dong_xuan      390            91            92       35581
+he_thu-thu_dong      390           165           165       64350
+
+FEATURE NAMING AUDIT
+ candidate_feature  name_present_in_v1_source
+      weather_days                       True
+         temp_mean                       True
+          temp_std                       True
+          temp_max                       True
+          temp_min                       True
+     humidity_mean                       True
+      humidity_std                       True
+    rainfall_total                       True
+     rainfall_mean                       True
+         rain_days                       True
+        solar_mean                       True
+       solar_total                       True
+         wind_mean                       True
+          wind_max                       True
+soil_moisture_mean                      False
+ soil_moisture_min                      False
+
+WINDOW EXAMPLES
+sample_id province  year          season  first_calendar_slot  last_calendar_slot plant_start_reference_date harvest_peak_reference_date forecast_cutoff_date  forecast_horizon_days  expected_weather_days  actual_weather_days  combined_season  calendar_is_annual_observed
+   MD0001 An Giang  1995       dong_xuan                    1                   1                 1994-10-25                  1995-02-22           1995-01-23                     30                     91                   91            False                        False
+   MD0002 An Giang  1996       dong_xuan                    1                   1                 1995-10-25                  1996-02-22           1996-01-23                     30                     91                   91            False                        False
+   MD0031 An Giang  1995 he_thu-thu_dong                    2                   3                 1995-03-20                  1995-09-30           1995-08-31                     30                    165                  165             True                        False
+   MD0032 An Giang  1996 he_thu-thu_dong                    2                   3                 1996-03-19                  1996-09-29           1996-08-30                     30                    165                  165             True                        False
+
+EXTREME RAINFALL EXAMPLES
+ province       date  PRECTOTCORR
+Đồng Tháp 2020-06-14       691.39
+  Cần Thơ 2020-06-14       529.06
+Hậu Giang 2020-06-14       529.06
+ An Giang 2020-06-14       446.72
+  Long An 2020-06-14       402.12

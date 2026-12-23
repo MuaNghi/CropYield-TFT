@@ -1,0 +1,42 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12c\\20261223_081318_209079\\missing_target_records.csv",
+    "bytes": 8129,
+    "sha256": "0e5eab75aa83105e302adc8cfad915fe0fa3b69000547cf20a952e5d1b940a59"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12c\\20261223_081318_209079\\provisional_split_summary.csv",
+    "bytes": 136,
+    "sha256": "850bfc817ac1df86cfe6ef23923c24ee9be3a99e2079cba612acf453b1f465f5"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12c\\20261223_081318_209079\\summary.json",
+    "bytes": 1826,
+    "sha256": "fd124122971b3c4e0249494a622f5f94ef64606f878b5881bb8480be072a1983"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12c\\20261223_081318_209079\\window_coverage_summary.csv",
+    "bytes": 100,
+    "sha256": "c1999613f23ea0652ae02a6805c2414067ead1a4886f807b6ea41467a05d3481"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12c\\20261223_081318_209079\\yield_records_for_manual_review.csv",
+    "bytes": 1176,
+    "sha256": "f1a1a3eb0f1ad0888d5dcfdebed68c491b17ccf6a619c16668e93d2a848ddb55"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_standardized\\20261223_081318_209079\\candidate_window_manifest.csv",
+    "bytes": 83391,
+    "sha256": "89d0751a0786d4f613b6115097a78f27094b26541b1b6d90e818440ef17793e1"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_standardized\\20261223_081318_209079\\mekong_standardized_staging.csv",
+    "bytes": 225694,
+    "sha256": "7721cc51963f4397fc189c0244f9a616b8aaec37394b983cebeead6af57257de"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_standardized\\20261223_081318_209079\\staging_feature_contract.json",
+    "bytes": 808,
+    "sha256": "221e6aa2d13e7a8871517869d904b68a487bd8e3ed1134c724e19cdbfd59f7d0"
+  }
+]

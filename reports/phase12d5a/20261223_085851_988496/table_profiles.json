@@ -1,0 +1,110 @@
+[
+  {
+    "table": "V06_16",
+    "role": "spring_area",
+    "source_rows": 2073,
+    "mekong_rows": 355,
+    "provinces": 13,
+    "year_min": 1995,
+    "year_max": 2023,
+    "missing_numeric_values": 0,
+    "duplicate_province_year": 0,
+    "columns": [
+      "Tỉnh, thành phố",
+      "Năm",
+      "value",
+      "province_key",
+      "year_numeric"
+    ]
+  },
+  {
+    "table": "V06_17",
+    "role": "spring_yield",
+    "source_rows": 2073,
+    "mekong_rows": 355,
+    "provinces": 13,
+    "year_min": 1995,
+    "year_max": 2023,
+    "missing_numeric_values": 0,
+    "duplicate_province_year": 0,
+    "columns": [
+      "Tỉnh, thành phố",
+      "Năm",
+      "value",
+      "province_key",
+      "year_numeric"
+    ]
+  },
+  {
+    "table": "V06_18",
+    "role": "spring_production",
+    "source_rows": 2073,
+    "mekong_rows": 355,
+    "provinces": 13,
+    "year_min": 1995,
+    "year_max": 2023,
+    "missing_numeric_values": 0,
+    "duplicate_province_year": 0,
+    "columns": [
+      "Tỉnh, thành phố",
+      "Năm",
+      "value",
+      "province_key",
+      "year_numeric"
+    ]
+  },
+  {
+    "table": "V06_22",
+    "role": "mua_area",
+    "source_rows": 1968,
+    "mekong_rows": 255,
+    "provinces": 12,
+    "year_min": 1995,
+    "year_max": 2023,
+    "missing_numeric_values": 0,
+    "duplicate_province_year": 0,
+    "columns": [
+      "Tỉnh, thành phố",
+      "Năm",
+      "value",
+      "province_key",
+      "year_numeric"
+    ]
+  },
+  {
+    "table": "V06_23",
+    "role": "mua_yield",
+    "source_rows": 1968,
+    "mekong_rows": 255,
+    "provinces": 12,
+    "year_min": 1995,
+    "year_max": 2023,
+    "missing_numeric_values": 0,
+    "duplicate_province_year": 0,
+    "columns": [
+      "Tỉnh, thành phố",
+      "Năm",
+      "value",
+      "province_key",
+      "year_numeric"
+    ]
+  },
+  {
+    "table": "V06_24",
+    "role": "mua_production",
+    "source_rows": 1968,
+    "mekong_rows": 255,
+    "provinces": 12,
+    "year_min": 1995,
+    "year_max": 2023,
+    "missing_numeric_values": 0,
+    "duplicate_province_year": 0,
+    "columns": [
+      "Tỉnh, thành phố",
+      "Năm",
+      "value",
+      "province_key",
+      "year_numeric"
+    ]
+  }
+]

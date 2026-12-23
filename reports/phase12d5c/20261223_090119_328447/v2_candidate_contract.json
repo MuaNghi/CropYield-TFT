@@ -1,0 +1,39 @@
+{
+  "target": "target_t_ha_candidate",
+  "target_unit_candidate": "tonne_per_hectare",
+  "target_history_allowed": false,
+  "current_area_allowed": false,
+  "current_production_allowed": false,
+  "nso_reference_values_allowed_as_features": false,
+  "label_quality_flags_allowed_as_features": false,
+  "kaggle_weather_allowed": false,
+  "cultivation_feature_candidate": "area_lag2_ha_candidate",
+  "area_conversion_candidate": 1000,
+  "area_unit_metadata_verified": false,
+  "forecast_horizon_days": 30,
+  "winter_spring_slots": [
+    1
+  ],
+  "combined_season_slots": [
+    2,
+    3
+  ],
+  "combined_season_label_duplicated": false,
+  "combined_season_cutoff_candidate": "slot3_harvest_minus_30_days",
+  "overlapping_weather_dates_counted_once": true,
+  "split": {
+    "train_end": 2019,
+    "validation_years": [
+      2020,
+      2021
+    ],
+    "test_years": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "retrospective_evaluation": true,
+  "soil_exception_approved": false,
+  "training_approved": false
+}

@@ -1,0 +1,232 @@
+0001: import json
+0002: import time
+0003: import math
+0004: import hashlib
+0005: from pathlib import Path
+0006: from datetime import datetime, timezone
+0007: from urllib.request import urlopen, Request
+0008: from urllib.parse import urlencode
+0009: from urllib.error import HTTPError, URLError
+0010: 
+0011: import pandas as pd
+0012: import numpy as np
+0013: 
+0014: 
+0015: # ============================================================
+0016: # 1. CONFIGURATION
+0017: # ============================================================
+0018: 
+0019: ROOT = Path(__file__).resolve().parents[1]
+0020: 
+0021: START = "20100101"
+0022: END = "20241231"
+0023: 
+0024: API = "https://power.larc.nasa.gov/api/temporal/daily/point"
+0025: 
+0026: PARAMETERS = [
+0027:     "T2M",
+0028:     "T2M_MAX",
+0029:     "T2M_MIN",
+0030:     "RH2M",
+0031:     "PRECTOTCORR",
+0032:     "ALLSKY_SFC_SW_DWN",
+0033:     "WS2M",
+0034:     "GWETROOT",
+0035: ]
+0036: 
+0037: # Approximate reference coordinates.
+0038: # Not province averages or official weather stations.
+0039: 
+0040: PROVINCES = [
+0041:     ("Ha Noi", "Hà Nội", 20.95, 105.80),
+0042:     ("Hai Phong", "Hải Phòng", 20.85, 106.68),
+0043:     ("Quang Ninh", "Quảng Ninh", 21.33, 107.40),
+0044:     ("Vinh Phuc", "Vĩnh Phúc", 21.30, 105.57),
+0045:     ("Bac Ninh", "Bắc Ninh", 21.08, 106.10),
+0046:     ("Hai Duong", "Hải Dương", 20.94, 106.32),
+0047:     ("Hung Yen", "Hưng Yên", 20.82, 106.02),
+0048:     ("Thai Binh", "Thái Bình", 20.45, 106.34),
+0049:     ("Ha Nam", "Hà Nam", 20.54, 105.93),
+0050:     ("Nam Dinh", "Nam Định", 20.27, 106.25),
+0051:     ("Ninh Binh", "Ninh Bình", 20.25, 105.98),
+0052: ]
+0053: 
+0054: RUN_ID = datetime.now(timezone.utc).strftime(
+0055:     "%Y%m%d_%H%M%S_%f"
+0056: )
+0057: 
+0058: RAW_DIR = ROOT / "data" / "raw" / "nasa_power"
+0059: OUT_DIR = ROOT / "data" / "interim" / RUN_ID
+0060: REPORT_DIR = ROOT / "reports" / "phase02" / RUN_ID
+0061: 
+0062: for directory in [RAW_DIR, OUT_DIR, REPORT_DIR]:
+0063:     directory.mkdir(parents=True, exist_ok=True)
+0064: 
+0065: 
+0066: def save_json(data, path):
+0067:     with open(path, "w", encoding="utf-8") as file:
+0068:         json.dump(
+0069:             data,
+0070:             file,
+0071:             ensure_ascii=False,
+0072:             indent=2
+0073:         )
+0074: 
+0075: 
+0076: def save_csv(df, path):
+0077:     df.to_csv(
+0078:         path,
+0079:         index=False,
+0080:         encoding="utf-8-sig"
+0081:     )
+0082: 
+0083: 
+0084: def round_grid(value, resolution):
+0085:     return round(
+0086:         math.floor(value / resolution + 0.5)
+0087:         * resolution,
+0088:         4
+0089:     )
+0090: 
+0091: 
+0092: def sha256_file(path):
+0093:     return hashlib.sha256(
+0094:         path.read_bytes()
+0095:     ).hexdigest()
+0096: 
+0097: 
+0098: # ============================================================
+0099: # 2. CHECK PHASE 01
+0100: # ============================================================
+0110:     reverse=True
+0111: )
+0112: 
+0113: if not summaries:
+0114:     raise RuntimeError(
+0115:         "Phase 01 summary not found."
+0116:     )
+0117: 
+0118: with open(
+0119:     summaries[0],
+0120:     encoding="utf-8"
+0121: ) as file:
+0122:     phase01 = json.load(file)
+0123: 
+0124: if not phase01.get("complete"):
+0125:     raise RuntimeError(
+0126:         "Phase 01 is incomplete."
+0127:     )
+0128: 
+0129: yield_path = Path(phase01["dataset_path"])
+0130: 
+0131: if not yield_path.exists():
+0132:     raise FileNotFoundError(yield_path)
+0133: 
+0134: yield_df = pd.read_csv(
+0135:     yield_path,
+0136:     encoding="utf-8-sig"
+0137: )
+0138: 
+0139: if len(yield_df) != 330:
+0140:     raise RuntimeError(
+0141:         "Unexpected number of yield samples."
+0142:     )
+0143: 
+0144: expected_provinces = {
+0145:     province[1]
+0146:     for province in PROVINCES
+0147: }
+0148: 
+0149: if set(yield_df["province"]) != expected_provinces:
+0150:     raise RuntimeError(
+0151:         "Province names differ from phase 01."
+0152:     )
+0153: 
+0154: if yield_df.duplicated(
+0155:     ["province", "year", "season"]
+0156: ).any():
+0157:     raise RuntimeError(
+0158:         "Duplicate yield keys found."
+0159:     )
+0160: 
+0161: print("\n[1/6] PHASE 01 VALIDATION: PASS")
+0162: print("Yield samples:", len(yield_df))
+0163: 
+0164: 
+0165: # ============================================================
+0166: # 3. BUILD REFERENCE POINT MAPPING
+0167: # ============================================================
+0168: 
+0169: print("\n[2/6] Creating weather reference points...")
+0170: 
+0171: mapping_rows = []
+0172: 
+0173: for ascii_name, province, lat, lon in PROVINCES:
+0174: 
+0175:     grid_lat = round_grid(lat, 0.5)
+0176:     grid_lon = round_grid(lon, 0.625)
+0177: 
+0178:     point_id = f"P_{grid_lat:.3f}_{grid_lon:.3f}"
+0179: 
+0180:     mapping_rows.append({
+0181:         "province": province,
+0182:         "province_ascii": ascii_name,
+0183:         "reference_latitude": lat,
+0184:         "reference_longitude": lon,
+0185:         "latitude": grid_lat,
+0186:         "longitude": grid_lon,
+0187:         "weather_point_id": point_id,
+0188:         "sampling_method": (
+0189:             "approximate_reference_grid"
+0190:         )
+0191:     })
+0192: 
+0193: mapping = pd.DataFrame(mapping_rows)
+0194: 
+0195: points = mapping[
+0196:     [
+0197:         "weather_point_id",
+0198:         "latitude",
+0199:         "longitude"
+0200:     ]
+0201: ].drop_duplicates().reset_index(drop=True)
+0202: 
+0203: save_csv(
+0204:     mapping,
+0205:     REPORT_DIR / "province_weather_mapping.csv"
+0340: 
+0341:     point_id = point["weather_point_id"]
+0342:     latitude = float(point["latitude"])
+0343:     longitude = float(point["longitude"])
+0344: 
+0345:     print(
+0346:         f"\n[{index + 1}/{len(points)}] "
+0347:         f"{point_id}: {latitude}, {longitude}",
+0348:         flush=True
+0349:     )
+0350: 
+0351:     query = {
+0352:         "parameters": ",".join(PARAMETERS),
+0353:         "community": "AG",
+0354:         "longitude": longitude,
+0355:         "latitude": latitude,
+0356:         "start": START,
+0357:         "end": END,
+0358:         "format": "JSON",
+0359:         "time-standard": "LST"
+0360:     }
+0361: 
+0362:     url = API + "?" + urlencode(query)
+0363: 
+0364:     cache_id = hashlib.sha256(
+0365:         url.encode("utf-8")
+0366:     ).hexdigest()[:16]
+0367: 
+0368:     raw_path = RAW_DIR / (
+0369:         f"{point_id}_{cache_id}.json"
+0370:     )
+0371: 
+0372:     payload, cached = get_payload(
+0373:         raw_path,
+0374:         url
+0375:     )

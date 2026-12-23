@@ -1,0 +1,75 @@
+{
+  "phase": "13A_INTEGRATED_V2_CANDIDATE",
+  "total_rows": 1110,
+  "v1_rows": 330,
+  "mekong_rows": 780,
+  "provinces": 24,
+  "series": 48,
+  "available_targets": 1079,
+  "missing_targets": 31,
+  "numeric_features": 24,
+  "categorical_features": 3,
+  "tabular_candidates": 1025,
+  "temporal_candidates": 877,
+  "incomplete_feature_rows": 83,
+  "moisture_feature_mapping": {
+    "soil_moisture_mean": "root_wetness_mean",
+    "soil_moisture_min": "root_wetness_min"
+  },
+  "v1_target_column": "yield_ton_ha",
+  "target_imputation": false,
+  "feature_imputation": false,
+  "scaling_performed": false,
+  "v1_test_rows_loaded_for_integration": true,
+  "test_metrics_computed": false,
+  "v1_model_modified": false,
+  "area_unit_metadata_verified": false,
+  "combined_season_protocol_approved": false,
+  "soil_exception_approved": false,
+  "integration_candidate_ready": true,
+  "training_approved": false,
+  "protected_files_verified": 23,
+  "complete": true,
+  "data_path": "D:\\CropYield-TFT\\data\\integrated_v2\\20261223_090518_398605",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase13a\\20261223_090518_398605"
+}
+
+DATASET COVERAGE
+         region      split  rows  available_targets  complete_features  tabular_candidates  temporal_candidates
+   mekong_delta       test    78                 78                 78                  78                   76
+   mekong_delta      train   650                619                568                 566                  487
+   mekong_delta validation    52                 52                 51                  51                   50
+red_river_delta       test    66                 66                 66                  66                   66
+red_river_delta      train   220                220                220                 220                  154
+red_river_delta validation    44                 44                 44                  44                   44
+
+NUMERIC FEATURES
+year
+weather_days
+temp_mean
+temp_std
+temp_max
+temp_min
+humidity_mean
+humidity_std
+rainfall_total
+rainfall_mean
+rain_days
+solar_mean
+solar_total
+wind_mean
+wind_max
+root_wetness_mean
+root_wetness_min
+area_lag2_ha
+soil_ph
+soil_soc_g_kg
+soil_nitrogen_g_kg
+soil_clay_pct
+soil_sand_pct
+soil_silt_pct
+
+CATEGORICAL FEATURES
+province
+season
+region

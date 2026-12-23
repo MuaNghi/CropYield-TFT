@@ -1,0 +1,15 @@
+{
+  "phase": "17A2_V2_INFERENCE",
+  "complete": true,
+  "checkpoints": 3,
+  "validation": 94,
+  "test": 142,
+  "max_replay_difference": 1.1642761226227094e-06,
+  "max_single_difference": 9.5367431640625e-07,
+  "placeholder_difference": 0.0,
+  "examples": 4,
+  "protected_files": 84,
+  "training_performed": false,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase17a2\\20261223_121309_964167"
+}
+STATUS: PHASE 17A2 COMPLETE

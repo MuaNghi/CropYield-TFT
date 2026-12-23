@@ -1,0 +1,140 @@
+{
+  "phase": "12D5A_NSO_LABEL_REFERENCE",
+  "repository": "tmquan/nso-gov-vn",
+  "revision": "0fa139f597ac6c0d78419cb30ca70ee18926dd97",
+  "reference_tables_downloaded": 6,
+  "mekong_provinces": 13,
+  "kaggle_winter_spring_rows": 390,
+  "comparable_yield_rows": 355,
+  "mean_absolute_difference": 0.0027750842023511503,
+  "median_absolute_difference": 0.0024476110645430538,
+  "within_0_15_t_ha": 355,
+  "above_0_15_t_ha": 0,
+  "manual_review_rows": 2,
+  "target_units_verified": false,
+  "season_mapping_approved": false,
+  "kaggle_targets_modified": false,
+  "soil_exception_approved": false,
+  "integration_approved": false,
+  "training_approved": false,
+  "complete": true,
+  "data_path": "D:\\CropYield-TFT\\data\\external\\mekong_nso\\20261223_085851_988496",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12d5a\\20261223_085851_988496"
+}
+
+TABLE PROFILES
+ table              role  source_rows  mekong_rows  provinces  year_min  year_max  missing_numeric_values  duplicate_province_year                                                   columns
+V06_16       spring_area         2073          355         13      1995      2023                       0                        0 [Tỉnh, thành phố, Năm, value, province_key, year_numeric]
+V06_17      spring_yield         2073          355         13      1995      2023                       0                        0 [Tỉnh, thành phố, Năm, value, province_key, year_numeric]
+V06_18 spring_production         2073          355         13      1995      2023                       0                        0 [Tỉnh, thành phố, Năm, value, province_key, year_numeric]
+V06_22          mua_area         1968          255         12      1995      2023                       0                        0 [Tỉnh, thành phố, Năm, value, province_key, year_numeric]
+V06_23         mua_yield         1968          255         12      1995      2023                       0                        0 [Tỉnh, thành phố, Năm, value, province_key, year_numeric]
+V06_24    mua_production         1968          255         12      1995      2023                       0                        0 [Tỉnh, thành phố, Năm, value, province_key, year_numeric]
+
+V06 REPOSITORY FILES
+data/cells_V06_agriculture.parquet
+tables/V06_01.parquet
+tables/V06_02.parquet
+tables/V06_03.parquet
+tables/V06_04.parquet
+tables/V06_05.parquet
+tables/V06_06.parquet
+tables/V06_07.parquet
+tables/V06_08.parquet
+tables/V06_09.parquet
+tables/V06_10.parquet
+tables/V06_11.parquet
+tables/V06_12.parquet
+tables/V06_13.parquet
+tables/V06_14.parquet
+tables/V06_15.parquet
+tables/V06_16.parquet
+tables/V06_17.parquet
+tables/V06_18.parquet
+tables/V06_19.parquet
+tables/V06_20.parquet
+tables/V06_21.parquet
+tables/V06_22.parquet
+tables/V06_23.parquet
+tables/V06_24.parquet
+tables/V06_25.parquet
+tables/V06_26.parquet
+tables/V06_27.parquet
+tables/V06_28.parquet
+tables/V06_29.parquet
+tables/V06_30.parquet
+tables/V06_31.parquet
+tables/V06_32.parquet
+tables/V06_33.parquet
+tables/V06_34.parquet
+tables/V06_35.parquet
+tables/V06_36.parquet
+tables/V06_37.parquet
+tables/V06_38.parquet
+tables/V06_39.parquet
+tables/V06_40.parquet
+tables/V06_41.parquet
+tables/V06_42.parquet
+tables/V06_43.parquet
+tables/V06_44.parquet
+tables/V06_45.parquet
+tables/V06_46.parquet
+tables/V06_47.parquet
+tables/V06_48.parquet
+tables/V06_49.parquet
+tables/V06_50.parquet
+tables/V06_51.parquet
+tables/V06_52.parquet
+tables/V06_53.parquet
+tables/V06_54.parquet
+tables/V06_55.parquet
+tables/V06_56.parquet
+tables/V06_57.parquet
+tables/V06_58.parquet
+tables/V06_59.parquet
+tables/V06_60.parquet
+tables/V06_61.parquet
+tables/V06_62.parquet
+tables/V06_63.parquet
+tables/V06_64.parquet
+tables/V06_65.parquet
+tables/V06_66.parquet
+tables/V06_67.parquet
+tables/V06_68.parquet
+tables/V06_69.parquet
+tables/V06_70.parquet
+
+METADATA CANDIDATES
+README.md
+_stats.json
+assets/16_full_table_inventory.csv
+docs/DATAANALYSIS.md
+docs/DATAEXPLORATION.md
+docs/DATAPROCESSING.md
+docs/DATASETS.md
+docs/DATASYNTHESIS.md
+docs/DATAVISUALIZATION.md
+docs/ONTOLOGY.md
+
+MANUAL TARGET REVIEW
+province  year  yield_ratio_candidate  nso_yield_original  nso_yield_t_ha_candidate  absolute_difference
+ Bến Tre  2016               0.052980                 0.5                      0.05             0.002980
+ Bến Tre  2020               0.037736                 0.4                      0.04             0.002264
+
+LARGEST YIELD DIFFERENCES
+  province  year  yield_ratio_candidate  nso_yield_original  nso_yield_t_ha_candidate  absolute_difference
+   Bến Tre  2023               5.181818                52.9                      5.29             0.108182
+   Bến Tre  2021               5.081818                50.7                      5.07             0.011818
+Tiền Giang  2021               7.102515                71.1                      7.11             0.007485
+  Bạc Liêu  2023               7.752887                77.6                      7.76             0.007113
+ Vĩnh Long  2023               6.884422                68.9                      6.89             0.005578
+Kiên Giang  2023               7.685409                76.8                      7.68             0.005409
+   Long An  1999               4.075021                40.7                      4.07             0.005021
+   Bến Tre  2022               5.125000                51.3                      5.13             0.005000
+ Vĩnh Long  2001               5.314888                53.1                      5.31             0.004888
+ Hậu Giang  2013               7.105131                71.1                      7.11             0.004869
+ Đồng Tháp  2017               6.004787                60.0                      6.00             0.004787
+   Cần Thơ  1995               5.225242                52.3                      5.23             0.004758
+ Sóc Trăng  2012               6.554755                65.5                      6.55             0.004755
+ Vĩnh Long  2010               6.784753                67.8                      6.78             0.004753
+ Sóc Trăng  2001               4.474740                44.7                      4.47             0.004740

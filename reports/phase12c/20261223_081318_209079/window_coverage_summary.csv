@@ -1,0 +1,4 @@
+﻿proposed_split,candidate_windows,strict_candidates
+test,78,76
+train,549,486
+validation,52,49

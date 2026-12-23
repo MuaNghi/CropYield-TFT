@@ -1,0 +1,416 @@
+[
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/GlobalMean.joblib",
+    "bytes": 72,
+    "sha256": "378c0fc92549a95d2a29ef618392eaabc21b0d06f96a4f58e61c2159c5e314a8"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/LinearRegression_calendar_seed42.joblib",
+    "bytes": 4138,
+    "sha256": "5b485dd36a1450b610ae89d0c7c97bda147b4ad8c251e82893b4f3c522c07b99"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/ProvinceSeasonMean.joblib",
+    "bytes": 3029,
+    "sha256": "7c20ba4f77310e647bdf779ea3bd199c3dff653986da1d4513196ef0f572c5cd"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/RandomForest_full_seed42.joblib",
+    "bytes": 13711523,
+    "sha256": "3631b36924df698c845f3d514474d03ada7facf221c8d4d933a27287ea4d5ef6"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/RandomForest_full_seed43.joblib",
+    "bytes": 13712771,
+    "sha256": "1a3d3648ed8197bec34249ff05308a811138d2df423178d5fc3a4937ddc43405"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/RandomForest_full_seed44.joblib",
+    "bytes": 13737315,
+    "sha256": "39995ee92f5309f375dfcf40a2aa192ecfb774b4831d05b04f116eac16f8b8eb"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/RandomForest_reduced_seed42.joblib",
+    "bytes": 13704387,
+    "sha256": "c1e8190e53b3c4ec277c9d585dcc31c9050d75a7f28ae0255f374e583df47cbf"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/RandomForest_reduced_seed43.joblib",
+    "bytes": 13680675,
+    "sha256": "60171f3ba41d00d83469b0696e1ca669ba1e34f4c55cc28eedb8b9d79f47f12f"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/RandomForest_reduced_seed44.joblib",
+    "bytes": 13708547,
+    "sha256": "6cbd684ef0ff74d823e5bcc1341de83dea64e89f09dbc208b33e20bd7df11bb3"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/Ridge_calendar_seed42.joblib",
+    "bytes": 3850,
+    "sha256": "3d7b9caacfb570ac5662a6f75a5f58ffda930117a9de7a66b9ed1622884c6726"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/Ridge_current_matched_seed42.joblib",
+    "bytes": 5666,
+    "sha256": "ba0a755d3b7e5a5d9354a91d6315d898b4c8a870955b48edc6bb1ab19673b057"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/Ridge_full_seed42.joblib",
+    "bytes": 5666,
+    "sha256": "96bff9b9d503fbe8241d3cfba5acbb20a84d10d37dbb6a60ea0ee4b848b93912"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/Ridge_history_matched_seed42.joblib",
+    "bytes": 10210,
+    "sha256": "1f607559428ac6203f58f6ac614fe25386306a92b9406d8aa3d748009fc07e0a"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/Ridge_reduced_seed42.joblib",
+    "bytes": 5202,
+    "sha256": "f0fcd0a1e7eeaba382b17fdcc6f34408c7ab79ac8619fa1a22d699b9740971cc"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/SeasonMean.joblib",
+    "bytes": 1365,
+    "sha256": "4c82eb50dff3442368323f86a85bc01a9b617bdde695f58fc896bca95224dc04"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/XGBoost_full_seed42.joblib",
+    "bytes": 362132,
+    "sha256": "8b6bef72d6426367991585fe95dfcfd0f911bc0f01116083008a890ff5b69f4d"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/XGBoost_full_seed43.joblib",
+    "bytes": 360437,
+    "sha256": "a3524b9cd65197b9436107a75949da545358699f775a8ee51cb0ad73bb629295"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/XGBoost_full_seed44.joblib",
+    "bytes": 361114,
+    "sha256": "5caff82f5c6fd186bd707f6c145630f6e745b58ec1b3cde7736f1a3385736a53"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/XGBoost_reduced_seed42.joblib",
+    "bytes": 357686,
+    "sha256": "811606530a25f55c9c4c8cf17c6d48ff3626e2d95edbe82cbfd47d030fc23eea"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/XGBoost_reduced_seed43.joblib",
+    "bytes": 356949,
+    "sha256": "6279afbd64045a4d0400c0124f06c12a5417cd61fada3c9bd5e6f29626b3b146"
+  },
+  {
+    "phase": "phase14a",
+    "file": "models/v2/phase14a/20261223_091310_097299/XGBoost_reduced_seed44.joblib",
+    "bytes": 359061,
+    "sha256": "54845aa3338670424e3b3f412e0776097ce68d9564f34294f54fca3c59091328"
+  },
+  {
+    "phase": "phase14b",
+    "file": "models/v2/phase14b/20261223_091624_225158/GRU_seed42.pt",
+    "bytes": 34679,
+    "sha256": "3805145e6acd3480dac5f542c79b53b87806d9d26108763747da986e2ab6127b"
+  },
+  {
+    "phase": "phase14b",
+    "file": "models/v2/phase14b/20261223_091624_225158/GRU_seed43.pt",
+    "bytes": 34679,
+    "sha256": "b844ec2dc1d14b044d0dc792733546500384f7cf130095ca4393ab1a9ae6ab9e"
+  },
+  {
+    "phase": "phase14b",
+    "file": "models/v2/phase14b/20261223_091624_225158/GRU_seed44.pt",
+    "bytes": 34679,
+    "sha256": "48965702183bf8e56eeb628296fe9fcd8b3ba4103606b66c07088f643e19167a"
+  },
+  {
+    "phase": "phase14b",
+    "file": "models/v2/phase14b/20261223_091624_225158/LSTM_seed42.pt",
+    "bytes": 41349,
+    "sha256": "8c6301fbbe7b639fe50d412b56bf3ba9cd462e340acdc40cfa7cc6b6657edb2b"
+  },
+  {
+    "phase": "phase14b",
+    "file": "models/v2/phase14b/20261223_091624_225158/LSTM_seed43.pt",
+    "bytes": 41349,
+    "sha256": "2e6bc1506f43fbb5e58c991990db2a7034e65a2ea92ce469daf8e6e4394d94f3"
+  },
+  {
+    "phase": "phase14b",
+    "file": "models/v2/phase14b/20261223_091624_225158/LSTM_seed44.pt",
+    "bytes": 41349,
+    "sha256": "f9cc5b41ec15d85f52bf3be716c4e30a48e35eb1d015bfaa833f6a32c7cc6cd0"
+  },
+  {
+    "phase": "phase14b",
+    "file": "models/v2/phase14b/20261223_091624_225158/preprocessing.joblib",
+    "bytes": 4185,
+    "sha256": "6549d3bb509d3cabf2180f6a8b6fd6ccbcd90fd9c745ea00630d76a17f4f3715"
+  },
+  {
+    "phase": "phase14c",
+    "file": "models/v2/phase14c/20261223_091917_308139/dataset_parameters.pt",
+    "bytes": 103933,
+    "sha256": "700bd4186c08b1779c95fe8e2030f25cd8f13e30f17f339c0efa040ec8dbe3b9"
+  },
+  {
+    "phase": "phase14c",
+    "file": "models/v2/phase14c/20261223_091917_308139/seed42/best.ckpt",
+    "bytes": 1461726,
+    "sha256": "b92085b290894f850baa3c91f82e5f311d42aa7856cb21ab3a74772bcbc85699"
+  },
+  {
+    "phase": "phase14c",
+    "file": "models/v2/phase14c/20261223_091917_308139/seed43/best.ckpt",
+    "bytes": 1461726,
+    "sha256": "a7fee62d8428f2d21febd10933877bbc374a80ddf0e1144144a2b9ca01276158"
+  },
+  {
+    "phase": "phase14c",
+    "file": "models/v2/phase14c/20261223_091917_308139/seed44/best.ckpt",
+    "bytes": 1461726,
+    "sha256": "6f4ab0e7933ef82a5b767a911d8452d3aca18719eb65fe4f0ca5defb8cb721c8"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_093219_527554/Base/seed42/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "cb623a373ea20fdbc3910cc45a12c646c6807aa793d734453cd9154a632d02f8"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_093219_527554/Base/seed43/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "0902d50f7d6aa69a775603c1787b893ed8e52bea73e064dc4d38c7e462c3b852"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_093219_527554/Base/seed44/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "865e4b4f4305705500b361f8b1b99e0d4995e16829e5a337640ae1ba15da4a1a"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_093219_527554/Compact/seed42/best.ckpt",
+    "bytes": 1060926,
+    "sha256": "98494157ebe5dbb2aeb890d94ed098bd78a47f9d271d96df6a3b475bd5dd63eb"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_093219_527554/Compact/seed43/best.ckpt",
+    "bytes": 1060926,
+    "sha256": "5ad3a634ec11f59201409f0c7ad81becd1ccb54b742790377832851c188d1d71"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_093219_527554/Compact/seed44/best.ckpt",
+    "bytes": 1060926,
+    "sha256": "f2c678a1764561cc24f5e1c73e5148f618558e6224d1d1e9e37240a7b4d34420"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_093219_527554/dataset_parameters.pt",
+    "bytes": 103933,
+    "sha256": "700bd4186c08b1779c95fe8e2030f25cd8f13e30f17f339c0efa040ec8dbe3b9"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_093219_527554/inner_dataset_parameters.pt",
+    "bytes": 93037,
+    "sha256": "5544a51393d70976ad55bafc47ab827de51aee2da6094ee2426994ec1f54ecec"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_093219_527554/Regularized/seed42/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "7d60664474c112b34dd7c05db40f85884ca56b86ca7d97225861dc29bf6d4fec"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_093219_527554/Regularized/seed43/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "6046a88621527dfeb236c5e864b3e8e28fe4fa0bdc6aa10e61ca6de7ebcaad6b"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_093219_527554/Regularized/seed44/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "74762033b80f6c5bd54a3ac17a1b437b3f8473068a03f9d5dab438f3218fea2a"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Base/seed42/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "cb623a373ea20fdbc3910cc45a12c646c6807aa793d734453cd9154a632d02f8"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Base/seed43/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "0902d50f7d6aa69a775603c1787b893ed8e52bea73e064dc4d38c7e462c3b852"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Base/seed44/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "865e4b4f4305705500b361f8b1b99e0d4995e16829e5a337640ae1ba15da4a1a"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Compact/seed42/best.ckpt",
+    "bytes": 1060926,
+    "sha256": "98494157ebe5dbb2aeb890d94ed098bd78a47f9d271d96df6a3b475bd5dd63eb"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Compact/seed43/best.ckpt",
+    "bytes": 1060926,
+    "sha256": "5ad3a634ec11f59201409f0c7ad81becd1ccb54b742790377832851c188d1d71"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Compact/seed44/best.ckpt",
+    "bytes": 1060926,
+    "sha256": "f2c678a1764561cc24f5e1c73e5148f618558e6224d1d1e9e37240a7b4d34420"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/dataset_parameters.pt",
+    "bytes": 103933,
+    "sha256": "700bd4186c08b1779c95fe8e2030f25cd8f13e30f17f339c0efa040ec8dbe3b9"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/inner_dataset_parameters.pt",
+    "bytes": 93037,
+    "sha256": "5544a51393d70976ad55bafc47ab827de51aee2da6094ee2426994ec1f54ecec"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Refit_Compact/seed42/fixed.ckpt",
+    "bytes": 1069316,
+    "sha256": "02a1e665049347796ae8b4b0b76176bd3627d81e440532f2dec3bcb553cc54e2"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Refit_Compact/seed43/fixed.ckpt",
+    "bytes": 1069316,
+    "sha256": "3c6a36f9631a91160272e87f005b27fd3ede74a1d1bd7e9b4dc613e60afe4b85"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Refit_Compact/seed44/fixed.ckpt",
+    "bytes": 1069316,
+    "sha256": "d010de72744edf30789a5714bcebe911da5f768d186f8f065717ac0bd016a0d2"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Regularized/seed42/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "7d60664474c112b34dd7c05db40f85884ca56b86ca7d97225861dc29bf6d4fec"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Regularized/seed43/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "6046a88621527dfeb236c5e864b3e8e28fe4fa0bdc6aa10e61ca6de7ebcaad6b"
+  },
+  {
+    "phase": "phase15b",
+    "file": "models/v2/phase15b/20261223_095954_537172/Regularized/seed44/best.ckpt",
+    "bytes": 1450782,
+    "sha256": "74762033b80f6c5bd54a3ac17a1b437b3f8473068a03f9d5dab438f3218fea2a"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_100737_717081_No_Weather/dataset_parameters.pt",
+    "bytes": 95421,
+    "sha256": "23dd982a6b0935772bb276b103ffcb81d2ebb081e7188d7d86cf8b17afd75054"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_100737_717081_No_Weather/seed42/best.ckpt",
+    "bytes": 678814,
+    "sha256": "516f63961eb1b0c7bcc32a4ffc3aa1de5a13bb722c0fb174916f3d47299993f5"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_100737_717081_No_Weather/seed43/best.ckpt",
+    "bytes": 678814,
+    "sha256": "8566f2615909d765bffee29a8b8831333cf8ea95240d1994b3e03e863ce5dfc6"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_100737_717081_No_Weather/seed44/best.ckpt",
+    "bytes": 678814,
+    "sha256": "5b5baaa810396455e11244163d9a89e899aab9474b9207c45aad1202a094801e"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_101623_905371_No_Soil/dataset_parameters.pt",
+    "bytes": 100733,
+    "sha256": "dd6463bb8f6d2dd6367852d644b3d017b5f9e7ae8ecfeb9d251f13cf64968d93"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_101623_905371_No_Soil/seed42/best.ckpt",
+    "bytes": 1312790,
+    "sha256": "d2eeadf4a1090ef04d1ba58ba1c15a6e23d2f078f67cf4f4390cfd6ecaad9669"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_101623_905371_No_Soil/seed43/best.ckpt",
+    "bytes": 1312790,
+    "sha256": "8fc5d0dbc8459b8242af42296d9914c5a3ad46c547774c7880c7ef159009235a"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_101623_905371_No_Soil/seed44/best.ckpt",
+    "bytes": 1312790,
+    "sha256": "e22de959282182ed55364b32db1669eebfffc0cb1e9d0255eb74bb250f7cb91f"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_102706_031157_No_Cultivation/dataset_parameters.pt",
+    "bytes": 103421,
+    "sha256": "66fdef9cfc18e86ccd07a678fd11adb91702dc7dfc3afd70859bd95981cc19df"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_102706_031157_No_Cultivation/seed42/best.ckpt",
+    "bytes": 1414142,
+    "sha256": "bca473f170dfb4f2bf8f4a45cea883a0faabfcf22422c462950007673d995d70"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_102706_031157_No_Cultivation/seed43/best.ckpt",
+    "bytes": 1414142,
+    "sha256": "b760c3243f88321e32487c697a93bcfd18b9fa8ddeaf134c33aac9b7252765f0"
+  },
+  {
+    "phase": "phase15c",
+    "file": "models/v2/phase15c/20261223_102706_031157_No_Cultivation/seed44/best.ckpt",
+    "bytes": 1414142,
+    "sha256": "6cada6031d93227b213ca6e0a922891a2220b9c192976195c8db926cd5121cb3"
+  }
+]

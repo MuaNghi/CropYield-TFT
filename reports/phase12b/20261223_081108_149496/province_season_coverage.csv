@@ -1,0 +1,27 @@
+﻿province,season,rows,unique_years,first_year,last_year,valid_targets,missing_year_count
+An Giang,dong_xuan,30,30,1995,2024,30,0
+An Giang,he_thu-thu_dong,30,30,1995,2024,30,0
+Bạc Liêu,dong_xuan,30,30,1995,2024,29,0
+Bạc Liêu,he_thu-thu_dong,30,30,1995,2024,30,0
+Bến Tre,dong_xuan,30,30,1995,2024,30,0
+Bến Tre,he_thu-thu_dong,30,30,1995,2024,30,0
+Cà Mau,dong_xuan,30,30,1995,2024,18,0
+Cà Mau,he_thu-thu_dong,30,30,1995,2024,30,0
+Cần Thơ,dong_xuan,30,30,1995,2024,30,0
+Cần Thơ,he_thu-thu_dong,30,30,1995,2024,30,0
+Hậu Giang,dong_xuan,30,30,1995,2024,21,0
+Hậu Giang,he_thu-thu_dong,30,30,1995,2024,21,0
+Kiên Giang,dong_xuan,30,30,1995,2024,30,0
+Kiên Giang,he_thu-thu_dong,30,30,1995,2024,30,0
+Long An,dong_xuan,30,30,1995,2024,30,0
+Long An,he_thu-thu_dong,30,30,1995,2024,30,0
+Sóc Trăng,dong_xuan,30,30,1995,2024,30,0
+Sóc Trăng,he_thu-thu_dong,30,30,1995,2024,30,0
+Tiền Giang,dong_xuan,30,30,1995,2024,30,0
+Tiền Giang,he_thu-thu_dong,30,30,1995,2024,30,0
+Trà Vinh,dong_xuan,30,30,1995,2024,30,0
+Trà Vinh,he_thu-thu_dong,30,30,1995,2024,30,0
+Vĩnh Long,dong_xuan,30,30,1995,2024,30,0
+Vĩnh Long,he_thu-thu_dong,30,30,1995,2024,30,0
+Đồng Tháp,dong_xuan,30,30,1995,2024,30,0
+Đồng Tháp,he_thu-thu_dong,30,30,1995,2024,30,0

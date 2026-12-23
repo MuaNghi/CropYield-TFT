@@ -1,0 +1,46 @@
+{
+  "phase": "15D_V2_ERROR_ANALYSIS",
+  "models": 20,
+  "validation_samples": 94,
+  "series_clusters": 47,
+  "bootstrap_replicates": 5000,
+  "protected_files_verified": 104,
+  "test_metrics_computed": false,
+  "training_performed": false,
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase15d\\20261223_115200_908915"
+}
+
+SENSITIVITY (ALL REGIONS)
+scenario                        all  exclude_BenTre2020  exclude_two_TFT_errors
+model                                                                          
+GRU                        0.309982            0.251388                0.219951
+GlobalMean                 0.965848            0.918371                0.907954
+LSTM                       0.320665            0.259299                0.226556
+LinearRegression_calendar  0.428593            0.367847                0.337853
+ProvinceSeasonMean         0.645726            0.601299                0.587644
+RandomForest_full          0.458912            0.406500                0.379236
+RandomForest_reduced       0.477825            0.424467                0.397003
+Ridge_calendar             0.419560            0.357456                0.327150
+Ridge_current_matched      0.411970            0.349744                0.317622
+Ridge_full                 0.424895            0.362769                0.331295
+Ridge_history_matched      0.418102            0.361539                0.334973
+Ridge_reduced              0.388704            0.325694                0.293177
+SeasonMean                 0.837355            0.782935                0.765424
+TFT_Compact                0.358430            0.299650                0.267691
+TFT_Full                   0.308602            0.251593                0.218499
+TFT_No_Cultivation         0.310677            0.255225                0.223009
+TFT_No_Soil                0.320472            0.260597                0.225450
+TFT_No_Weather             0.307517            0.251903                0.222466
+XGBoost_full               0.431183            0.379975                0.352654
+XGBoost_reduced            0.444259            0.396591                0.369406
+
+PAIRED BOOTSTRAP (TFT Full minus comparator)
+           comparator  delta_MAE    CI_low   CI_high
+                  GRU  -0.001380 -0.022745  0.021229
+                 LSTM  -0.012063 -0.041418  0.017382
+Ridge_history_matched  -0.109500 -0.165169 -0.052837
+       TFT_No_Weather   0.001084 -0.024863  0.027221
+          TFT_No_Soil  -0.011870 -0.037239  0.013182
+   TFT_No_Cultivation  -0.002075 -0.025550  0.021176
+          TFT_Compact  -0.049828 -0.079369 -0.021807

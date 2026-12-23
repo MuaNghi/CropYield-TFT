@@ -1,0 +1,40 @@
+﻿script,line,name,value
+phase03c_collect_soilgrids.py,55,DEPTH,'5-15cm'
+phase03c_collect_soilgrids.py,57,RESOLUTION,250
+phase03c_collect_soilgrids.py,59,MIN_COVERAGE,0.5
+phase03c_collect_soilgrids.py,61,LAYERS,"{'phh2o': {'feature': 'soil_ph', 'factor': 10, 'unit': 'pH', 'minimum': 0, 'maximum': 14}, 'soc': {'feature': 'soil_soc_g_kg', 'factor': 10, 'unit': 'g/kg', 'minimum': 0, 'maximum': 1000}, 'nitrogen': {'feature': 'soil_nitrogen_g_kg', 'factor': 100, 'unit': 'g/kg', 'minimum': 0, 'maximum': 1000}, 'clay': {'feature': 'soil_clay_pct', 'factor': 10, 'unit': '%', 'minimum': 0, 'maximum': 100}, 'sand': {'feature': 'soil_sand_pct', 'factor': 10, 'unit': '%', 'minimum': 0, 'maximum': 100}, 'silt': {'feature': 'soil_silt_pct', 'factor': 10, 'unit': '%', 'minimum': 0, 'maximum': 100}}"
+phase03c_collect_soilgrids.py,106,WCS_CRS,'http://www.opengis.net/def/crs/EPSG/0/152160'
+phase03c_collect_soilgrids.py,275,geometries,{}
+phase03c_collect_soilgrids.py,277,required_extensions,"['.shp', '.shx', '.dbf', '.prj']"
+phase03c_collect_soilgrids.py,690,rasters,{}
+phase03c_collect_soilgrids.py,691,source_manifest,[]
+phase03c_collect_soilgrids.py,802,results,[]
+phase03c_collect_soilgrids.py,803,quality_rows,[]
+phase03c2_audit_soil_pixels.py,35,MIN_COVERAGE,0.5
+phase03c2_audit_soil_pixels.py,40,TEXTURE_TOLERANCE,1.0
+phase03c2_audit_soil_pixels.py,42,LAYERS,"{'phh2o': {'feature': 'soil_ph', 'factor': 10, 'min': 0.01, 'max': 14}, 'soc': {'feature': 'soil_soc_g_kg', 'factor': 10, 'min': 0, 'max': 1000}, 'nitrogen': {'feature': 'soil_nitrogen_g_kg', 'factor': 100, 'min': 0, 'max': 1000}, 'clay': {'feature': 'soil_clay_pct', 'factor': 10, 'min': 0, 'max': 100}, 'sand': {'feature': 'soil_sand_pct', 'factor': 10, 'min': 0, 'max': 100}, 'silt': {'feature': 'soil_silt_pct', 'factor': 10, 'min': 0, 'max': 100}}"
+phase03c2_audit_soil_pixels.py,213,arrays,{}
+phase03c2_audit_soil_pixels.py,214,masks,{}
+phase03c2_audit_soil_pixels.py,215,metadata_rows,[]
+phase03c2_audit_soil_pixels.py,217,reference_shape,None
+phase03c2_audit_soil_pixels.py,218,reference_transform,None
+phase03c2_audit_soil_pixels.py,219,reference_crs,None
+phase03c2_audit_soil_pixels.py,372,converted,{}
+phase03c2_audit_soil_pixels.py,453,soil_results,[]
+phase03c2_audit_soil_pixels.py,454,quality_results,[]
+phase03c2_audit_soil_pixels.py,455,distribution_results,[]
+phase03c2_audit_soil_pixels.py,776,approved_path,None
+phase03c3_finalize_soil.py,37,MAX_PARTIAL_INVALID_FRACTION,0.01
+phase03c3_finalize_soil.py,38,MIN_VALID_COVERAGE,0.5
+phase03c3_finalize_soil.py,39,TEXTURE_TOLERANCE,1.0
+phase03c3_finalize_soil.py,41,LAYERS,"{'phh2o': ('soil_ph', 10, 0.01, 14), 'soc': ('soil_soc_g_kg', 10, 0, 1000), 'nitrogen': ('soil_nitrogen_g_kg', 100, 0, 1000), 'clay': ('soil_clay_pct', 10, 0, 100), 'sand': ('soil_sand_pct', 10, 0, 100), 'silt': ('soil_silt_pct', 10, 0, 100)}"
+phase03c3_finalize_soil.py,188,raw_arrays,{}
+phase03c3_finalize_soil.py,189,available_masks,{}
+phase03c3_finalize_soil.py,191,reference_shape,None
+phase03c3_finalize_soil.py,192,reference_transform,None
+phase03c3_finalize_soil.py,193,reference_crs,None
+phase03c3_finalize_soil.py,375,review_records,[]
+phase03c3_finalize_soil.py,376,pixel_examples,[]
+phase03c3_finalize_soil.py,377,recomputed_rows,[]
+phase03c3_finalize_soil.py,618,feature_errors,[]
+phase03c3_finalize_soil.py,709,approved_path,None

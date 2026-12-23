@@ -1,0 +1,51 @@
+{
+  "phase": "15A_V2_TFT_REPLAY_XAI",
+  "complete": true,
+  "replay_max_diff": 2.3730468790006398e-07,
+  "label_checks": [
+    {
+      "seed": 42,
+      "label_perturbation_max_diff": 0.0
+    },
+    {
+      "seed": 43,
+      "label_perturbation_max_diff": 0.0
+    },
+    {
+      "seed": 44,
+      "label_perturbation_max_diff": 0.0
+    }
+  ],
+  "protected_files_verified": 23,
+  "test_metrics_computed": false,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase15a\\20261223_093013_617795"
+}
+
+TOP XAI WEIGHTS
+            group           variable  weight_sum  samples  mean_weight
+        attention                t-3   96.094648      282     0.340761
+        attention                t-1   93.312812      282     0.330896
+        attention                t-2   92.592545      282     0.328342
+ static_variables      soil_soc_g_kg   54.063548      282     0.191715
+encoder_variables               year   44.210111      282     0.156773
+ static_variables           province   41.170633      282     0.145995
+decoder_variables               year   40.046536      282     0.142009
+ static_variables             season   37.120011      282     0.131631
+encoder_variables        solar_total   35.766402      282     0.126831
+ static_variables soil_nitrogen_g_kg   35.755211      282     0.126792
+encoder_variables     rainfall_total   25.789598      282     0.091452
+ static_variables             region   25.398202      282     0.090065
+encoder_variables          rain_days   23.004634      282     0.081577
+decoder_variables        solar_total   22.271072      282     0.078975
+decoder_variables           temp_max   21.802028      282     0.077312
+decoder_variables      humidity_mean   19.665711      282     0.069737
+encoder_variables       area_lag2_ha   18.026228      282     0.063923
+decoder_variables           temp_min   15.940914      282     0.056528
+
+TOP ERRORS
+          sample_id       region   province          season  year   actual      p10      p50      p90  absolute_error  covered
+mekong_delta|MD0146 mekong_delta    Bến Tre       dong_xuan  2020 0.037736 5.198267 5.648149 6.115845        5.610413    False
+mekong_delta|MD0626 mekong_delta   Trà Vinh       dong_xuan  2020 3.542149 6.387908 6.838369 7.092270        3.296220    False
+mekong_delta|MD0176 mekong_delta    Bến Tre he_thu-thu_dong  2020 3.467290 4.066911 4.512000 4.879783        1.044710    False
+mekong_delta|MD0566 mekong_delta Tiền Giang       dong_xuan  2020 6.493056 7.062227 7.216872 7.309519        0.723816    False
+mekong_delta|MD0236 mekong_delta     Cà Mau he_thu-thu_dong  2020 3.877095 4.194170 4.520071 4.929159        0.642976    False

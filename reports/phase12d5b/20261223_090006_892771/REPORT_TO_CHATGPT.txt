@@ -1,0 +1,35 @@
+{
+  "phase": "12D5B_SEASON_UNIT_COMPARISON",
+  "reference_tables": 9,
+  "metadata_rows_found": 0,
+  "candidate_mappings_tested": 3,
+  "comparison_rows": 1170,
+  "original_kaggle_rows": 780,
+  "kaggle_targets_modified": false,
+  "extreme_targets_removed": false,
+  "target_units_verified": false,
+  "season_mapping_approved": false,
+  "forecast_cutoff_verified": false,
+  "soil_exception_approved": false,
+  "integration_approved": false,
+  "training_approved": false,
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase12d5b\\20261223_090006_892771",
+  "data_path": "D:\\CropYield-TFT\\data\\external\\mekong_nso_seasons\\20261223_090006_892771"
+}
+
+NSO RICE TABLE METADATA
+Empty DataFrame
+Columns: [table_id, prefix, database, title, source, n_cells, n_vars, variables, parquet]
+Index: []
+
+SEASON COMPARISON METRICS
+  kaggle_season      reference_group  kaggle_rows  comparable_yield_rows  mean_absolute_yield_difference  median_absolute_yield_difference  maximum_yield_difference  within_0_15_t_ha  above_0_15_t_ha  area_comparable_rows  area_equal_rows  production_comparable_rows  production_equal_rows
+      dong_xuan V06_16/V06_17/V06_18          390                    355                        0.002775                          0.002448                  0.108182               355                0                   355              355                         355                    355
+he_thu-thu_dong V06_19/V06_20/V06_21          390                    368                        0.002550                          0.002372                  0.016250               368                0                   368              368                         368                    368
+he_thu-thu_dong V06_22/V06_23/V06_24          390                    255                        0.868806                          0.737460                  3.653923                25              230                   255                0                         255                      1
+
+EXTREME TARGET REVIEW
+province  year    season      reference_group  yield_ratio_candidate  reference_yield_t_ha  yield_difference
+ Bến Tre  2016 dong_xuan V06_16/V06_17/V06_18               0.052980                  0.05          0.002980
+ Bến Tre  2020 dong_xuan V06_16/V06_17/V06_18               0.037736                  0.04          0.002264

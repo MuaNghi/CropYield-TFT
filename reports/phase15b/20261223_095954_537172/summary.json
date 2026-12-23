@@ -1,0 +1,20 @@
+{
+  "phase": "15B_V2_TFT_TUNING",
+  "inner_train_samples": 547,
+  "inner_validation_samples": 94,
+  "outer_train_samples": 641,
+  "outer_validation_samples": 94,
+  "winner": "Compact",
+  "fixed_refit_epochs": 36,
+  "runs": 12,
+  "recovered_inner_runs": 9,
+  "new_refit_runs": 3,
+  "source_tuning_run": "20261223_093219_527554",
+  "refit_scheduler_disabled": true,
+  "target_history_used": false,
+  "test_metrics_computed": false,
+  "protected_files_verified": 78,
+  "complete": true,
+  "model_path": "D:\\CropYield-TFT\\models\\v2\\phase15b\\20261223_095954_537172",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase15b\\20261223_095954_537172"
+}

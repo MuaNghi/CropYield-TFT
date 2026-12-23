@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "D:\CropYield-TFT\scripts\phase15a_audit_tft_v2.py", line 56, in <module>
+    try: main()
+         ^^^^^^
+  File "D:\CropYield-TFT\scripts\phase15a_audit_tft_v2.py", line 36, in main
+    model=TemporalFusionTransformer.load_from_checkpoint(item['checkpoint'],map_location='cpu',weights_only=False); model.eval()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\utilities\model_helpers.py", line 125, in wrapper
+    return self.method(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\core\module.py", line 1611, in load_from_checkpoint
+    loaded = _load_from_checkpoint(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\core\saving.py", line 91, in _load_from_checkpoint
+    model = _load_state(cls, checkpoint, strict=strict, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\lightning\pytorch\core\saving.py", line 165, in _load_state
+    obj = instantiator(cls, _cls_kwargs) if instantiator else cls(**_cls_kwargs)
+                                                              ^^^^^^^^^^^^^^^^^^
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\pytorch_forecasting\models\temporal_fusion_transformer\_tft.py", line 202, in __init__
+    super().__init__(loss=loss, logging_metrics=logging_metrics, **kwargs)
+TypeError: BaseModel.__init__() got an unexpected keyword argument 'weights_only'

@@ -1,0 +1,2 @@
+﻿province,total_pixels,valid_common_pixels,common_coverage_fraction,all_six_zero_excluded,partial_invalid_pixels,partial_invalid_fraction,identified_ph_zero,unexplained_pixels,texture_bad_pixels,review_required
+Cần Thơ,23210,20011,0.8621714778112882,1617,1582,0.06816027574321414,1582,0,0,True

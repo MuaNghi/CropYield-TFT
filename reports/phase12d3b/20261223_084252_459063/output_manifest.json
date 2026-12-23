@@ -1,0 +1,62 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d3b\\20261223_084252_459063\\api_response_metadata.json",
+    "bytes": 98211,
+    "sha256": "4fb21e2be0b12b59cd9cde76138231cd818ea16f1343e698b03e4a49e3da1f59"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d3b\\20261223_084252_459063\\download_failures.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d3b\\20261223_084252_459063\\download_progress.json",
+    "bytes": 104,
+    "sha256": "791a20833bdc1245a55ae481f114efe20990e89e000b3c842311cdfe11e2f0fc"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d3b\\20261223_084252_459063\\province_weather_mapping.csv",
+    "bytes": 1892,
+    "sha256": "4015dfe1900bf4b17cd4f632f3f68c1312e6351de38ca03086701b2a481d8307"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d3b\\20261223_084252_459063\\province_year_coverage.csv",
+    "bytes": 21000,
+    "sha256": "d0993c2ae65084db21688b3e3b25c644e4dc27c8f5859e00d7a61171312e92c4"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d3b\\20261223_084252_459063\\shared_weather_points.csv",
+    "bytes": 359,
+    "sha256": "83b2e53d495dd540ee5555207b248b9f26f9caf97cd2fbf329ff3c496bb1e784"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d3b\\20261223_084252_459063\\summary.json",
+    "bytes": 1792,
+    "sha256": "4635d9f1c8c0a4a7db555990ec11aa6f3b548199acc1f49a5923cfab60509de6"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d3b\\20261223_084252_459063\\unique_weather_points.csv",
+    "bytes": 276,
+    "sha256": "b31e0af341fa53309b68d7667acc7f7a5748ddc401304027010ec41f59da8502"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d3b\\20261223_084252_459063\\weather_parameter_statistics.csv",
+    "bytes": 623,
+    "sha256": "009f4ca634f5e1114239256858e276ed007c73249380c570c672b37679064eab"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d3b\\20261223_084252_459063\\weather_quality_audit.json",
+    "bytes": 251,
+    "sha256": "0e5d98442d78bd2e0e31643cd752166e67e7bb4a1b9c0a06d9f44a7b52a36134"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_weather_daily\\20261223_084252_459063\\mekong_grid_weather_daily.csv",
+    "bytes": 6602244,
+    "sha256": "5d090c8a998d743bf6df88b39ae03115c2f6606d0409e8bdb80e4a7a6405ca5c"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_weather_daily\\20261223_084252_459063\\mekong_province_weather_daily.csv",
+    "bytes": 28825332,
+    "sha256": "305504496d4d436b9d90eadcc3ff286040e7f425453d1ee099e6d5a9af8b2112"
+  }
+]

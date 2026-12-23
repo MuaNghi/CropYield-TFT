@@ -1,0 +1,42 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5d\\20261223_090233_448346\\extreme_rainfall_review.csv",
+    "bytes": 840,
+    "sha256": "4ae844800f23e8ab13143c30968656577401f760af7572db35d0d6aae02fa862"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5d\\20261223_090233_448346\\REPORT_TO_CHATGPT.txt",
+    "bytes": 3744,
+    "sha256": "37b713bf30fe973a0ab029516771957d6c9c2fe88b8badbc8a3b3998fdc6635d"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5d\\20261223_090233_448346\\summary.json",
+    "bytes": 1077,
+    "sha256": "00609b60b1e33a21e0ff7a82a052b282beceed5e050027eecfab37bdb1c20447"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5d\\20261223_090233_448346\\v1_feature_naming_audit.csv",
+    "bytes": 341,
+    "sha256": "0a5f1cf94865c38d411d4c74d6cf23f835b0f547f82fcb98ebfe8414d12672bf"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d5d\\20261223_090233_448346\\weather_window_coverage.csv",
+    "bytes": 118,
+    "sha256": "ffcab340bfdb3bf38035882a5cfb62e0df1235a7af1f1448b15f01bbc0e99eb4"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_weather_features\\20261223_090233_448346\\mekong_season_windows.csv",
+    "bytes": 74688,
+    "sha256": "cd574432f17071db2f380ac595cdf9021e0ed3e2b8abfc79f056291c6e3b852f"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_weather_features\\20261223_090233_448346\\mekong_weather_features.csv",
+    "bytes": 185004,
+    "sha256": "697274cb91318d88df68a5a940c9679be6527f36c9af08f2fdc083695b960379"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_weather_features\\20261223_090233_448346\\mekong_weather_sequences_daily.csv",
+    "bytes": 11025703,
+    "sha256": "7f266080cff172e879718f512c80f873e54e6dd7516b90b73e574608a99f78db"
+  }
+]

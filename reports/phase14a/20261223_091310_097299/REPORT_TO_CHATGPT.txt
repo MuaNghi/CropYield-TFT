@@ -1,0 +1,60 @@
+{
+  "phase": "14A_V2_MACHINE_LEARNING",
+  "models_trained": 13,
+  "train_tabular_samples": 786,
+  "validation_tabular_samples": 95,
+  "train_matched_samples": 641,
+  "validation_matched_samples": 94,
+  "cv_folds": 4,
+  "cv_records": 200,
+  "full_features": 27,
+  "reduced_features": 21,
+  "history_matched_features": 81,
+  "best_tabular_model": "Ridge_reduced",
+  "best_tabular_MAE": 0.39257481203109584,
+  "best_matched_model": "Ridge_reduced",
+  "best_matched_MAE": 0.3887039777102595,
+  "validation_prediction_rows": 2267,
+  "target_history_used": false,
+  "test_dataset_loaded_for_evaluation": false,
+  "test_metrics_computed": false,
+  "v1_model_modified": false,
+  "retrospective_conditional_experiment": true,
+  "protected_files_verified": 20,
+  "elapsed_seconds": 65.34,
+  "complete": true,
+  "model_path": "D:\\CropYield-TFT\\models\\v2\\phase14a\\20261223_091310_097299",
+  "report_path": "D:\\CropYield-TFT\\reports\\phase14a\\20261223_091310_097299"
+}
+
+VALIDATION METRICS
+                    model evaluation_set  samples      MAE     RMSE        R2       MAPE      bias
+            Ridge_reduced        matched       94 0.388704 0.828018  0.414574 182.096638  0.196931
+    Ridge_current_matched        matched       94 0.411970 0.846402  0.388290 181.209364  0.287069
+    Ridge_history_matched        matched       94 0.418102 0.773191  0.489535 166.492281  0.050637
+           Ridge_calendar        matched       94 0.419560 0.829580  0.412362 181.144422  0.291357
+               Ridge_full        matched       94 0.424895 0.846586  0.388023 181.519117  0.291711
+LinearRegression_calendar        matched       94 0.428593 0.817765  0.428982 177.878588  0.300624
+             XGBoost_full        matched       94 0.431183 0.745281  0.525722 153.026293 -0.161686
+          XGBoost_reduced        matched       94 0.444259 0.734459  0.539396 144.342942 -0.190082
+        RandomForest_full        matched       94 0.458912 0.772732  0.490140 157.285934 -0.206633
+     RandomForest_reduced        matched       94 0.477825 0.794352  0.461211 160.577264 -0.222384
+       ProvinceSeasonMean        matched       94 0.645726 0.913433  0.287564 144.663091 -0.477653
+               SeasonMean        matched       94 0.837355 1.117540 -0.066397 179.092048 -0.509387
+               GlobalMean        matched       94 0.965848 1.254374 -0.343528 166.118422 -0.634285
+            Ridge_reduced        tabular       95 0.392575 0.827297  0.410535 180.301936  0.186895
+           Ridge_calendar        tabular       95 0.418161 0.825727  0.412771 179.283912  0.285273
+             XGBoost_full        tabular       95 0.427436 0.741388  0.526602 151.427630 -0.159192
+               Ridge_full        tabular       95 0.428739 0.846011  0.383565 179.735930  0.280323
+LinearRegression_calendar        tabular       95 0.429101 0.814919  0.428042 176.083146  0.292441
+          XGBoost_reduced        tabular       95 0.439706 0.730584  0.540299 142.825428 -0.188204
+        RandomForest_full        tabular       95 0.454758 0.768683  0.491103 155.640671 -0.205135
+     RandomForest_reduced        tabular       95 0.473999 0.790248  0.462150 158.905436 -0.218839
+       ProvinceSeasonMean        tabular       95 0.670791 0.960222  0.205895 143.628942 -0.504488
+               SeasonMean        tabular       95 0.834697 1.113262 -0.067405 177.301283 -0.510182
+               GlobalMean        tabular       95 0.967282 1.252867 -0.351902 164.547709 -0.639209
+
+BEST MATCHED MODEL BY REGION
+        model evaluation_set          region  samples      MAE     RMSE       R2       MAPE     bias
+Ridge_reduced        matched    mekong_delta       50 0.536808 1.102864 0.356184 339.058206 0.278470
+Ridge_reduced        matched red_river_delta       44 0.220403 0.287316 0.762310   3.731220 0.104272

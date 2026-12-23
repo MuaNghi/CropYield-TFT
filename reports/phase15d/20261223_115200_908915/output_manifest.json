@@ -1,0 +1,42 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15d\\20261223_115200_908915\\errors_by_region_province.csv",
+    "bytes": 76494,
+    "sha256": "3d1b24429e581f42d874bfa944b2f5ebd187988932e74713ba2f742582b2ac8a"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15d\\20261223_115200_908915\\errors_by_region_season.csv",
+    "bytes": 12743,
+    "sha256": "628e8d1acda82c445edec965d6892e9e37cdc6c62b1a9eb9b81565d109a9be1e"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15d\\20261223_115200_908915\\errors_by_region_year.csv",
+    "bytes": 12385,
+    "sha256": "01492a4e41c4b2e5705aad3905289a1711b304ca169b0de57caf95cd8d29ea5d"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15d\\20261223_115200_908915\\paired_bootstrap.csv",
+    "bytes": 581,
+    "sha256": "51dcd106064fce5e8861494f98343d7f15818d86b431ebf75f09f7d41da6d54e"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15d\\20261223_115200_908915\\REPORT_TO_CHATGPT.txt",
+    "bytes": 2642,
+    "sha256": "ade9ad7c1c8713f0baa1af9c77cb42721d294dfd71a34ee96dcc168b4951aca8"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15d\\20261223_115200_908915\\sensitivity_metrics.csv",
+    "bytes": 29001,
+    "sha256": "865aa5d7aed4384944b261cff394fb9f4085f22b959c1bc04f5a9d9d7174aba9"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15d\\20261223_115200_908915\\summary.json",
+    "bytes": 351,
+    "sha256": "41802c6aec659084c7867ff252340e1a3ef3be74c575745aaa7cd227596b65da"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15d\\20261223_115200_908915\\validation_errors.csv",
+    "bytes": 272031,
+    "sha256": "ae5fc0065daf7a723950e2fe107ad7d404d8286a683d4241a74d92909e2e9015"
+  }
+]

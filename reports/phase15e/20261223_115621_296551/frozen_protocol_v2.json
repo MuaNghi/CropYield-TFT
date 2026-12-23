@@ -1,0 +1,48 @@
+{
+  "version": "V2",
+  "primary_model": "TFT_Full",
+  "primary_model_phase": "phase14c",
+  "selection_reason": "Research objective and validation evidence",
+  "expected_model_configurations": 20,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "train_tabular_samples": 786,
+  "train_matched_samples": 641,
+  "validation_matched_samples": 94,
+  "expected_test_tabular_samples": 144,
+  "expected_test_matched_samples": 142,
+  "test_years": [
+    2022,
+    2023,
+    2024
+  ],
+  "primary_metric": "MAE",
+  "secondary_metrics": [
+    "RMSE",
+    "R2",
+    "MAPE",
+    "WAPE",
+    "bias"
+  ],
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "retain_extreme_targets": true,
+  "target_history_allowed": false,
+  "test_based_model_selection_allowed": false,
+  "test_based_tuning_allowed": false,
+  "matched_comparison_required": true,
+  "regional_comparison_required": true,
+  "retrospective_evaluation": true,
+  "historical_publication_vintage_verified": false,
+  "area_unit_metadata_verified": false,
+  "combined_season_protocol_approved": false,
+  "soil_exception_approved": false,
+  "v1_test_previously_evaluated": true,
+  "test_metrics_computed": false
+}

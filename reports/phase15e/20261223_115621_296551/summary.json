@@ -1,0 +1,14 @@
+{
+  "phase": "15E_V2_FREEZE",
+  "primary_model": "TFT_Full",
+  "expected_configurations": 20,
+  "model_files_inventoried": 69,
+  "dataset_files_inventoried": 9,
+  "training_performed": false,
+  "test_metrics_computed": false,
+  "artifact_inventory_complete": true,
+  "checkpoint_registry_verified": false,
+  "final_test_execution_ready": false,
+  "complete": true,
+  "report_path": "D:\\CropYield-TFT\\reports\\phase15e\\20261223_115621_296551"
+}

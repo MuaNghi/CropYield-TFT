@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "D:\CropYield-TFT\scripts\phase16b_evaluate_v2.py", line 119, in <module>
+    try: main()
+         ^^^^^^
+  File "D:\CropYield-TFT\scripts\phase16b_evaluate_v2.py", line 62, in main
+    obj=joblib.load(a['file']); cols=obj['group_columns']; means=obj['group_means']; default=obj['global_mean']
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\joblib\numpy_pickle.py", line 755, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "D:\CropYield-TFT\.venv-dl\Lib\site-packages\joblib\numpy_pickle.py", line 632, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1256, in load
+    dispatch[key[0]](self)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1581, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1622, in find_class
+    __import__(module, level=0)
+ModuleNotFoundError: No module named 'pyarrow'

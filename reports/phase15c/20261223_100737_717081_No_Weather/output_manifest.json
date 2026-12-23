@@ -1,0 +1,52 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_100737_717081_No_Weather\\model_registry.json",
+    "bytes": 1212,
+    "sha256": "f7c4e35ce02bdb920b6e8356c5884f8b35f76386cc0d492c79b005787eaee2c9"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_100737_717081_No_Weather\\REPORT_TO_CHATGPT.txt",
+    "bytes": 1631,
+    "sha256": "f6991ff2c352340c72010c742ba94081d14339a7cb26e5a80958aa1ae9d5ac13"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_100737_717081_No_Weather\\seed_metrics.csv",
+    "bytes": 724,
+    "sha256": "f7483c8f6c838b9a43349db4a6b430a034ff2d708cf834228a59c0a36b7deb96"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_100737_717081_No_Weather\\summary.json",
+    "bytes": 829,
+    "sha256": "746715021c056c925ba61ec037db4f8c6d56203a040b2ddd7833bdc1368db2d7"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_100737_717081_No_Weather\\validation_metrics.csv",
+    "bytes": 452,
+    "sha256": "b2a223bb417670f5a804d84392210c97234527e0f6a765527385a246ec00dfbd"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase15c\\20261223_100737_717081_No_Weather\\validation_predictions.csv",
+    "bytes": 9853,
+    "sha256": "49b2ea03ef7baa1996f6b05ee190aaeae5cfefd4cddad4bf0c54241408759fac"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_100737_717081_No_Weather\\dataset_parameters.pt",
+    "bytes": 95421,
+    "sha256": "23dd982a6b0935772bb276b103ffcb81d2ebb081e7188d7d86cf8b17afd75054"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_100737_717081_No_Weather\\seed42\\best.ckpt",
+    "bytes": 678814,
+    "sha256": "516f63961eb1b0c7bcc32a4ffc3aa1de5a13bb722c0fb174916f3d47299993f5"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_100737_717081_No_Weather\\seed43\\best.ckpt",
+    "bytes": 678814,
+    "sha256": "8566f2615909d765bffee29a8b8831333cf8ea95240d1994b3e03e863ce5dfc6"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\models\\v2\\phase15c\\20261223_100737_717081_No_Weather\\seed44\\best.ckpt",
+    "bytes": 678814,
+    "sha256": "5b5baaa810396455e11244163d9a89e899aab9474b9207c45aad1202a094801e"
+  }
+]

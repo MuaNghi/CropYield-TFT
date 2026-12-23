@@ -1,0 +1,42 @@
+[
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4b\\20261223_085236_159283\\raster_source_manifest.json",
+    "bytes": 8945,
+    "sha256": "c25f64a58fd6048e4afc4976e80d6e02b55396c6e84a7a245e7e6ff278532435"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4b\\20261223_085236_159283\\REPORT_TO_CHATGPT.txt",
+    "bytes": 6220,
+    "sha256": "0b04a3a82f5a09afcacf276c998712b9548b28cffde4d1ee09bdfdb8d2c6f3fc"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4b\\20261223_085236_159283\\soil_pixel_quality.csv",
+    "bytes": 1152,
+    "sha256": "3c13947dd6825ec6c243d74c7e816021007d36755a5afa40a609bc60d2fdba15"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4b\\20261223_085236_159283\\soil_review_required.csv",
+    "bytes": 301,
+    "sha256": "1f3a693e7072af5ff2940f71fdf5345d6af42c2e4d9497802314fdcea4fa5816"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4b\\20261223_085236_159283\\spatial_configuration.json",
+    "bytes": 654,
+    "sha256": "e419076998b57685946437e952c19a1408396e6ff4ea137a39912b2a0e6d0b8b"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\reports\\phase12d4b\\20261223_085236_159283\\summary.json",
+    "bytes": 1186,
+    "sha256": "fd9ce1fda7e2d6297caa04716fe0c263f5129537b7bfe4c81ce0a72593bb01c2"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_soil\\20261223_085236_159283\\mekong_riceatlas_boundaries.geojson",
+    "bytes": 2170892,
+    "sha256": "1a597abd3703aad39e611fb39042a3d730b825957ab66cdd2d912f324468a8d2"
+  },
+  {
+    "file": "D:\\CropYield-TFT\\data\\external\\mekong_soil\\20261223_085236_159283\\mekong_soil_static_features.csv",
+    "bytes": 2100,
+    "sha256": "8d559b6f8dfbf20f941cb3be24915389b37cb52afc6c1e3246415be0b1f226b6"
+  }
+]
