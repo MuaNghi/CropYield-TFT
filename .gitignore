@@ -53,3 +53,9 @@ secrets.json
 Thumbs.db
 desktop.ini
 
+/reports/REPORT_TO_CHATGPT.txt
+/reports/soil_geometry_paths.txt
+node_modules/
+.cache/
+kaggle.json
+*.safetensors.tmp

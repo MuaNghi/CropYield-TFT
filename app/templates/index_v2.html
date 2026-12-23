@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#154c36">
+    <title>CropYield TFT | Dự báo năng suất lúa</title>
+    <link rel="stylesheet" href="/static/style_v2.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <a class="brand" href="#forecast">
+            <span class="brand-icon">🌾</span>
+            <span>
+                <strong>CropYield<span class="brand-accent"> TFT</span></strong>
+                <small>Nghiên cứu dự báo năng suất lúa</small>
+            </span>
+        </a>
+        <nav aria-label="Điều hướng">
+            <a href="/">V1</a><a href="#overview">V2 · Tổng quan</a><a href="#forecast">Dự báo</a>
+            <a href="#analysis">Phân tích</a>
+            <a href="#research">Nghiên cứu</a>
+        </nav>
+        <div id="serverStatus" class="status">
+            <span class="status-dot"></span>
+            Đang kết nối
+        </div>
+    </div>
+</header>
+
+<main class="container">
+<section id="overview"><div class="section-heading"><h2>Tổng quan V2 · Hai vùng nghiên cứu</h2></div><div class="metric-grid"><article class="metric"><span>Tỉnh lịch sử</span><strong>24</strong></article><article class="metric"><span>Vùng</span><strong>2</strong></article><article class="metric"><span>Bản ghi tích hợp</span><strong>1.110</strong></article><article class="metric"><span>Cấu hình thực nghiệm</span><strong>20</strong></article></div></section>
+
+    <section id="forecast">
+        <div class="hero">
+            <div>
+                <p class="eyebrow">TEMPORAL FUSION TRANSFORMER</p>
+                <h1>Dự báo năng suất lúa</h1>
+                <p>
+                    Phân tích dữ liệu môi trường và điều kiện canh tác
+                    bằng mô hình học sâu TFT.
+                </p>
+            </div>
+            <div class="hero-stat">
+                <strong>30 ngày</strong>
+                <span>Trước đỉnh thu hoạch tham chiếu</span>
+            </div>
+        </div>
+
+        <div class="notice">
+            <strong>Phạm vi demo:</strong>
+            Dự báo hồi cứu 2020–2024 trên 24 tỉnh, thành phố
+            theo địa giới của bộ dữ liệu lịch sử.
+            Không phải dự báo thời tiết hoặc mùa vụ trực tiếp.
+        </div>
+
+        <section class="panel">
+            <h2>Thiết lập dự báo</h2>
+            <form id="forecastForm" class="forecast-form"><label>Vùng<select id="region" required></select></label>
+                <label>
+                    Tỉnh / Thành phố
+                    <select id="province" required></select>
+                </label>
+                <label>
+                    Mùa vụ
+                    <select id="season" required></select>
+                </label>
+                <label>
+                    Năm dự báo
+                    <select id="year" required></select>
+                </label>
+                <button id="predictButton" type="submit" disabled>
+                    Dự báo năng suất
+                </button>
+            </form>
+            <p id="requestStatus" role="status" aria-live="polite"></p>
+        </section>
+
+        <section id="resultSection" hidden>
+            <div class="section-heading">
+                <div>
+                    <h2 id="resultTitle">Kết quả dự báo</h2>
+                    <p id="resultSubtitle"></p>
+                </div>
+                <button id="downloadButton" class="secondary-button">
+                    Tải kết quả JSON
+                </button>
+            </div>
+
+            <div class="metric-grid">
+                <article class="metric primary">
+                    <span>P50 · Dự báo trung tâm</span>
+                    <strong id="p50">—</strong>
+                    <small>tấn/ha</small>
+                </article>
+                <article class="metric">
+                    <span>P10 · Cận dưới</span>
+                    <strong id="p10">—</strong>
+                    <small>tấn/ha</small>
+                </article>
+                <article class="metric">
+                    <span>P90 · Cận trên</span>
+                    <strong id="p90">—</strong>
+                    <small>tấn/ha</small>
+                </article>
+                <article class="metric">
+                    <span>Năng suất thực tế</span>
+                    <strong id="actual">—</strong>
+                    <small id="errorValue">Đối chiếu hồi cứu</small>
+                </article>
+            </div>
+
+            <section class="panel">
+                <h2>Khoảng dự báo phân vị</h2>
+                <div id="interval" class="interval">
+                    <div class="interval-track"></div>
+                    <div id="intervalBand" class="interval-band"></div>
+                    <div id="medianMarker" class="marker median-marker"></div>
+                    <div id="actualMarker" class="marker actual-marker"></div>
+                </div>
+                <div class="legend">
+                    <span><i class="dot green"></i> Khoảng P10–P90</span>
+                    <span><i class="dot dark"></i> P50</span>
+                    <span><i class="dot orange"></i> Giá trị thực tế</span>
+                </div>
+                <p id="intervalMessage" class="result-message"></p>
+                <p class="muted">
+                    Khoảng phân vị danh nghĩa 80%; độ phủ Test V2 là 60,56%. Không phải cam kết
+                    rằng năng suất thực tế luôn nằm trong khoảng.
+                </p>
+            </section>
+
+            <section class="panel">
+                <div class="section-heading">
+                    <div>
+                        <h2>Chuỗi năng suất theo thời gian</h2>
+                        <p>Năng suất thực tế theo vùng và dự báo đã lưu 2020–2024</p>
+                    </div>
+                </div>
+                <div class="legend">
+                    <span><i class="dot dark"></i> Thực tế</span>
+                    <span><i class="dot green"></i> P50 nghiên cứu</span>
+                    <span><i class="dot pale"></i> Khoảng P10–P90</span>
+                </div>
+                <canvas id="historyChart"
+                    role="img"
+                    aria-label="Biểu đồ năng suất lúa theo năm"></canvas>
+                <details>
+                    <summary>Xem bảng dữ liệu lịch sử</summary>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Năm</th>
+                                    <th>Thực tế</th>
+                                    <th>P10</th>
+                                    <th>P50</th>
+                                    <th>P90</th>
+                                </tr>
+                            </thead>
+                            <tbody id="historyTable"></tbody>
+                        </table>
+                    </div>
+                </details>
+            </section>
+        </section>
+    </section>
+
+    <section id="analysis">
+        <div class="section-heading">
+            <div>
+                <h2>Dữ liệu và cơ chế dự báo</h2>
+                <p>Đầu vào của mẫu được lựa chọn</p>
+            </div>
+        </div>
+
+        <div class="two-columns">
+            <section class="panel">
+                <h3>Điều kiện môi trường</h3>
+                <p class="muted">NASA POWER · Tổng hợp đến mốc dự báo</p>
+                <div id="weatherData" class="data-list"></div>
+            </section>
+            <section class="panel">
+                <h3>Đất và điều kiện canh tác</h3>
+                <p class="muted">SoilGrids · Diện tích canh tác lịch sử</p>
+                <div id="soilData" class="data-list"></div>
+            </section>
+        </div>
+
+        <section class="panel">
+            <h2>TFT Ensemble</h2>
+            <p class="muted">
+                Trung bình đầu ra của ba checkpoint được huấn luyện
+                với các seed khác nhau.
+            </p>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Checkpoint</th>
+                            <th>P10</th>
+                            <th>P50</th>
+                            <th>P90</th>
+                        </tr>
+                    </thead>
+                    <tbody id="seedTable"></tbody>
+                </table>
+            </div>
+            <div class="architecture">
+                <span id="historyYears">3 năm lịch sử</span>
+                <b>→</b>
+                <span>Variable Selection</span>
+                <b>→</b>
+                <span>LSTM + Attention</span>
+                <b>→</b>
+                <span>P10 · P50 · P90</span>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Giải thích mô hình TFT</h2>
+            <p class="muted">
+                Trọng số giải thích tổng hợp trên Validation 2020–2021.
+                Đây không phải giải thích riêng cho mẫu vừa dự báo
+                và không phải quan hệ nhân quả.
+            </p>
+            <div id="xaiContent" class="two-columns">
+                <p>XAI V2 sẽ được tích hợp ở bước tiếp theo; không sử dụng trọng số V1.</p>
+            </div>
+        </section>
+    </section>
+
+    <section id="research">
+        <div class="section-heading">
+            <div>
+                <h2>Kết quả nghiên cứu</h2>
+                <p>Đánh giá độc lập trên 142 mẫu Test chung giai đoạn 2022–2024</p>
+            </div>
+        </div>
+
+        <div id="researchMetrics" class="metric-grid"></div>
+
+        <div class="two-columns">
+            <section class="panel">
+                <h2>So sánh mô hình chính</h2>
+                <p class="muted">MAE · tấn/ha · càng thấp càng tốt</p>
+                <div id="mainComparison" class="bars"></div>
+            </section>
+            <section class="panel">
+                <h2>Ablation Study</h2>
+                <p class="muted">Ảnh hưởng khi bỏ từng nhóm đặc trưng</p>
+                <div id="ablationComparison" class="bars"></div>
+            </section>
+        </div>
+
+        <section class="panel">
+            <h2>Bảng kết quả 20 cấu hình mô hình</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Mô hình</th>
+                            <th>Nhóm</th>
+                            <th>MAE</th>
+                            <th>RMSE</th>
+                            <th>R²</th>
+                            <th>MAPE (%)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="modelTable"></tbody>
+                </table>
+            </div>
+            <p class="muted">
+                TFT Full được xác định trước là mô hình chính của nghiên cứu.
+                Không chọn lại mô hình dựa trên kết quả Test.
+            </p>
+        </section>
+
+        <section class="panel">
+            <h2>Nguồn dữ liệu và giới hạn</h2>
+            <div class="source-grid">
+                <div><strong>Thống kê năng suất</strong>
+                    <p>NSO Việt Nam · 330 bản ghi miền Bắc và 780 bản ghi Mekong (Kaggle; 31 thiếu nhãn).</p>
+                </div>
+                <div><strong>NASA POWER</strong>
+                    <p>8 biến thời tiết tại các điểm lưới tham chiếu.</p>
+                </div>
+                <div><strong>RiceAtlas</strong>
+                    <p>Lịch mùa vụ tham chiếu, không phải lịch quan sát từng năm.</p>
+                </div>
+                <div><strong>ISRIC SoilGrids</strong>
+                    <p>6 thuộc tính đất tĩnh ở độ sâu 5–15 cm.</p>
+                </div>
+            </div>
+            <div class="notice">
+                Mô hình sử dụng dữ liệu tổng hợp theo vùng, chưa có
+                số liệu riêng về phân bón, giống lúa và tưới tiêu.
+                Thời điểm công bố lịch sử chưa được xác minh. Đơn vị diện tích Mekong chưa được xác minh độc lập; đất Cần Thơ cần rà soát. Mốc dự báo vụ kết hợp hè thu–thu đông theo thu hoạch cuối, không phải dự báo sớm cả hai vụ.
+            </div>
+        </section>
+    </section>
+</main>
+
+<footer>
+    CropYield TFT · Đồ án Học máy · ICTU
+    <span>Demo nghiên cứu hồi cứu, không phải hệ thống dự báo thương mại.</span>
+</footer>
+
+<script src="/static/app_v2.js" defer></script>
+
+</body>
+</html>
