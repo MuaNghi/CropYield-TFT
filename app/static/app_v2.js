@@ -165,6 +165,140 @@ function renderInterval(data) {
     }
 }
 
+
+// PHASE19_CQR
+
+function updateCQRView() {
+    const data = latestPrediction;
+    if (!data || !data.cqr) return;
+
+    const enabled = $("cqrToggle").checked;
+    const c = data.cqr;
+
+    const lower = enabled ? c.lower : data.p10;
+    const upper = enabled ? c.upper : data.p90;
+
+    $("p10").textContent = fmt(lower,4);
+    $("p90").textContent = fmt(upper,4);
+
+    $("cqrLowerLabel").textContent =
+        enabled ? "CQR · Cận dưới" : "P10 · Cận dưới";
+
+    $("cqrUpperLabel").textContent =
+        enabled ? "CQR · Cận trên" : "P90 · Cận trên";
+
+    $("cqrIntervalTitle").textContent =
+        enabled ? "Khoảng dự báo sau hiệu chỉnh CQR"
+                : "Khoảng dự báo phân vị";
+
+    $("cqrLegend").textContent =
+        enabled ? "Khoảng CQR" : "Khoảng P10–P90";
+
+    // Temporary display object: raw API values remain unchanged.
+    const view = {
+        ...data,
+        p10: lower,
+        p90: upper,
+        inverted_interval: lower > upper,
+        quantile_crossing:
+            !(lower <= data.p50 && data.p50 <= upper),
+        historical_comparison: data.historical_comparison
+            ? {
+                ...data.historical_comparison,
+                inside_p10_p90: enabled
+                    ? c.inside_interval
+                    : data.historical_comparison.inside_p10_p90
+            }
+            : null
+    };
+
+    renderInterval(view);
+
+    if (enabled) {
+        const msg = $("intervalMessage");
+
+        if (view.quantile_crossing) {
+            msg.textContent =
+                "Khoảng hiệu chỉnh không hợp lệ; cần kiểm tra.";
+            msg.className = "result-message warning";
+        } else if (c.inside_interval === true) {
+            msg.textContent =
+                "Năng suất thực tế nằm trong khoảng CQR.";
+            msg.className = "result-message";
+        } else if (c.inside_interval === false) {
+            msg.textContent =
+                "Năng suất thực tế nằm ngoài khoảng CQR.";
+            msg.className = "result-message warning";
+        } else {
+            msg.textContent = "Chưa có năng suất thực tế.";
+            msg.className = "result-message";
+        }
+    }
+
+    const coverage = enabled
+        ? c.coverage_test : c.original_coverage_test;
+
+    $("cqrCoverageNote").textContent =
+        "Coverage trên 142 mẫu Test V2: " +
+        fmt(coverage * 100,2) +
+        "%. Mức danh nghĩa: 80%. " +
+        "Không bảo đảm độ phủ trên dữ liệu tương lai.";
+
+    $("intervalBand").classList.toggle("cqr-active", enabled);
+}
+
+function renderCQRResearch(data) {
+    const c = data.cqr;
+    if (!c) return;
+
+    const before = c.original_coverage * 100;
+    const after = c.calibrated_coverage * 100;
+
+    $("cqrBeforeCoverage").textContent = fmt(before,2) + "%";
+    $("cqrAfterCoverage").textContent = fmt(after,2) + "%";
+    $("cqrGain").textContent = "+" + fmt(after-before,2);
+
+    const bars = $("cqrResearchBars");
+    bars.replaceChildren();
+
+    bar(bars,"Coverage gốc",before,100,"",2,"%");
+    bar(bars,"Coverage CQR",after,100,"active",2,"%");
+    bar(bars,"Mức danh nghĩa",80,100,"ablation",2,"%");
+
+    const table = $("cqrResearchTable");
+    table.replaceChildren();
+
+    const m = data.models.find(r =>
+        r.model === "TFT_Full" &&
+        r.evaluation_set === "matched" &&
+        Number(r.samples) === 142
+    );
+
+    if (!m) throw new Error("TFT Full research row missing");
+
+    const rows = [
+        ["MAE",fmt(m.MAE,4),fmt(m.MAE,4)],
+        ["RMSE",fmt(m.RMSE,4),fmt(m.RMSE,4)],
+        ["R²",fmt(m.R2,4),fmt(m.R2,4)],
+        ["Coverage",fmt(before,2)+"%",fmt(after,2)+"%"],
+        ["Số mẫu bao phủ","86/142","107/142"],
+        ["Độ rộng (tấn/ha)",
+            fmt(c.original_mean_width,4),
+            fmt(c.calibrated_mean_width,4)],
+        ["Đồng bằng sông Hồng",
+            fmt(c.regional_coverage.red_river_delta.original*100,2)+"%",
+            fmt(c.regional_coverage.red_river_delta.calibrated*100,2)+"%"],
+        ["Đồng bằng sông Cửu Long",
+            fmt(c.regional_coverage.mekong_delta.original*100,2)+"%",
+            fmt(c.regional_coverage.mekong_delta.calibrated*100,2)+"%"]
+    ];
+
+    rows.forEach(row => tableRow(table,row));
+}
+
+$("cqrToggle").addEventListener("change", updateCQRView);
+
+
 function renderPrediction(data, history) {
     latestPrediction = data;
     historyRecords = history.records.map(r=>({...r,yield_ton_ha:r.target_yield}));
@@ -231,6 +365,7 @@ function renderPrediction(data, history) {
         ], row.year === data.year)
     );
 
+    updateCQRView();
     requestAnimationFrame(drawHistory);
 }
 
@@ -484,7 +619,11 @@ $("downloadButton").addEventListener("click",()=>{
     if(!latestPrediction) return;
 
     const blob = new Blob(
-        [JSON.stringify(latestPrediction,null,2)],
+        [JSON.stringify({
+            ...latestPrediction,
+            display_interval_method: $("cqrToggle").checked
+                ? "CQR" : "original_quantiles"
+        },null,2)],
         {type:"application/json"}
     );
 
@@ -503,7 +642,7 @@ window.addEventListener("resize",()=>{
 });
 
 async function initialize(){
- try{const [health,options,research]=await Promise.all([api("/api/v2/health"),api("/api/v2/options"),api("/api/v2/research")]);selections=options.available_selections;cascade();["region","province","season","year"].forEach((id,i)=>$(id).addEventListener("change",()=>cascade(i+1)));$("serverStatus").className="status online";$("serverStatus").lastChild.textContent=` V2 · ${health.models_loaded} TFT đã nạp`;renderResearch(research);}
+ try{const [health,options,research]=await Promise.all([api("/api/v2/health"),api("/api/v2/options"),api("/api/v2/research")]);selections=options.available_selections;cascade();["region","province","season","year"].forEach((id,i)=>$(id).addEventListener("change",()=>cascade(i+1)));$("serverStatus").className="status online";$("serverStatus").lastChild.textContent=` V2 · ${health.models_loaded} TFT đã nạp`;renderResearch(research);renderCQRResearch(research);}
  catch(error){$("serverStatus").className="status offline";$("requestStatus").textContent=error.message;$("predictButton").disabled=true;}
 }
 initialize();

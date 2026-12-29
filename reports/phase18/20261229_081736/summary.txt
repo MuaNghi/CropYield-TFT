@@ -1,0 +1,31 @@
+PHASE 18 - CQR COMPLETED
+STATUS: SUCCESS
+OUTPUT: D:\CropYield-TFT\reports\phase18\20261229_081736
+VALIDATION: 94
+TEST: 142
+ALPHA: 0.2
+ORDER STATISTIC: 76
+Q_RAW: 0.08104840
+Q_USED: 0.08104840
+
+OVERALL METRICS
+     split   method   n  covered  coverage_pct  mean_width      MAE     RMSE       R2
+Validation Original  94       67     71.276596    0.593279 0.308602 0.731379 0.543250
+Validation      CQR  94       76     80.851064    0.755376 0.308602 0.731379 0.543250
+      Test Original 142       86     60.563380    0.620259 0.294161 0.441870 0.759492
+      Test      CQR 142      107     75.352113    0.782356 0.294161 0.441870 0.759492
+
+REGIONAL METRICS
+         region   method  n  covered  coverage_pct  mean_width      MAE     RMSE       R2
+   mekong_delta Original 76       42     55.263158    0.649190 0.295801 0.360093 0.850331
+   mekong_delta      CQR 76       53     69.736842    0.811287 0.295801 0.360093 0.850331
+red_river_delta Original 66       44     66.666667    0.586943 0.292273 0.520353 0.612880
+red_river_delta      CQR 66       54     81.818182    0.749040 0.292273 0.520353 0.612880
+
+COVERAGE CHANGE: 14.7887 percentage points
+WIDTH CHANGE: 0.1621 ton/ha
+TARGET REACHED ON TEST: False
+P50 UNCHANGED: True
+TEST NOT USED TO FIT Q: True
+EXPLORATORY POST-TEST CALIBRATION: True
+NO GUARANTEED FUTURE COVERAGE

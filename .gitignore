@@ -1,4 +1,4 @@
-﻿
+
 # Python virtual environments
 .venv/
 .venv-dl/
@@ -59,3 +59,5 @@ node_modules/
 .cache/
 kaggle.json
 *.safetensors.tmp
+
+/backups/

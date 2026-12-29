@@ -96,12 +96,12 @@
                     <small>tấn/ha</small>
                 </article>
                 <article class="metric">
-                    <span>P10 · Cận dưới</span>
+                    <span id="cqrLowerLabel">P10 · Cận dưới</span>
                     <strong id="p10">—</strong>
                     <small>tấn/ha</small>
                 </article>
                 <article class="metric">
-                    <span>P90 · Cận trên</span>
+                    <span id="cqrUpperLabel">P90 · Cận trên</span>
                     <strong id="p90">—</strong>
                     <small>tấn/ha</small>
                 </article>
@@ -113,7 +113,25 @@
             </div>
 
             <section class="panel">
-                <h2>Khoảng dự báo phân vị</h2>
+
+        <div class="cqr-heading">
+            <h2 id="cqrIntervalTitle">Khoảng dự báo phân vị</h2>
+            <label class="cqr-switch-label">
+                <input type="checkbox" id="cqrToggle">
+                <span class="cqr-slider"></span>
+                <span>Bật hiệu chỉnh CQR</span>
+            </label>
+        </div>
+
+        <div class="cqr-info">
+            <strong>Conformalized Quantile Regression</strong>
+            <p>
+                Hiệu chỉnh trên 94 mẫu Validation.
+                Không huấn luyện lại mô hình, không thay đổi P50.
+            </p>
+            <p>Hệ số hiệu chỉnh: 0,08104840 tấn/ha mỗi cận.</p>
+        </div>
+
                 <div id="interval" class="interval">
                     <div class="interval-track"></div>
                     <div id="intervalBand" class="interval-band"></div>
@@ -121,12 +139,12 @@
                     <div id="actualMarker" class="marker actual-marker"></div>
                 </div>
                 <div class="legend">
-                    <span><i class="dot green"></i> Khoảng P10–P90</span>
+                    <span><i class="dot green"></i> <span id="cqrLegend">Khoảng P10–P90</span></span>
                     <span><i class="dot dark"></i> P50</span>
                     <span><i class="dot orange"></i> Giá trị thực tế</span>
                 </div>
                 <p id="intervalMessage" class="result-message"></p>
-                <p class="muted">
+                <p class="muted" id="cqrCoverageNote">
                     Khoảng phân vị danh nghĩa 80%; độ phủ Test V2 là 60,56%. Không phải cam kết
                     rằng năng suất thực tế luôn nằm trong khoảng.
                 </p>
@@ -240,7 +258,60 @@
             </div>
         </div>
 
+
         <div id="researchMetrics" class="metric-grid"></div>
+
+        <section class="panel" id="cqrResearchPanel">
+            <h2>Hiệu chỉnh khoảng dự báo bằng CQR</h2>
+            <p class="muted">
+                Thực nghiệm bổ sung trên 142 mẫu Test V2.
+                Hệ số hiệu chỉnh được tính từ Validation.
+            </p>
+
+            <div class="cqr-comparison">
+                <article class="metric">
+                    <span>Coverage trước CQR</span>
+                    <strong id="cqrBeforeCoverage">—</strong>
+                    <small>86/142 mẫu</small>
+                </article>
+
+                <article class="metric primary">
+                    <span>Coverage sau CQR</span>
+                    <strong id="cqrAfterCoverage">—</strong>
+                    <small>107/142 mẫu</small>
+                </article>
+
+                <article class="metric">
+                    <span>Mức cải thiện</span>
+                    <strong id="cqrGain">—</strong>
+                    <small>điểm phần trăm</small>
+                </article>
+            </div>
+
+            <div id="cqrResearchBars" class="bars"></div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Chỉ số</th>
+                            <th>Trước CQR</th>
+                            <th>Sau CQR</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cqrResearchTable"></tbody>
+                </table>
+            </div>
+
+            <div class="notice">
+                CQR không thay đổi dự báo P50, MAE, RMSE và R².
+                Khoảng dự báo rộng hơn. Coverage toàn bộ Test
+                vẫn chưa đạt mức danh nghĩa 80%.
+                Đây là thực nghiệm thăm dò sau kiểm thử,
+                không bảo đảm độ phủ trên dữ liệu tương lai.
+            </div>
+        </section>
+
 
         <div class="two-columns">
             <section class="panel">
